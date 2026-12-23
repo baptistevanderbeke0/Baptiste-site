@@ -16,7 +16,9 @@ const page=(k)=>{const g=P[k],t=esc(g.t[0]),d=esc(g.d[0]);let h=src;
  h=put(h,/(<meta property="og:url" content=")[^"]*(")/,U+g.u);
  h=put(h,/(<link rel="canonical" href=")[^"]*(")/,U+g.u);
  h=put(h,/(<small id="h1s">)[^<]*(<\/small>)/,esc(g.h));
- return k==="home"?h:put(h,/(<body)(>)/,` data-v="${k}"`)};
+ if(k==="home")return h;
+ h=h.replace(/<!--accueil-->[\s\S]*?<!--\/accueil-->\n?/,""); // texte propre à l'accueil
+ return put(h,/(<body)(>)/,` data-v="${k}"`)};
 for(const k in P)wr(k==="home"?"index.html":P[k].u.slice(1)+".html",page(k));
 const day=new Date().toISOString().slice(0,10);
 wr("sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${Object.values(P).map(g=>`  <url><loc>${U+g.u}</loc><lastmod>${day}</lastmod></url>`).join("\n")}\n</urlset>\n`);
