@@ -1,5 +1,5 @@
-# À chaque mise en ligne, l'adresse du site est mise à jour partout (Google, partage, plan du site).
-# Netlify fournit l'adresse principale dans $URL : rien à changer ici si le nom du site change.
+# À chaque mise en ligne, build.mjs crée les pages coaching, sponsoring et team-building
+# et met l'adresse du site à jour partout ($URL est fournie par Netlify).
 [build]
   publish = "."
-  command = "U=$(echo \"$URL\" | sed 's#^http:#https:#'); if [ -n \"$U\" ]; then sed -i \"s#https://baptistecoaching.netlify.app#$U#g\" index.html robots.txt sitemap.xml; fi"
+  command = "node build.mjs"
