@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baptistecoaching.netlify.app/sitemap.xml

@@ -1,0 +1,5 @@
+# À chaque mise en ligne, l'adresse du site est mise à jour partout (Google, partage, plan du site).
+# Netlify fournit l'adresse principale dans $URL : rien à changer ici si le nom du site change.
+[build]
+  publish = "."
+  command = "U=$(echo \"$URL\" | sed 's#^http:#https:#'); if [ -n \"$U\" ]; then sed -i \"s#https://baptistecoaching.netlify.app#$U#g\" index.html robots.txt sitemap.xml; fi"
