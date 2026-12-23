@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baptiste Vanderbeke · Pilote &amp; coach karting</title>
+<meta name="claude:search" content="Site personnel d'un jeune pilote belge de karting et d'endurance, avec vidéo en bannière, photos de course et animations au défilement : présentation, palmarès, objectif de saison en Fun Cup, offre de sponsoring avec une Fun Cup en 3D à faire tourner montrant les emplacements de logo, et coaching karting privé. Le visiteur choisit entre coaching, sponsoring ou team building pour entreprises (sprint, endurance, baptême Fun Cup) avec formulaires guidés, et peut calculer un devis de coaching avec durée, circuit et frais de déplacement calculés automatiquement. Style affiche de sport automobile, asphalte sombre, rouge signal et damier.">
+<script>document.documentElement.classList.add("js");try{if(!sessionStorage.getItem("bv-l"))document.documentElement.classList.add("intro")}catch(e){}setTimeout(()=>{if(!window.__rv)document.documentElement.classList.remove("js","intro")},2500)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1013);--alt:light-dark(#f1f1ef,#17181c);--ink:light-dark(#16171a,#f2f2f0);--mute:light-dark(#5b5d63,#a7a9ae);--line:light-dark(#dcdcd8,#2c2e33);--asph:#17181c;--asph2:#22242a;--red:#e3100f;--red2:light-dark(#c40d0c,#ff3b3a);--card:light-dark(#ffffff,#1b1c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(34px,5vw,52px);font-style:italic}h3{font-size:24px}
+p{margin:0 0 1em}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:80px 0;scroll-margin-top:64px}
+main{display:flex;flex-direction:column}main>section{display:none}
+body[data-v=coach] main>[data-c]{display:block;order:var(--c)}body[data-v=spon] main>[data-s]{display:block;order:var(--s)}body[data-v=event] main>[data-e]{display:block;order:var(--e)}
+#wipe{position:fixed;inset:0;z-index:200;pointer-events:none;transform:translateX(calc(-100% - 40px));display:grid;place-items:center;background:var(--asph);color:#fff}
+#wipe.c{background:var(--red)}#wipe.e{background:#f4f4f2;color:#16171a}
+#wipe.go{transform:none;transition:transform .75s cubic-bezier(.7,0,.2,1);pointer-events:all}
+#wipe.out{transform:translateX(calc(100% + 40px));transition:transform .9s cubic-bezier(.7,0,.2,1)}
+#wipe::before,#wipe::after{content:"";position:absolute;top:0;bottom:0;width:28px;background:repeating-conic-gradient(#fff 0 25%,#16171a 0 50%) 0 0/14px 14px}
+#wipe::before{right:-28px}#wipe::after{left:-28px}
+#wipe b{font:800 italic clamp(48px,9vw,110px)/1 "Barlow Condensed",sans-serif;opacity:0;transform:translateX(-40px);transition:all .45s .3s}
+#wipe.go b{opacity:1;transform:none}
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff45 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s;z-index:-1}
+.btn:hover::after{transform:translateX(120%)}
+h2::after{content:"";display:block;width:64px;height:4px;background:var(--red);margin-top:14px;transition:width 1s .35s cubic-bezier(.2,.7,.2,1)}
+.hm{display:block;overflow:hidden;padding:0 .12em .06em 0;margin-right:-.12em}.hm>span{display:inline-block;transition:transform 1.05s cubic-bezier(.2,.7,.2,1)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;border:2px solid var(--red);background:var(--red);color:#fff;font:700 16px Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:inherit;border-color:currentColor}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.chk{height:14px;background:repeating-conic-gradient(#fff 0 25%,#16171a 0 50%) 0 0/14px 14px}
+.ph{position:relative;margin:0;border-radius:10px;overflow:hidden;background:repeating-linear-gradient(135deg,#ffffff08 0 2px,transparent 2px 16px),#1d1f24;display:grid;place-items:center}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover}
+.ph figcaption{font-size:14px;font-weight:600;color:#9ea0a6;padding:8px 12px;border:1px solid #ffffff2a;border-radius:4px;background:#0b0c0e88;position:relative}
+.ph.has figcaption{display:none}
+pre,.scroll{overflow-x:auto}html{scroll-behavior:smooth;scroll-padding-top:64px}
+.js :is(section .lead,.why>div,.pal>.pc,.vals>div,.fiche,.of,.work>div,.how>div,.soc>a,.cont>div,.stp,.sum,.fq details,.road>div,.bl>div,.viz,.who span,.offers+.note,.budget h3,.goal>div>p,.goal .btn,.ev,.whyt>div,.tbs span,.etb,.wz,.rc,.kick,.ft>div):not(.in){opacity:0;transform:translateY(34px)}
+.js :is(section .lead,.why>div,.pal>.pc,.vals>div,.fiche,.of,.work>div,.how>div,.soc>a,.cont>div,.stp,.sum,.fq details,.road>div,.bl>div,.viz,.who span,.offers+.note,.budget h3,.goal>div>p,.goal .btn,.ev,.whyt>div,.tbs span,.etb,.wz,.rc,.kick,.ft>div){transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js h2:not(.in)::after{width:0}.js h2:not(.in) .hm>span{transform:translateY(110%)}
+.js :is(.pal>.pc,.why>div,.of,.ev):not(.in){transform:translateY(40px) scale(.94)}
+.js .ph{transition:clip-path 1.1s cubic-bezier(.7,0,.2,1),opacity .6s}.js .ph:not(.in){clip-path:inset(18% 0 18% 0);opacity:0}
+.js .ph img{transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}.js .ph:not(.in) img{transform:scale(1.18)}
+.ph::after{content:"";position:absolute;inset:0;background:var(--red);z-index:2;transform:scaleX(0);transform-origin:100% 50%;pointer-events:none}
+.js .ph::after{transition:transform 1s .2s cubic-bezier(.7,0,.2,1)}.js .ph:not(.in)::after{transform:scaleX(1)}
+.gal .ph.in img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.gal .ph.in:hover img{transform:scale(1.05)}
+.js .of li{opacity:0;transform:translateX(-16px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}.js .of.in li{opacity:1;transform:none}.js .of.in li:nth-child(1){transition-delay:.35s}.js .of.in li:nth-child(2){transition-delay:.45s}.js .of.in li:nth-child(3){transition-delay:.55s}.js .of.in li:nth-child(4){transition-delay:.65s}
+.js .road div.on{border-top-color:var(--line)}.road div.on::after{content:"";position:absolute;left:0;right:0;top:-4px;height:4px;background:var(--red);transform-origin:0 50%}.js .road div.on::after{transition:transform 1.1s .4s cubic-bezier(.7,0,.2,1)}.js .road div.on:not(.in)::after{transform:scaleX(0)}
+.bl div{position:relative}.bl div::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--red);transform-origin:0 50%}.js .bl div::after{transition:transform 1.2s .35s cubic-bezier(.7,0,.2,1)}.js .bl div:not(.in)::after{transform:scaleX(0)}
+nav .nl a{position:relative}nav .nl a::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:100% 50%;transition:transform .35s cubic-bezier(.7,0,.2,1)}nav .nl a:hover::after{transform:scaleX(1);transform-origin:0 50%}
+#palmares,#coaching{position:relative;overflow:hidden}#palmares>.w,#coaching>.w{position:relative;z-index:1}
+.gh{position:absolute;left:0;top:20px;white-space:nowrap;font:800 italic clamp(120px,18vw,240px)/1 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:1px #ffffff17;pointer-events:none;user-select:none;will-change:transform}
+@media(max-width:860px){.road div.on::after{display:none}}
+@media (prefers-reduced-motion:reduce){.ph::after{display:none!important}.js main *,.js .ph,.js .ph img,.js .ft>div{opacity:1!important;transform:none!important;clip-path:none!important}body>:not(#lights):not(#wipe),body>:not(#lights):not(#wipe) *,body>:not(#lights):not(#wipe)::before,body>:not(#lights):not(#wipe)::after,body>:not(#lights):not(#wipe) *::before,body>:not(#lights):not(#wipe) *::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:50;background:var(--asph);color:#fff;border-bottom:3px solid var(--red)}
+#prog{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:#fff;transform:scaleX(0);transform-origin:0 50%;z-index:2}
+header .w{display:flex;align-items:center;gap:16px;height:64px}
+.logo{flex:none;display:flex;align-items:center;gap:10px;text-decoration:none;font:800 italic 24px "Barlow Condensed",sans-serif;white-space:nowrap}
+.logo b{color:var(--red)}
+.mono{font-style:normal;background:var(--red);color:#fff;width:38px;height:34px;display:grid;place-items:center;transform:skewX(-12deg);font-size:20px}
+nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nl{display:none;gap:2px}.hc{display:none!important}
+body[data-v=coach] .nl[data-for=coach],body[data-v=spon] .nl[data-for=spon],body[data-v=event] .nl[data-for=event]{display:flex}
+body[data-v=coach] .hc[data-for=coach],body[data-v=spon] .hc[data-for=spon],body[data-v=event] .hc[data-for=event]{display:inline-flex!important}
+.vs{display:flex;background:#ffffff14;border-radius:40px;padding:3px;margin-right:8px;position:relative}
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(360px,100%);flex:none}.vs button{position:relative;z-index:1;border:0;background:none;color:#c9cacf;font:700 13px Barlow,sans-serif;padding:0 11px;white-space:nowrap;min-height:36px;border-radius:40px;cursor:pointer;transition:color .3s}
+.vs::before{content:"";position:absolute;top:3px;bottom:3px;left:3px;width:calc(33.333% - 2px);border-radius:40px;background:var(--red);transform:translateX(var(--x,0));opacity:var(--o,0);transition:transform .5s cubic-bezier(.7,0,.2,1),opacity .3s}
+body[data-v=coach] .vs{--o:1}body[data-v=spon] .vs{--o:1;--x:100%}body[data-v=event] .vs{--o:1;--x:200%}
+body[data-v=coach] .vs [data-go=coach],body[data-v=spon] .vs [data-go=spon],body[data-v=event] .vs [data-go=event]{color:#fff}
+header{transition:transform .4s cubic-bezier(.2,.7,.2,1)}header.hid{transform:translateY(-100%)}
+nav a{color:#d8d9dc;text-decoration:none;font-weight:600;padding:10px 10px;border-radius:4px;white-space:nowrap}
+nav a:hover{color:#fff;background:#ffffff14}
+nav .btn{color:#fff;min-height:42px;margin-left:6px}
+#mt{display:none;margin-left:auto;background:none;border:2px solid #ffffff40;color:#fff;border-radius:6px;width:48px;height:44px;cursor:pointer}
+@media(max-width:1260px){.vs{margin:4px 0 10px;align-self:flex-start}.nl{flex-direction:column}body[data-v] .nl[data-for]{display:none}body[data-v=coach] .nl[data-for=coach],body[data-v=spon] .nl[data-for=spon],body[data-v=event] .nl[data-for=event]{display:flex}#mt{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--asph);flex-direction:column;align-items:stretch;padding:10px 20px 20px;border-bottom:3px solid var(--red)}nav.on{display:flex}nav a{padding:14px 6px;border-bottom:1px solid #ffffff14}nav .btn{margin:12px 0 0}}
+</style>
+<style>
+#lights{gap:0}
+#lights .in{position:relative;z-index:2;width:min(1100px,92vw);text-align:center}
+.ikn{font:700 13px Barlow,sans-serif;letter-spacing:.24em;color:#8d9096;min-height:20px;margin-bottom:10px;font-variant-numeric:tabular-nums}
+.ikw{display:grid;place-items:center;min-height:2.4em;font:800 italic clamp(28px,4.8vw,76px)/1.15 "Barlow Condensed",sans-serif;padding:0 .12em}
+.ikn{display:none}
+.ikw span{display:block;max-width:min(1000px,90vw);animation:ikL both}.ikw span.R{animation-name:ikR}.ikw span em{color:var(--red);font-style:inherit}
+@keyframes ikL{0%{transform:translateX(-75vw);opacity:0;animation-timing-function:cubic-bezier(.15,.85,.35,1)}28%{transform:translateX(-1.5%);opacity:1;animation-timing-function:linear}74%{transform:translateX(1.5%);opacity:1;animation-timing-function:cubic-bezier(.65,0,.85,.15)}100%{transform:translateX(75vw);opacity:0}}
+@keyframes ikR{0%{transform:translateX(75vw);opacity:0;animation-timing-function:cubic-bezier(.15,.85,.35,1)}28%{transform:translateX(1.5%);opacity:1;animation-timing-function:linear}74%{transform:translateX(-1.5%);opacity:1;animation-timing-function:cubic-bezier(.65,0,.85,.15)}100%{transform:translateX(-75vw);opacity:0}}
+.ikw span.r{color:var(--red)}
+.ikw span.f{font-size:clamp(44px,8vw,130px);white-space:nowrap;max-width:none;line-height:1.2;animation:ikf .9s both cubic-bezier(.2,.7,.2,1)}.ikw span.f em{color:var(--red);font-style:inherit}
+@keyframes ikw{0%{transform:translateY(105%) skewY(4deg)}20%,82%{transform:none}100%{transform:translateY(-105%)}}
+@keyframes ikf{from{transform:translateY(105%)}}
+.iks{clip-path:inset(0 -50vw);min-height:1.7em;margin-top:14px;font:600 clamp(15px,2vw,20px) Barlow,sans-serif;color:#c9cacf}
+.iks span{display:block;animation:iks both ease}
+.iks span.f2{color:#fff;letter-spacing:.2em;text-transform:uppercase;font-size:.8em;animation:iks2 .8s .35s both}
+@keyframes iks{0%{opacity:0;transform:translateY(12px)}25%,80%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes iks2{from{opacity:0;transform:translateY(12px)}}
+.ig{position:absolute;left:0;top:50%;transform:translate(0,-50%);white-space:nowrap;font:800 italic clamp(120px,20vw,260px)/1 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:1px #ffffff12;animation:igm 30s linear infinite;pointer-events:none}
+@keyframes igm{to{transform:translate(-50%,-50%)}}
+.ib{position:absolute;left:0;right:0;bottom:0;height:3px;background:#ffffff14}.ib i{display:block;height:100%;background:var(--red);transform:scaleX(0);transform-origin:0 50%;box-shadow:0 0 12px #e3100f}
+</style>
+<div id="lights" aria-hidden="true"><div class="ig"><span>Coaching · Team building · Sponsoring · Fun Cup · Toute la Belgique · </span><span>Coaching · Team building · Sponsoring · Fun Cup · Toute la Belgique · </span></div><div class="in"><div class="ikn" id="ikn"></div><div class="ikw" id="ikw"></div><div class="iks" id="iks"></div></div><div class="ib"><i id="ibi"></i></div><small>Touchez pour passer</small></div>
+<div id="wipe" aria-hidden="true"><b id="wl"></b></div>
+<div class="lgs" role="group" aria-label="Langue / Taal"><button type="button" data-lg="fr" aria-pressed="true">FR</button><button type="button" data-lg="nl" aria-pressed="false">NL</button></div>
+<header>
+<div id="prog"></div>
+<div class="w">
+<a class="logo" href="#top"><i class="mono">BV</i><span>Baptiste <b>Vanderbeke</b></span></a>
+<button id="mt" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="22" height="16" viewBox="0 0 22 16"><path d="M0 1h22M0 8h22M0 15h22" stroke="#fff" stroke-width="2.5"/></svg></button>
+<nav id="nav">
+<div class="vs" role="group" aria-label="Choisir un parcours"><button data-go="coach">Coaching</button><button data-go="spon">Sponsoring</button><button data-go="event">Team building</button></div>
+<span class="nl" data-for="coach"><a href="#coaching">L'offre</a><a href="#devis">Devis</a><a href="#analyse">Analyse vidéo</a><a href="#palmares">Palmarès</a><a href="#faq">FAQ</a></span>
+<span class="nl" data-for="spon"><a href="#qui">À propos</a><a href="#palmares">Palmarès</a><a href="#objectif">Objectif</a><a href="#sponsors">Formules</a></span>
+<span class="nl" data-for="event"><a href="#teambuilding">Formats</a><a href="#qui">À propos</a><a href="#palmares">Palmarès</a></span>
+<a class="btn hc" data-for="event" href="#organiser">Organiser un évènement</a><a class="btn hc" data-for="coach" href="#devis">Mon devis</a><a class="btn hc" data-for="spon" id="dos2" href="#">Dossier sponsoring</a>
+</nav>
+</div>
+</header>
+
+<style>
+#top{background:#0b0c0e;color:#fff;padding:0;overflow:hidden}
+.ban{position:relative;width:100%;height:min(86vh,760px);min-height:560px;overflow:hidden;background:#0b0c0e}
+.bg{position:absolute;inset:-8%;background:url(img/blur.jpg) center/cover;filter:saturate(1.2) brightness(.55);will-change:transform}
+.ban::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0c0ef2 0%,#0b0c0eb3 45%,#0b0c0e33 100%),linear-gradient(0deg,#0b0c0e 0%,transparent 35%);pointer-events:none;z-index:1}
+.vid{position:absolute;z-index:2;top:40px;bottom:40px;right:max(20px,calc((100vw - 1240px)/2 + 20px));aspect-ratio:9/16;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px #000c;outline:1px solid #ffffff22;animation:vin 1.2s cubic-bezier(.2,.7,.2,1) both}
+.vid video{width:100%;height:100%;object-fit:cover;display:block;background:#111}
+@keyframes vin{from{opacity:0;transform:translateX(60px) scale(.96)}}
+#lights{display:none;position:fixed;inset:0;z-index:300;background:#0b0c0e;color:#fff;place-items:center;align-content:center;gap:28px;cursor:pointer;transition:transform .6s cubic-bezier(.7,0,.2,1)}
+#lights::before{content:"";position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:2}
+#lights.fl::before{animation:lfl .45s ease-out}@keyframes lfl{0%{opacity:.9}100%{opacity:0}}
+.lr i.on{animation:lon .22s cubic-bezier(.2,.7,.2,1)}@keyframes lon{from{transform:scale(.75);filter:brightness(2.6)}}
+.lr.full{animation:lsh .3s}@keyframes lsh{25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+#lights .lr,#lights .ln0{transition:transform .45s cubic-bezier(.7,0,.2,1),opacity .35s,filter .45s,letter-spacing .45s}
+#lights.fl .lr{transform:scale(1.2);opacity:0}
+#lights.fl .ln0{transform:scale(1.5);opacity:1;filter:none;letter-spacing:.03em;text-shadow:-46px 0 26px #e3100f99,-90px 0 40px #e3100f44;transition:transform .25s cubic-bezier(.2,.7,.2,1),letter-spacing .25s,text-shadow .25s}
+#lights .ln0::after{content:"";display:block;height:3px;background:var(--red);margin:16px auto 0;width:calc(var(--k,0)*16%);transition:width .3s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 14px #e3100f}
+#lights.fl .ln0::after{width:100%}
+#lights.fl .dash{opacity:0;transform:translateY(24px);transition:opacity .25s,transform .35s}
+.gl{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,#e3100f,transparent 62%);opacity:calc(var(--k,0)*.06);transition:opacity .3s;pointer-events:none}
+#lights.fl .gl{opacity:.45;transition:opacity .12s}
+.sl{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.sl i{position:absolute;left:0;height:2px;width:45vw;background:linear-gradient(90deg,transparent,#e3100f 60%,#fff);transform:translateX(-110%);opacity:0}
+#lights.fl .sl i{animation:sln .55s cubic-bezier(.2,.7,.2,1) forwards}
+.sw{position:absolute;top:-10%;bottom:-10%;left:0;width:70vw;background:var(--red);transform:translateX(-130%) skewX(-18deg);z-index:3;pointer-events:none;box-shadow:0 0 0 18px #fff,0 0 80px #e3100f}
+#lights.fl .sw{animation:swp .55s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes swp{to{transform:translateX(200vw) skewX(-18deg)}}
+#lights .ln0{position:relative;z-index:2}
+#lights.fl .ln0{z-index:4}
+#lights .lr{transform:scale(calc(1 + var(--k,0)*.035))}
+.gl{opacity:calc(var(--k,0)*.1)}
+#lights{clip-path:polygon(-25% 0,100% 0,100% 100%,0 100%);transition:transform .6s cubic-bezier(.7,0,.2,1),clip-path .65s cubic-bezier(.7,0,.2,1)}
+#lights.out{transform:none;clip-path:polygon(125% 0,125% 0,100% 100%,100% 100%)}
+@keyframes sln{0%{transform:translateX(-110%);opacity:1}100%{transform:translateX(260%);opacity:0}}
+.intro #lights{display:grid}.intro body{overflow:hidden}
+#lights.out{transform:translateY(-100%)}
+#lights{transition:transform .6s cubic-bezier(.7,0,.2,1),clip-path .6s cubic-bezier(.7,0,.2,1)}
+#lights::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;background:repeating-conic-gradient(#fff 0 25%,#16171a 0 50%) 0 0/14px 14px}
+#lights .ln0{font:800 italic clamp(34px,5vw,60px)/1 "Barlow Condensed",sans-serif;text-align:center}#lights .ln0 span{color:var(--red)}
+.lr{display:flex;gap:clamp(8px,2vw,22px);padding:clamp(12px,2vw,20px);background:#16171a;border-radius:14px;border:1px solid #ffffff1a}
+.lr i{width:clamp(44px,9vw,86px);aspect-ratio:1;border-radius:50%;background:#2a0606;box-shadow:inset 0 0 0 4px #0009;transition:background .06s,box-shadow .06s}
+.lr i.on{background:var(--red);box-shadow:0 0 34px 8px #e3100f99,inset 0 0 0 4px #0005}
+#lights small{color:#8d9096;font-weight:600;text-align:center}
+.rev{width:min(520px,80vw);height:6px;background:#ffffff14;border-radius:6px;overflow:hidden}.rev i{display:block;height:100%;background:var(--red);transform:scaleX(0);transform-origin:0 50%;box-shadow:0 0 12px #e3100f}
+.rpm{font:800 italic 20px "Barlow Condensed",sans-serif;color:#8d9096;letter-spacing:.08em;margin-top:-14px}.rpm b{color:#fff;font-size:34px;display:inline-block;min-width:4.2ch;text-align:right;font-variant-numeric:tabular-nums}
+#lights .lr{box-shadow:0 0 calc(var(--k,0)*14px) #e3100f55}#lights .ln0{transform:scale(calc(.92 + var(--k,0)*.025));letter-spacing:calc(var(--k,0)*.01em)}
+.dash{display:flex;align-items:center;gap:clamp(18px,4vw,40px);margin-top:-10px;position:relative;z-index:1}.dash .rpm{margin:0}
+.spd{width:clamp(140px,20vw,190px);text-align:center;font:800 italic 16px "Barlow Condensed",sans-serif;color:#8d9096;letter-spacing:.08em}.spd svg{display:block;width:100%;height:auto}.spd b{display:block;color:#fff;font-size:38px;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:0}
+#ndl{transform-origin:100px 105px;transform-box:view-box;transform:rotate(-90deg)}#lights.fl #ndl{transition:transform .35s cubic-bezier(.2,.7,.2,1)}#lights.fl #sarc{transition:stroke-dashoffset .35s}
+.skid{position:absolute;left:0;right:0;bottom:9%;display:grid;gap:38px;pointer-events:none}.skid span{display:block;height:16px;background:repeating-linear-gradient(90deg,#2a2b30 0 7px,#1a1b1f 7px 10px);border-radius:8px;transform:scaleX(0);transform-origin:0 50%;opacity:.95}#lights.fl .skid span{transform:scaleX(1);transition:transform .4s cubic-bezier(.2,.7,.2,1)}#lights.fl .skid span+span{transition-delay:.04s}
+.smk{position:absolute;left:0;right:0;bottom:6%;height:45%;pointer-events:none;opacity:calc(var(--k,0)*.2);transition:opacity .4s}#lights.fl .smk{opacity:1}
+.smk s{position:absolute;bottom:0;width:200px;height:200px;margin-left:-100px;border-radius:50%;background:radial-gradient(circle,#ffffff30,transparent 65%);filter:blur(6px);animation:smk 2.2s ease-out infinite}#lights.fl .smk s{animation-duration:.9s}
+@keyframes smk{from{transform:translate(0,40px) scale(.3);opacity:0}30%{opacity:1}to{transform:translate(var(--dx,-60px),-170px) scale(1.9);opacity:0}}
+@media(max-width:560px){.dash{flex-direction:column;gap:6px}.skid{gap:26px}.smk s{width:140px;height:140px;margin-left:-70px}}
+#lights .rev,#lights .rpm{transition:opacity .25s}#lights.fl .rev,#lights.fl .rpm{opacity:0}
+#lights{gap:34px}#lights.fl::before{animation:lfl2 .45s ease-out}@keyframes lfl2{0%{opacity:.45}100%{opacity:0}}
+#lights small{position:absolute;left:0;right:0;bottom:28px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;z-index:1}
+#lights .lr{gap:clamp(10px,1.6vw,18px);padding:clamp(10px,1.6vw,16px);border-radius:10px;background:#111215}
+.lr i{width:clamp(38px,6vw,64px)}.lr i.on{box-shadow:0 0 22px 4px #e3100f80,inset 0 0 0 4px #0005}.lr.full{animation:none}
+.dash{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:28px;width:min(680px,88vw);margin:0;padding:16px 4px;border-top:1px solid #ffffff1f;border-bottom:1px solid #ffffff1f}
+.spd{width:110px;font:600 12px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase}.spd b{font:800 italic 30px/1 "Barlow Condensed",sans-serif;margin-top:2px}
+.dash .rev{width:auto;height:3px}
+.rpm{font:600 12px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-align:right}.rpm b{display:block;font:800 italic 30px/1 "Barlow Condensed",sans-serif;letter-spacing:0;margin-bottom:4px}
+.skid span{height:8px;opacity:.35;background:linear-gradient(90deg,#3a3b40,transparent 85%)}
+.smk s{background:radial-gradient(circle,#ffffff18,transparent 65%)}
+@media(max-width:560px){.dash{gap:14px;width:90vw}.spd{width:84px}.spd b,.rpm b{font-size:24px}}
+.intro .bt .w>*,.intro .vid{animation-play-state:paused}
+.bt .w>h1{animation-name:streak;animation-duration:1.1s}
+@keyframes streak{from{opacity:0;transform:translateX(-140px) skewX(-18deg);filter:blur(14px)}60%{filter:blur(0)}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.bt .w>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.bt .w>:nth-child(2){animation-delay:.12s}.bt .w>:nth-child(3){animation-delay:.24s}.bt .w>:nth-child(4){animation-delay:.36s}
+.bt{position:absolute;left:0;right:0;bottom:0;z-index:3;padding-bottom:44px;will-change:transform}
+.bt .w>*{max-width:min(640px,calc(100vw - 40px))}
+@media(min-width:861px){.bt .w{padding-right:calc(min(86vh,760px) * .5625 + 40px)}}
+.bt h1{font-size:clamp(52px,9vw,120px);font-style:italic;letter-spacing:-.01em;margin-bottom:.12em}
+.bt h1 span{color:var(--red)}
+.bt p{font-size:19px;color:#d0d1d5;max-width:48ch}
+.tag{display:inline-flex;gap:10px;align-items:center;background:#ffffff14;border:1px solid #ffffff2a;border-radius:40px;padding:6px 16px;font-weight:600;font-size:15px;margin-bottom:20px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.ch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px;max-width:780px!important}
+@media(max-width:1100px) and (min-width:561px){.ch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cc{position:relative;overflow:hidden;display:block;text-decoration:none;color:#fff;padding:16px 42px 16px 18px;border-radius:12px;background:#0b0c0e8c;border:1px solid #ffffff38;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:border-color .3s,transform .3s}
+.cc::before{content:"";position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.7,0,.2,1);z-index:-1}
+.cc{isolation:isolate}.cc:hover{border-color:var(--red);transform:translateY(-3px)}.cc:hover::before{transform:scaleX(1)}
+.cc small{display:block;color:#d0d1d5;font-weight:600;font-size:14px}.cc b{display:block;font:800 italic 27px/1.05 "Barlow Condensed",sans-serif;margin:4px 0}.cc span{color:#c9cacf;font-size:14px}
+.cc:hover small,.cc:hover span{color:#fff}
+.cc i{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-style:normal;font-size:26px;transition:transform .3s}.cc:hover i{transform:translate(6px,-50%)}
+@media(max-width:560px){.ch{grid-template-columns:1fr;margin-top:18px;gap:10px}.bt .tag{display:none}.cc{padding:14px 48px 14px 18px}.cc span{display:none}.bt p{font-size:17px}.bt{padding-bottom:28px}}
+.cta .o{color:#fff}
+#snd{position:absolute;z-index:3;right:14px;bottom:14px;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff55;background:#0b0c0eaa;color:#fff;cursor:pointer;display:grid;place-items:center}
+.mq{overflow:hidden;background:var(--red);color:#fff;white-space:nowrap;padding:12px 0}
+.mqt{display:inline-flex;animation:mq 38s linear infinite}
+.mqt span{font:800 italic 22px "Barlow Condensed",sans-serif;padding:0 26px;position:relative}
+.mqt span::after{content:"";position:absolute;right:-5px;top:50%;width:10px;height:10px;background:#fff;transform:translateY(-50%) rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff22}
+.stats div{padding:22px 16px;border-left:1px solid #ffffff22}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font:800 italic clamp(40px,5vw,60px)/1 "Barlow Condensed",sans-serif;color:#fff}
+.stats span{color:#b9bbc0;font-size:15px}
+@media(max-width:860px){.ban{height:auto;min-height:calc(100svh - 64px);aspect-ratio:auto;max-height:none;display:flex;flex-direction:column;justify-content:flex-end}.bt{position:relative;padding-top:24vh}.vid{inset:0;border-radius:0;box-shadow:none;outline:0;aspect-ratio:auto}.ban::after{z-index:2;background:linear-gradient(0deg,#0b0c0e 0%,#0b0c0ee6 42%,#0b0c0e55 72%,transparent 90%)}.bt{z-index:3}#snd{top:14px;bottom:auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}.stats div{border-top:1px solid #ffffff22}}
+</style>
+<section id="top">
+<div class="ban" id="ban">
+<div class="bg" id="bgp"></div>
+<div class="vid"><video id="vd" src="banner.mp4" poster="img/poster.jpg" muted autoplay loop playsinline preload="auto" aria-label="Vidéo de Baptiste aux Rotax Grand Finals"></video>
+<button id="snd" aria-label="Activer le son"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#fff"/><path id="sw" d="M17 9l4 6M21 9l-4 6" stroke="#fff" stroke-width="2"/><path id="sw2" d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14" fill="none" stroke="#fff" stroke-width="2" style="display:none"/></svg></button></div>
+<div class="bt"><div class="w">
+<div class="tag"><i></i>Champion du monde SWS électrique 2025</div>
+<h1>Baptiste <span>Vanderbeke</span></h1>
+<p>Pilote de 19 ans, 9 saisons de compétition et une ambition : une saison complète en Fun Cup. Coach karting sur toutes les pistes de Belgique.</p>
+<div class="ch">
+<a href="#coaching" data-go="coach" class="cc"><small>Je veux progresser</small><b>Coaching karting</b><span>Cours privés · analyse vidéo</span><i aria-hidden="true">→</i></a>
+<a href="#qui" data-go="spon" class="cc"><small>Je veux soutenir</small><b>Devenir partenaire</b><span>Sponsoring · saison Fun Cup</span><i aria-hidden="true">→</i></a>
+<a href="#teambuilding" data-go="event" class="cc"><small>Pour les entreprises</small><b>Team building</b><span>Sprint · endurance · Fun Cup</span><i aria-hidden="true">→</i></a>
+</div>
+</div></div>
+</div>
+<div class="w">
+<div class="stats">
+<div><b>19</b><span>ans</span></div>
+<div><b>9</b><span>saisons de compétition</span></div>
+<div><b>3</b><span>ans de coaching</span></div>
+<div><b>1</b><span>titre mondial SWS électrique</span></div>
+</div>
+</div>
+<div class="mq" aria-hidden="true"><div class="mqt"><span>Champion du monde SWS électrique 2025</span><span>Vainqueur 24h de Mariembourg</span><span>Vainqueur 24h de Prague</span><span>Vainqueur 24h de Spa-Francorchamps</span><span>Rotax Grand Finals Bahreïn</span><span>Objectif Fun Cup</span><span>Team building karting</span><span>Champion du monde SWS électrique 2025</span><span>Vainqueur 24h de Mariembourg</span><span>Vainqueur 24h de Prague</span><span>Vainqueur 24h de Spa-Francorchamps</span><span>Rotax Grand Finals Bahreïn</span><span>Objectif Fun Cup</span><span>Team building karting</span></div></div>
+<div class="chk"></div>
+</section>
+<main id="m">
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:start}
+.fiche{background:var(--alt);border-radius:10px;padding:26px;border-top:6px solid var(--red);position:relative;margin:-90px 18px 0;box-shadow:0 20px 50px #0003}
+.pt{aspect-ratio:4/5}.pt img{object-position:50% 20%}
+.fiche dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;margin:0}
+.fiche dt{color:var(--mute)}.fiche dd{margin:0;font-weight:700}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.vals div{border-left:3px solid var(--red);padding:4px 0 4px 14px}
+.vals b{display:block;font:800 italic 22px "Barlow Condensed",sans-serif}
+.vals span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.two{grid-template-columns:1fr}.vals{grid-template-columns:1fr}}
+</style>
+<section id="qui" data-c data-s data-e style="--c:4;--s:1;--e:4">
+<div class="w two">
+<div>
+<h2>Qui suis-je&nbsp;?</h2>
+<p class="lead">Je m'appelle Baptiste Vanderbeke, j'ai 19 ans et je roule en compétition depuis l'âge de 10 ans.</p>
+<p>Neuf saisons de karting m'ont appris l'essentiel : la régularité, la lecture de la piste, la gestion des pneus et la tête froide quand la course se joue à quelques dixièmes. Cette expérience m'a mené jusqu'au titre de champion du monde SWS électrique en 2025 et à plusieurs victoires en endurance, sur des 24 heures exigeantes en Belgique et à l'étranger.</p>
+<p>Depuis 3 ans, je partage tout ça en coaching. Débutants, pilotes loisir ou compétiteurs : j'adapte chaque séance au niveau et aux objectifs de chacun. Aujourd'hui, je veux franchir une nouvelle étape et passer à l'auto avec une saison complète en Fun Cup.</p>
+<div class="vals">
+<div><b>Régularité</b><span>Rouler vite, tour après tour, pendant 24 heures.</span></div>
+<div><b>Transmission</b><span>Expliquer simplement ce qui fait gagner du temps.</span></div>
+<div><b>Ambition</b><span>Une progression construite étape par étape.</span></div>
+</div>
+</div>
+<div class="qr"><figure class="ph pt" data-k="portrait"><figcaption>Portrait</figcaption></figure>
+<aside class="fiche">
+<h3>Fiche pilote</h3>
+<dl>
+<dt>Nom</dt><dd>Baptiste Vanderbeke</dd>
+<dt>Âge</dt><dd>19 ans</dd>
+<dt>Pays</dt><dd>Belgique</dd>
+<dt>Compétition</dt><dd>Depuis 9 ans</dd>
+<dt>Spécialités</dt><dd>Karting sprint & endurance</dd>
+<dt>Coaching</dt><dd>Depuis 3 ans, toute la Belgique</dd>
+<dt>Objectif</dt><dd>Saison complète en Fun Cup</dd>
+</dl>
+</aside></div>
+</div>
+</section>
+
+<style>
+#palmares{background:var(--asph);color:#fff}
+#palmares .lead{color:#b9bbc0}
+.pal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.pc{background:var(--asph2);border-radius:10px;padding:24px;position:relative;overflow:hidden;cursor:default;transition:transform .2s}
+.pc:hover{transform:translateY(-4px)}
+.pc.big{grid-column:span 2;background:var(--red)}
+.pc small{color:#c9cacf;font-weight:600}.pc.big small{color:#ffe1e1}
+.pc b{display:block;font:800 italic clamp(28px,3.4vw,44px)/1.05 "Barlow Condensed",sans-serif;margin:8px 0}
+.pc p{color:#c9cacf;margin:0;font-size:15px}.pc.big p{color:#fff}
+.pc.wide{grid-column:span 2;border-left:4px solid var(--red);background:linear-gradient(90deg,#17181cf2 30%,#17181c66),url(img/bahrein.jpg) 70% 40%/cover;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end}
+@media(max-width:860px){.pal{grid-template-columns:minmax(0,1fr)}.pc.big,.pc.wide{grid-column:auto}}
+</style>
+<section id="palmares" data-c data-s data-e style="--c:5;--s:2;--e:5">
+<div class="gh" aria-hidden="true">Champion du monde · 24 heures · Rotax Grand Finals · Champion du monde · 24 heures · Rotax Grand Finals ·</div>
+<div class="w">
+<h2>Palmarès</h2>
+<p class="lead">Des titres en sprint comme en endurance : la preuve d'une vitesse pure et d'une constance sur la durée.</p>
+<div class="pal">
+<div class="pc big"><small>2025</small><b>Champion du monde SWS électrique</b><p>Titre mondial dans la catégorie électrique de la Sodi World Series, face aux meilleurs pilotes du circuit international.</p></div>
+<div class="pc"><small>Endurance</small><b>Vainqueur 24h de Mariembourg</b><p>Sur le plus grand circuit outdoor de Belgique.</p></div>
+<div class="pc"><small>Endurance</small><b>Vainqueur 24h de Prague</b><p>Victoire à l'international, en République tchèque.</p></div>
+<div class="pc"><small>Endurance</small><b>Vainqueur 24h de Spa-Francorchamps</b><p>À deux pas du plus beau circuit du monde.</p></div>
+<div class="pc wide"><small>International · Bahreïn</small><b>Rotax Max Challenge Grand Finals</b><p>Participation aux RMCGF, la grande finale mondiale Rotax qui réunit les meilleurs pilotes de chaque pays.</p></div>
+<div class="pc"><small>Transmission</small><b>3 ans de coaching</b><p>Des pilotes de tous niveaux accompagnés partout en Belgique.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#galerie{background:var(--asph);color:#fff;padding-top:0}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal .ph{flex:0 0 min(82%,520px);aspect-ratio:3/2;scroll-snap-align:start}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin-bottom:14px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffff40;background:transparent;color:#fff;cursor:pointer;font-size:20px}
+</style>
+<section id="galerie" data-c data-s data-e style="--c:6;--s:3;--e:6">
+<div class="w">
+<div class="gnav"><button id="gp" aria-label="Photo précédente">‹</button><button id="gn" aria-label="Photo suivante">›</button></div>
+<div class="gal" id="gal">
+<figure class="ph" data-k="g1"><figcaption>Drapeau à damier</figcaption></figure>
+<figure class="ph" data-k="g2"><figcaption>Rotax Grand Finals, Bahreïn</figcaption></figure>
+<figure class="ph" data-k="g3"><figcaption>Kart électrique</figcaption></figure>
+<figure class="ph" data-k="g4"><figcaption>Karting indoor</figcaption></figure>
+</div>
+</div>
+</section>
+
+<style>
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;position:relative}
+.road div{padding:26px 20px 0 0;position:relative;border-top:4px solid var(--line)}
+.road div.on{border-top-color:var(--red)}
+.road div::before{content:"";position:absolute;top:-12px;left:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--line)}
+.road div.on::before{border-color:var(--red);background:var(--red)}
+.road small{color:var(--red2);font-weight:700}
+.road b{display:block;font:800 italic 26px/1.1 "Barlow Condensed",sans-serif;margin:4px 0 8px}
+.road p{color:var(--mute);font-size:15px}
+.goal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.road{grid-template-columns:1fr;border-left:4px solid var(--line);margin-left:8px}.road div{border-top:0;padding:0 0 26px 26px}.road div::before{left:-12px;top:2px}.goal{grid-template-columns:1fr}}
+</style>
+<section id="objectif" data-s style="--s:4">
+<div class="w">
+<div class="goal">
+<div>
+<h2>Objectif : une saison complète en Fun Cup</h2>
+<p class="lead">La Fun Cup, c'est l'endurance en voiture, des grilles bien remplies et des courses sur les circuits mythiques comme Spa-Francorchamps. C'est la suite logique de mon parcours en endurance karting.</p>
+<p>Je ne veux pas simplement y participer : je veux arriver prêt. C'est pourquoi la saison se construit dès maintenant, avec une préparation sérieuse en amont et des partenaires qui croient au projet.</p>
+<a class="btn" href="#sponsors">Soutenir le projet</a>
+</div>
+<figure class="ph" data-k="funcup" style="aspect-ratio:4/3"><figcaption>Photo Fun Cup</figcaption></figure>
+</div>
+<div class="road">
+<div class="on"><small>Maintenant</small><b>Préparation physique & mentale</b><p>Endurance, cou, réflexes et gestion de l'effort pour des relais longs.</p></div>
+<div class="on"><small>Avant-saison</small><b>Simulateur & analyse data</b><p>Apprentissage des circuits du calendrier et des références de la voiture.</p></div>
+<div><small>Avant-saison</small><b>Tests & roulages</b><p>Prise en main de la Fun Cup, réglages et travail en équipe.</p></div>
+<div><small>Saison</small><b>Saison complète en Fun Cup</b><p>Toutes les manches, avec mes partenaires visibles à chaque course.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#sponsors{background:var(--alt)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:36px 0 56px}
+.why div{background:var(--card);border-radius:10px;padding:24px;border:1px solid var(--line)}
+.why svg{margin-bottom:12px}
+.why b{display:block;font:800 italic 24px/1.1 "Barlow Condensed",sans-serif;margin-bottom:8px}
+.why p{color:var(--mute);margin:0;font-size:15px}
+.viz{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;background:var(--asph);color:#fff;border-radius:14px;padding:28px}
+.pk{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.pk button{min-height:44px;padding:0 16px;border-radius:40px;border:2px solid #ffffff38;background:transparent;color:#fff;font:700 15px Barlow,sans-serif;cursor:pointer}
+.pk button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.cv{position:relative;aspect-ratio:600/260;border-radius:8px;overflow:hidden;background:#0f1013}
+.cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.cv.has .lin{display:none}
+.lin{position:absolute;inset:0;width:100%;height:100%}
+.z{position:absolute;border:1.5px dashed #ffffff70;background:#ffffff08;border-radius:3px;cursor:pointer;padding:0;color:#fff;font:600 12px Barlow,sans-serif;display:grid;place-items:center;transition:background .25s,border-color .25s}
+.z.on{background:#e3100fcc;border:1.5px solid #fff}
+.z span{padding:2px 6px}
+.extra{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.extra span{padding:8px 12px;border-radius:6px;background:#ffffff10;color:#9ea0a6;font-weight:600;font-size:14px;border:1px solid #ffffff1c}
+.extra span.on{background:#ffd400;color:#16171a;border-color:#ffd400}
+#pkd h3{font-size:34px;font-style:italic;margin-bottom:6px}
+#pkd p{color:#c9cacf}
+#pkd ul{list-style:none;padding:0;margin:0 0 20px}
+#pkd li{padding:9px 0 9px 28px;border-bottom:1px solid #ffffff18;position:relative}
+#pkd li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:12px;background:var(--red);transform:skewX(-14deg)}
+.budget{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:56px;align-items:start}
+.bl div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.bl b{font-weight:700}.bl span{color:var(--mute);text-align:right}
+@media(max-width:900px){.why{grid-template-columns:1fr}.viz,.budget{grid-template-columns:1fr}}
+</style>
+<section id="sponsors" data-s style="--s:5">
+<div class="w">
+<h2>Devenez partenaire</h2>
+<p class="lead">Une saison en Fun Cup demande un budget que je ne peux pas réunir seul. En échange, je vous offre bien plus qu'un logo sur une voiture : une vraie présence, sur la piste, en ligne et auprès de vos équipes.</p>
+<div class="why">
+<div><svg width="34" height="34" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="#e3100f" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="#e3100f"/></svg><b>Visibilité sur circuit</b><p>Votre marque sur la voiture, la combinaison et le casque, devant le public, les équipes et les caméras des grands rendez-vous d'endurance.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M9 9l6 3-6 3z" fill="#e3100f"/></svg><b>Contenu sur les réseaux</b><p>Onboards, coulisses, résultats et remerciements : votre marque apparaît dans le contenu que je publie toute la saison.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.5" fill="none" stroke="#e3100f" stroke-width="2"/><circle cx="17" cy="9" r="2.5" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 1.5-5 4-5s4 2 4 5" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>Expérience pour vos équipes</b><p>Une journée karting coachée par un champion du monde pour vos collaborateurs ou clients : un team building qui marque les esprits.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>Image jeune et ambitieuse</b><p>Associez votre entreprise à un projet sportif belge, à la performance et à une progression que vous suivez de l'intérieur.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>Un réseau de passionnés</b><p>Mes élèves en coaching, les clubs et les paddocks de karting : une communauté locale qui découvre votre marque.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M8 9h8M8 12h5" stroke="#e3100f" stroke-width="2"/></svg><b>Un suivi transparent</b><p>Un compte-rendu après chaque course avec les résultats, les photos et les publications où vous apparaissez.</p></div>
+</div>
+
+<div class="comm rv" id="comm"></div>
+<h3 style="font-size:32px;font-style:italic">Visualisez votre visibilité</h3>
+<p class="lead" style="margin-bottom:22px">Choisissez une formule : les emplacements de votre logo s'allument sur la voiture. Touchez une zone pour voir dans quelle formule elle est incluse.</p>
+<div class="viz">
+<div>
+<div class="pk" id="pk" role="group" aria-label="Formules de partenariat"></div>
+<div class="cv" id="cv" data-k="sponsor">
+<svg class="lin" viewBox="0 0 600 260" aria-hidden="true"><path d="M40 222H570" stroke="#ffffff22"/><path d="M60 195C60 152 92 132 142 127 172 72 232 47 302 47 382 47 432 77 462 127 512 132 545 152 545 195H493M117 195H60M193 195H417" fill="none" stroke="#ffffff70" stroke-width="1.5"/><path d="M178 127C202 86 246 66 300 66 358 66 398 88 424 127Z M298 66V127" fill="none" stroke="#ffffff45" stroke-width="1.2"/><circle cx="155" cy="198" r="36" fill="none" stroke="#ffffff70" stroke-width="1.5"/><circle cx="155" cy="198" r="15" fill="none" stroke="#ffffff40"/><circle cx="455" cy="198" r="36" fill="none" stroke="#ffffff70" stroke-width="1.5"/><circle cx="455" cy="198" r="15" fill="none" stroke="#ffffff40"/></svg>
+<button class="z" data-z="toit" style="left:36.7%;top:16%;width:27.5%;height:10%"><span>Toit</span></button>
+<button class="z" data-z="porte" style="left:40.8%;top:51.5%;width:28.3%;height:17%"><span>Portière</span></button>
+<button class="z" data-z="capot" style="left:77%;top:49%;width:14%;height:25%"><span>Capot</span></button>
+<button class="z" data-z="arriere" style="left:10%;top:49%;width:13.7%;height:25%"><span>Arrière</span></button>
+<button class="z" data-z="bas" style="left:26.7%;top:70.5%;width:47.5%;height:5.5%" aria-label="Bas de caisse"></button>
+</div>
+<p class="note" style="color:#8d9096;margin:6px 0 0">Bas de caisse : bande sous les portières.</p>
+<div class="extra" id="ex"></div>
+</div>
+<div id="pkd" aria-live="polite"></div>
+</div>
+
+<div class="budget">
+<div>
+<h3 style="font-size:32px;font-style:italic">Où va votre soutien</h3>
+<p class="lead">Chaque euro investi sert directement la performance. Le détail du budget est présenté dans le dossier de sponsoring.</p>
+<a class="btn" id="dos" href="#">Demander le dossier sponsoring</a>
+</div>
+<div class="bl">
+<div><b>Inscriptions</b><span>Engagements aux manches du championnat</span></div>
+<div><b>Voiture & équipe</b><span>Location, préparation et assistance</span></div>
+<div><b>Pneus & carburant</b><span>Consommables de chaque week-end</span></div>
+<div><b>Sécurité</b><span>Casque, combinaison, équipement homologué</span></div>
+<div><b>Préparation</b><span>Simulateur, roulages, préparation physique</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.soc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.soc a{display:block;text-decoration:none;background:var(--alt);border-radius:10px;padding:22px;border-bottom:4px solid var(--red);transition:transform .2s}
+.soc a:hover{transform:translateY(-4px)}
+.soc b{display:block;font:800 italic 26px "Barlow Condensed",sans-serif;margin:10px 0 2px}
+.soc span{color:var(--mute);font-size:17px;font-weight:600}
+.soc .fol{display:block;margin-top:14px;font:600 16px Barlow,sans-serif;color:var(--mute)}.soc .fol i{display:block;font:800 italic clamp(44px,6vw,64px)/1 "Barlow Condensed",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.soc a::after{content:"Suivre →";display:block;margin-top:14px;color:var(--red2);font-weight:700}
+.cont{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.cont div{padding:18px 0;border-top:2px solid var(--ink)}
+.cont b{font-size:18px}.cont p{color:var(--mute);margin:6px 0 0;font-size:15px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:860px){.soc{grid-template-columns:repeat(2,minmax(0,1fr))}.cont{grid-template-columns:1fr}}
+</style>
+<section id="reseaux" data-s style="--s:6">
+<div class="w">
+<h2>Suivez l'aventure</h2>
+<p class="lead">Les réseaux sont la vitrine du projet : c'est là que mes partenaires gagnent en visibilité chaque semaine, bien au-delà des week-ends de course.</p>
+<div class="soc" id="soc"></div>
+<p class="note" id="socn">Liens et noms de comptes à compléter.</p>
+<div class="cont">
+<div><b>Onboards & analyses</b><p>Tours embarqués commentés, trajectoires et conseils de pilotage.</p></div>
+<div><b>Coulisses</b><p>Préparation, paddock, vie d'équipe et avant-course.</p></div>
+<div><b>Partenaires mis en avant</b><p>Publications dédiées, mentions et remerciements après chaque course.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#coaching{background:var(--asph);color:#fff}
+#coaching .lead{color:#b9bbc0}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
+.of{background:var(--asph2);border-radius:12px;padding:28px;border:2px solid transparent}
+.of.hl{border-color:var(--red)}
+.of .d{font:800 italic 64px/1 "Barlow Condensed",sans-serif}
+.of .p{font-size:20px;margin:6px 0 16px}.of .p b{color:#fff;font-size:30px;font-family:"Barlow Condensed";font-style:italic}
+.of ul{padding:0;list-style:none;margin:0 0 22px;color:#d6d7da}
+.of li{padding:7px 0 7px 26px;position:relative}
+.of li::before{content:"";position:absolute;left:0;top:14px;width:12px;height:12px;background:var(--red);transform:skewX(-14deg)}
+.of .btn{width:100%}
+.work{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.work div{border-top:3px solid var(--red);padding-top:14px}
+.work b{display:block;font:800 italic 22px "Barlow Condensed",sans-serif}
+.work p{color:#b9bbc0;font-size:15px;margin:4px 0 0}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.who span{background:#ffffff12;border-radius:40px;padding:8px 16px;font-weight:600}
+@media(max-width:860px){.offers{grid-template-columns:1fr}.work{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="coaching" data-c style="--c:1">
+<div class="gh" aria-hidden="true">Coaching · Trajectoires · Freinages · Chronos · Coaching · Trajectoires · Freinages ·</div>
+<div class="w">
+<h2>Coaching karting privé</h2>
+<p class="lead">Deux façons de progresser avec moi : en piste, sur le circuit de votre choix partout en Belgique, ou à distance, en analysant ensemble votre vidéo embarquée.</p>
+<div class="ch cch">
+<a href="#piste" class="cc"><small>Sur le circuit de votre choix</small><b>Coaching en piste</b><span>Séances d'1 ou 2 h · devis immédiat</span><i aria-hidden="true">↓</i></a>
+<a href="#analyse" class="cc"><small>À distance, en visio</small><b>Analyse vidéo accompagnée</b><span>1 h · 30 € · fiche de progression</span><i aria-hidden="true">↓</i></a>
+</div>
+<div class="offers" id="piste" style="scroll-margin-top:90px">
+<div class="of"><div class="d">1 heure</div><div class="p"><b>50 €</b> de coaching</div>
+<ul><li>Briefing et objectifs de la séance</li><li>3 sessions de roulage coachées</li><li>Analyse des trajectoires et des freinages</li><li>Débriefing et axes de travail</li></ul>
+<a class="btn" href="#devis" data-d="1">Devis pour 1 heure</a></div>
+<div class="of hl"><div class="d">2 heures</div><div class="p"><b>80 €</b> de coaching</div>
+<ul><li>4 sessions de roulage coachées</li><li>Débriefings plus complets entre chaque session</li><li>Analyse approfondie : trajectoires, freinages, gestion de course</li><li>Plan de progression personnalisé</li></ul>
+<a class="btn" href="#devis" data-d="2">Devis pour 2 heures</a></div>
+</div>
+<p class="note" style="color:#9ea0a6">Les sessions de roulage du coach sont à régler directement au karting, au tarif du circuit. Le déplacement est calculé automatiquement dans le devis.</p>
+<div class="who"><span>Débutants</span><span>Pilotes loisir</span><span>Compétiteurs</span><span>Préparation d'endurance</span><span>Groupes & entreprises</span></div>
+<div class="work">
+<div><b>Observer</b><p>Je vous regarde rouler et repère où le temps se perd.</p></div>
+<div><b>Montrer</b><p>Je roule devant vous pour vous montrer la bonne trajectoire.</p></div>
+<div><b>Corriger</b><p>Points de freinage, regard, entrées et sorties de virage.</p></div>
+<div><b>Mesurer</b><p>On compare vos chronos avant et après pour voir le gain.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#devis{background:var(--bg)}
+.dv{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:32px;align-items:start}
+.stp{background:var(--alt);border-radius:12px;padding:24px;margin-bottom:16px}
+.stp h3{font-size:26px;font-style:italic;display:flex;gap:10px;align-items:center}
+.stp h3 i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 16px Barlow}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts button{text-align:left;min-height:64px;padding:12px 16px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 16px Barlow,sans-serif;cursor:pointer}
+.opts button b{display:block;font:800 italic 26px "Barlow Condensed",sans-serif}
+.opts button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mapw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+#map{width:100%;height:auto;background:var(--card);border-radius:8px;border:1px solid var(--line)}
+#map .c{cursor:pointer}
+#map .c circle{fill:var(--ink);stroke:var(--card);stroke-width:3}
+#map .c.on circle{fill:var(--red)}
+#map text{font:600 11px Barlow,sans-serif;fill:var(--mute)}
+#map .c.on text{fill:var(--ink);font-weight:700}
+.cl{display:flex;flex-direction:column;gap:6px;max-height:390px;overflow:auto;padding-right:4px}
+.cl button{display:flex;justify-content:space-between;gap:10px;text-align:left;min-height:48px;padding:8px 12px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
+.cl button small{display:block;color:var(--mute);font-weight:500}
+.cl button em{font-style:normal;color:var(--mute);white-space:nowrap}
+.cl button span{flex:1 1 auto;overflow-wrap:anywhere}.cl button em{flex:none}
+.cl button[aria-pressed=true]{border-color:var(--red)}
+label{display:block;font-weight:600;margin:12px 0 6px}
+input,select,textarea{width:100%;font:16px Barlow,sans-serif;padding:12px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+#km2w{display:none}
+.lk{display:flex;gap:8px}.lk input{flex:1}.lk .btn{flex:none}#lks.ok{color:var(--ink);font-weight:600}#lks.ko{color:var(--red2)}
+.fh{font-size:14px;color:var(--mute);margin:10px 0 0}
+#fe{color:var(--red2);font-weight:700;min-height:8px;margin:8px 0}
+.send{width:100%;min-height:56px;font-size:18px}
+#fok{margin-top:16px;background:var(--card);border:2px solid var(--red);border-radius:10px;padding:18px}
+#fok p{margin:6px 0;color:var(--mute)}#fok .ad{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
+input:user-invalid{border-color:var(--red)}
+.sum{position:sticky;top:80px;background:var(--asph);color:#fff;border-radius:12px;overflow:hidden}
+.sum .in{padding:24px}
+.sum h3{font-size:30px;font-style:italic}
+.ln{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #ffffff1c}
+.ln span{color:#c9cacf}.ln b{white-space:nowrap}
+.tot{display:flex;justify-content:space-between;align-items:end;gap:12px;padding:18px 0 6px}
+.tot span{font-weight:600}
+.tot b{font:800 italic 56px/1 "Barlow Condensed",sans-serif;color:#fff;display:inline-block}
+.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1)}@keyframes pop{40%{transform:scale(1.08);color:#ffd400}}
+.sess{background:#ffffff12;border-left:4px solid #ffd400;padding:12px 14px;border-radius:4px;margin:14px 0;font-size:15px}
+details{margin-top:10px;font-size:14px;color:#b9bbc0}
+summary{cursor:pointer;font-weight:600;color:#fff;min-height:32px}
+.calc div{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+.acts{display:grid;gap:10px;margin-top:18px}
+.acts .o{color:#fff}
+#ok{min-height:22px;font-weight:600;color:#ffd400;margin-top:8px}
+.prev{white-space:pre-wrap;background:#0009;border-radius:8px;padding:12px;font-size:13px;color:#d6d7da;max-height:220px;overflow:auto;margin-top:12px}
+@media(max-width:960px){.dv{grid-template-columns:1fr}.sum{position:static}}
+@media(max-width:600px){.mapw{grid-template-columns:1fr}.opts.three{grid-template-columns:1fr}.g2{grid-template-columns:1fr}.cl{max-height:none}}
+</style>
+<section id="devis" data-c style="--c:2">
+<div class="w">
+<h2>Votre devis en 30 secondes</h2>
+<p class="lead">Choisissez la durée et le circuit : le coût du coaching et du déplacement se calculent tout seuls. Aucune surprise.</p>
+<div class="dv">
+<div>
+<div class="stp">
+<h3><i>1</i>Durée du coaching</h3>
+<div class="opts" id="dur">
+<button data-v="1" aria-pressed="false"><b>1 heure</b>50 € · 3 sessions du coach</button>
+<button data-v="2" aria-pressed="false"><b>2 heures</b>80 € · 4 sessions du coach</button>
+</div>
+</div>
+<div class="stp">
+<h3><i>2</i>Le circuit</h3>
+<div class="mapw">
+<svg id="map" viewBox="0 0 410 340" role="img" aria-label="Carte schématique de la Belgique avec les circuits de karting"></svg>
+<div class="cl" id="cl"></div>
+</div>
+<div id="km2w"><label for="lieu">Nom du karting</label><div class="lk"><input id="lieu" type="text" autocomplete="off" placeholder="Ex. Kartbaan Lommel, karting de Mettet…"><button type="button" class="btn" id="lkb">Rechercher</button></div><p class="fh" id="lks" aria-live="polite">Indiquez le nom du karting (et la ville si possible) : l'adresse et le déplacement sont calculés automatiquement.</p><input id="km2" type="hidden"></div>
+</div>
+<div class="stp">
+<h3><i>3</i>Votre profil</h3>
+<div class="opts three" id="niv">
+<button data-v="Débutant" aria-pressed="false"><b>Débutant</b>Premiers tours</button>
+<button data-v="Loisir" aria-pressed="false"><b>Loisir</b>Je roule de temps en temps</button>
+<button data-v="Compétition" aria-pressed="false"><b>Compétition</b>Je cherche les dixièmes</button>
+</div>
+<div class="g2">
+<div style="grid-column:1/-1"><label for="np">Nombre de pilotes</label><select id="np"><option value="1 pilote">1 pilote</option><option value="2 pilotes">2 pilotes</option><option value="3 pilotes ou plus">3 pilotes ou plus</option></select><p class="fh" id="npn" hidden>* En raison du nombre de pilotes, le coaching sera plus général et moins ciblé par personne.</p></div>
+</div>
+</div>
+<form class="stp" id="contact" novalidate>
+<h3><i>4</i>Envoyer ma demande</h3>
+<div class="g2">
+<div><label for="nm">Nom et prénom *</label><input id="nm" autocomplete="name" required></div>
+<div><label for="em">E-mail</label><input id="em" type="email" autocomplete="email" inputmode="email"></div>
+<div><label for="ph">Téléphone</label><input id="ph" type="tel" autocomplete="tel" inputmode="tel"></div>
+<div><label for="dt">Date souhaitée</label><input id="dt" type="date"></div>
+</div>
+<label for="ms">Un objectif, une question ?</label><textarea id="ms" placeholder="Ex. je veux descendre sous les 50 secondes à Mariembourg"></textarea>
+<p class="fh">* Indiquez au moins un e-mail ou un téléphone pour que je puisse vous répondre.</p>
+<div id="fe" role="alert"></div>
+<button class="btn send" type="submit">J'envoie ma demande</button>
+<div id="fok" hidden>
+<b>Votre demande est prête.</b>
+<p>Votre messagerie s'est ouverte avec le message déjà rédigé pour <span class="ad"></span> : il ne vous reste qu'à appuyer sur « Envoyer ».</p>
+<p>Rien ne s'est ouvert ? Copiez la demande et envoyez-la à <span class="ad"></span>.</p>
+<button class="btn o" type="button" id="cp2">Copier la demande</button>
+</div>
+</form>
+</div>
+<aside class="sum" aria-live="polite">
+<div class="chk"></div>
+<div class="in">
+<h3>Votre estimation</h3>
+<div class="ln"><span id="l1">Coaching</span><b id="v1">—</b></div>
+<div class="ln"><span id="l2">Déplacement</span><b id="v2">—</b></div>
+<div class="tot"><span>Total coaching + déplacement</span><b id="vt">—</b></div>
+<div class="sess" id="vs">Choisissez une durée pour voir le nombre de sessions du coach à prévoir.</div>
+<p class="note" id="npn2" style="color:#c9cacf;margin:0 0 6px" hidden>* Coaching de groupe : plus général, moins ciblé par personne.</p>
+<div class="acts">
+<a class="btn" href="#contact">Envoyer ma demande</a>
+<a class="btn o" id="wa" href="#" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+<button class="btn o" id="cp">Copier ma demande</button>
+</div>
+<div id="ok"></div>
+<div class="note" style="color:#9ea0a6" id="cinfo"></div>
+<div class="prev" id="pv"></div>
+</div>
+</aside>
+</div>
+</div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.how div{background:var(--alt);border-radius:10px;padding:24px;position:relative;overflow:hidden}
+.how b{display:block;font:800 italic 26px "Barlow Condensed",sans-serif;margin-bottom:6px}
+.how p{color:var(--mute);margin:0}
+.how svg{margin-bottom:10px}
+@media(max-width:860px){.how{grid-template-columns:1fr}}
+</style>
+<section id="etapes" data-c style="--c:2;padding-top:20px">
+<div class="w">
+<h2>Comment ça se passe</h2>
+<div class="how">
+<div><svg width="32" height="32" viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>Vous envoyez votre demande</b><p>Via le devis ci-dessus, par WhatsApp ou par e-mail.</p></div>
+<div><svg width="32" height="32" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#e3100f" stroke-width="2"/></svg><b>Je confirme la date</b><p>Je vérifie les disponibilités du circuit et je vous confirme le montant.</p></div>
+<div><svg width="32" height="32" viewBox="0 0 24 24"><path d="M5 21V4M5 4h13l-3 4 3 4H5" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>On roule</b><p>Rendez-vous au karting : briefing, sessions coachées et débriefing.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#faq{background:var(--alt)}
+.fq{max-width:860px;margin-top:24px}
+.fq details{background:var(--card);border-radius:8px;margin-bottom:10px;border:1px solid var(--line);color:var(--ink);font-size:16px;margin-top:0}
+.fq summary{list-style:none;padding:18px 52px 18px 20px;font-weight:700;color:var(--ink);position:relative;min-height:44px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:20px;top:12px;font:800 28px Barlow;color:var(--red)}
+.fq details[open] summary::after{content:"–"}
+.fq p{padding:0 20px 18px;margin:0;color:var(--mute)}
+</style>
+<section id="faq" data-c style="--c:7">
+<div class="w">
+<h2>Questions fréquentes</h2>
+<div class="fq">
+<details><summary>Pourquoi dois-je payer les sessions du coach ?</summary><p>Pour vous coacher efficacement, je roule avec vous : je vous montre les trajectoires et je vous observe en piste. Pour un coaching d'1 heure, prévoyez 3 sessions de roulage pour moi. Le prix dépend du karting, c'est pour cela qu'il n'est pas inclus dans le devis : vous le réglez directement au circuit.</p></details>
+<details><summary>Comment sont calculés les frais de déplacement ?</summary><p>Le montant dépend de la distance jusqu'au circuit et s'affiche directement dans le devis, dès que vous choisissez la piste.</p></details>
+<details><summary>Mon circuit n'est pas dans la liste, c'est possible ?</summary><p>Oui. Choisissez « Autre circuit » dans le devis et indiquez simplement le nom du karting : son adresse est recherchée et le déplacement est calculé automatiquement. Je vous confirme ensuite le montant exact.</p></details>
+<details><summary>Faut-il avoir de l'expérience ?</summary><p>Non. Le coaching s'adapte à tous les niveaux, du premier tour de piste jusqu'à la préparation d'une course.</p></details>
+<details><summary>Comment devenir sponsor ?</summary><p>Écrivez-moi à baptistevanderbeke0@gmail.com, appelez-moi au 0468 07 59 35 ou contactez-moi sur Instagram (@baptiste.vdbk) : je vous envoie le dossier de sponsoring complet avec les formules et le calendrier de la saison.</p></details>
+</div>
+</div>
+</section>
+
+<style>
+#teambuilding{padding-bottom:40px}
+.tbh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.tbh h2{font-size:clamp(46px,7vw,92px)}
+.tbh h2 em{color:var(--red);font-style:italic}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--red2);margin-bottom:14px}
+.kick::before{content:"";width:28px;height:3px;background:var(--red)}
+.tbh .ph{aspect-ratio:4/5}
+.tbs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tbs span{border:2px solid var(--line);border-radius:40px;padding:8px 16px;font-weight:700;font-size:15px}
+.evs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.ev{position:relative;display:flex;flex-direction:column;background:var(--asph);color:#fff;border-radius:14px;padding:26px;overflow:hidden;isolation:isolate}
+.ev::before{content:"";position:absolute;inset:auto -30% -60% auto;width:220px;height:220px;border-radius:50%;background:var(--red);opacity:.18;z-index:-1;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ev:hover::before{transform:scale(1.6)}
+.ev.mesure{background:var(--red)}.ev.mesure::before{background:#fff}
+.ev svg{margin-bottom:16px}
+.ev b{font:800 italic 32px/1.05 "Barlow Condensed",sans-serif;margin-bottom:10px}
+.ev p{color:#c9cacf;font-size:15px;flex:1}.ev.mesure p{color:#ffe1e1}
+.ev .tg{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px}
+.ev .tg span{font-size:13px;font-weight:700;background:#ffffff18;border-radius:4px;padding:4px 8px}
+.ev button{min-height:48px;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font:700 16px Barlow,sans-serif;cursor:pointer;transition:background .3s,color .3s}
+.ev button:hover{background:#fff;color:#16171a}
+.whyt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:56px;padding-top:36px;border-top:1px solid var(--line)}
+.whyt b{display:block;font:800 italic 24px "Barlow Condensed",sans-serif;margin-bottom:6px}
+.whyt p{color:var(--mute);font-size:15px;margin:0}
+.whyt div{border-left:3px solid var(--red);padding-left:16px}
+@media(max-width:1000px){.evs{grid-template-columns:repeat(2,minmax(0,1fr))}.whyt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.tbh{grid-template-columns:1fr}.tbh .ph{aspect-ratio:4/3}}
+@media(max-width:560px){.evs,.whyt{grid-template-columns:1fr}}
+</style>
+<section id="teambuilding" data-e style="--e:1">
+<div class="w">
+<div class="tbh">
+<div>
+<div class="kick">Pour les entreprises</div>
+<h2>Team building <em>karting</em></h2>
+<p class="lead">Offrez à vos équipes une journée qu'elles n'oublieront pas. J'organise des évènements karting et Fun Cup clé en main pour les sociétés, les groupes et les associations : de la piste au podium, je m'occupe de tout avec le circuit.</p>
+<div class="tbs"><span>Cohésion d'équipe</span><span>Encadré par un champion du monde</span><span>Partout en Belgique</span></div>
+<div class="cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px"><a class="btn" href="#organiser">Organiser mon évènement</a></div>
+</div>
+<figure class="ph" data-k="team"><figcaption>Photo évènement</figcaption></figure>
+</div>
+<div class="evs">
+<div class="ev"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><b>Sprint</b><p>Qualifications, courses courtes et podium : un format intense et accessible à tous, parfait pour lancer la compétition entre collègues.</p><div class="tg"><span>Compétition</span><span>Tous niveaux</span></div><button data-ev="sprint">Organiser un sprint →</button></div>
+<div class="ev"><svg width="38" height="38" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M12 9v4l3 2M9 2h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><b>Endurance</b><p>Vos équipes se relaient au volant, gèrent les arrêts et construisent une stratégie ensemble. La cohésion à l'état pur.</p><div class="tg"><span>Esprit d'équipe</span><span>Stratégie</span></div><button data-ev="endurance">Organiser une endurance →</button></div>
+<div class="ev"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M3 16v-3l3-5h9l4 5h2v3M3 16h18" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7" cy="17" r="2" fill="#fff"/><circle cx="17" cy="17" r="2" fill="#fff"/></svg><b>Baptême en Fun Cup</b><p>Les sensations d'une vraie voiture de course d'endurance, encadrées par un pilote. Une expérience rare à offrir à vos équipes ou à vos clients.</p><div class="tg"><span>Demi-journée ou journée</span><span>Catering possible</span></div><button data-ev="bapteme">Organiser un baptême →</button></div>
+<div class="ev mesure"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18" stroke="#fff" stroke-width="1.8"/></svg><b>Sur mesure</b><p>Une idée, un format, un lieu particulier ? Décrivez votre projet : j'étudie sa faisabilité et je vous réponds.</p><div class="tg"><span>Sur demande</span></div><button data-ev="mesure">Faire une demande →</button></div>
+</div>
+<div class="whyt">
+<div><b>Fédérer vos équipes</b><p>Le sport auto se gagne ensemble : communication, confiance et entraide en piste.</p></div>
+<div><b>Un encadrement expert</b><p>Briefing, conseils de pilotage et suivi par un pilote champion du monde.</p></div>
+<div><b>Clé en main</b><p>Réservation du circuit, organisation des courses, classement et podium.</p></div>
+<div><b>Pour tous</b><p>Débutants ou passionnés, chacun trouve sa place et s'amuse.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#organiser{background:var(--alt)}
+.of2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-top:30px;align-items:start}
+.etb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.etb button{min-height:54px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 italic 20px "Barlow Condensed",sans-serif;cursor:pointer;transition:border-color .3s,background .3s,color .3s}
+.etb button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.wz{background:var(--card);border-radius:14px;padding:28px;border:1px solid var(--line);overflow:hidden;min-height:430px;display:flex;flex-direction:column}
+.wp{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700;color:var(--mute);font-size:14px}
+.wb{height:6px;background:var(--line);border-radius:6px;margin:10px 0 26px;overflow:hidden}
+.wb i{display:block;height:100%;background:var(--red);border-radius:6px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+#wq{flex:1}
+#wq h3{font-size:clamp(28px,3.4vw,38px);font-style:italic}
+#wq .hint{color:var(--mute);margin-bottom:20px;display:flex;gap:10px}
+#wq .hint::before{content:"i";flex:none;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 13px/22px Barlow;text-align:center;font-style:normal}
+.wq-in{animation:wqi .55s cubic-bezier(.2,.7,.2,1) both}.wq-back{animation:wqb .55s cubic-bezier(.2,.7,.2,1) both}
+@keyframes wqi{from{opacity:0;transform:translateX(50px)}}@keyframes wqb{from{opacity:0;transform:translateX(-50px)}}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:56px;height:56px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 26px Barlow;cursor:pointer}
+.stepper button:hover{border-color:var(--red)}
+.stepper input{width:120px;text-align:center;font:800 italic 44px "Barlow Condensed",sans-serif;padding:4px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{min-height:52px;padding:0 20px;border-radius:40px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 16px Barlow,sans-serif;cursor:pointer;transition:all .25s}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cat{margin-top:18px;border-left:4px solid #ffd400;background:var(--alt);padding:12px 14px;border-radius:4px;font-size:15px}
+.wn{display:flex;justify-content:space-between;gap:10px;margin-top:26px}
+.wn .btn{min-width:140px}
+#wnx{margin-left:auto}
+.wer{color:var(--red2);font-weight:700;min-height:22px;margin-top:10px}
+.rc{position:sticky;top:80px;background:var(--asph);color:#fff;border-radius:14px;overflow:hidden}
+.rc .in{padding:24px}
+.rc h3{font-size:28px;font-style:italic}
+.rc dl{margin:0}
+.rc div.r{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid #ffffff1c;transition:background .4s}
+.rc dt{color:#b9bbc0}.rc dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+.rc .flash{background:#ffd40026}
+.rc .nt{color:#9ea0a6;font-size:14px;margin:16px 0 0}
+#ews{margin-top:18px;background:var(--card);border:2px solid var(--red);border-radius:10px;padding:18px}
+#ews p{margin:6px 0;color:var(--mute)}
+@media(max-width:900px){.of2{grid-template-columns:1fr}.rc{position:static}}
+@media(max-width:560px){.etb{grid-template-columns:repeat(2,minmax(0,1fr))}.wz{padding:20px;min-height:0}.wn .btn{min-width:0;flex:1}}
+</style>
+<section id="organiser" data-e style="--e:2">
+<div class="w">
+<h2>Organisez votre évènement</h2>
+<p class="lead">Choisissez un format et répondez à quelques questions, une à la fois. Chaque évènement est unique : je vous recontacte avec une proposition adaptée et un prix sur mesure.</p>
+<div class="of2">
+<div>
+<div class="etb" role="tablist" aria-label="Type d'évènement" id="etb"></div>
+<div class="wz" id="wz">
+<div class="wp"><span id="wpt"></span><span id="wpn"></span></div>
+<div class="wb"><i id="wbi" style="width:0"></i></div>
+<div id="wq"></div>
+<div class="wer" id="wer" role="alert"></div>
+<div class="wn"><button class="btn o" id="wbk" type="button">← Retour</button><button class="btn" id="wnx" type="button">Suivant →</button></div>
+</div>
+</div>
+<aside class="rc"><div class="chk"></div><div class="in"><h3>Votre demande</h3><dl id="rcl"></dl><p class="nt">Pas de prix fixe : chaque évènement est chiffré sur mesure selon le circuit, le nombre de participants et la durée.</p></div></aside>
+</div>
+</div>
+</section>
+
+<style>
+.lgs{position:fixed;left:14px;bottom:14px;z-index:70;display:flex;background:#16171ae6;border:1px solid #ffffff2a;border-radius:40px;padding:3px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 24px #0005}
+.lgs button{border:0;background:none;color:#c9cacf;font:700 13px Barlow,sans-serif;min-width:44px;min-height:36px;border-radius:40px;cursor:pointer;transition:background .25s,color .25s}
+.lgs button[aria-pressed=true]{background:var(--red);color:#fff}
+html[lang=nl] .soc a::after{content:"Volgen →"}
+.comm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--asph);color:#fff;border-radius:14px;margin:0 0 56px;overflow:hidden}
+.comm div{padding:24px 26px;border-left:1px solid #ffffff1c}.comm div:first-child{border-left:0}
+.comm b{display:block;font:800 italic clamp(40px,5vw,60px)/1 "Barlow Condensed",sans-serif;margin-bottom:4px}.comm div:last-child b{color:var(--red)}
+.comm span{color:#b9bbc0}
+@media(max-width:700px){.comm{grid-template-columns:1fr}.comm div{border-left:0;border-top:1px solid #ffffff1c}.comm div:first-child{border-top:0}}
+#avis{background:var(--bg)}#avis.empty{display:none!important}
+.avs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.av{background:var(--alt);border-radius:12px;padding:24px;border-top:4px solid var(--red)}
+.av .st{color:#e0a800;letter-spacing:3px;font-size:18px}.av p{font-size:17px;margin:10px 0 14px}.av b{display:block}.av small{color:var(--mute)}
+#analyse{background:var(--bg)}
+.cch{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:820px!important;margin:30px 0 8px}
+.cch .cc{background:#ffffff0d;padding-top:20px;padding-bottom:20px}.cch .cc b{font-size:32px}.cch .cc:hover i{transform:translate(0,calc(-50% + 5px))}
+@media(max-width:560px){.cch{grid-template-columns:1fr!important}.cch .cc span{display:block}}
+.js .rv:not(.in){opacity:0;transform:translateY(34px)}.js .rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.an1{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.an1 h2{font-size:clamp(40px,6vw,76px)}.an1 h2 em{color:var(--red);font-style:italic}
+.anb{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}.anb span{border:2px solid var(--line);border-radius:40px;padding:8px 16px;font-weight:700;font-size:15px}
+.scr{position:relative;border-radius:16px;overflow:hidden;background:#0b0c0e;aspect-ratio:16/10;box-shadow:0 30px 70px #0005;isolation:isolate}
+.scr .ph{position:absolute;inset:0;border-radius:0}
+.scr::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0c0ee6,transparent 45%),linear-gradient(90deg,#0b0c0e66,transparent 40%);z-index:2;pointer-events:none}
+.scr .rec{position:absolute;z-index:3;left:16px;top:14px;display:flex;align-items:center;gap:8px;color:#fff;font:700 13px Barlow;background:#0b0c0eaa;padding:6px 10px;border-radius:6px}.scr .rec i{width:9px;height:9px;border-radius:50%;background:var(--red);animation:blink 1.2s infinite}@keyframes blink{50%{opacity:.25}}
+.scr .nt{position:absolute;z-index:3;background:#fff;color:#16171a;font:700 13px/1.3 Barlow,sans-serif;padding:7px 11px;border-radius:8px;box-shadow:0 10px 24px #0006;max-width:180px;transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.scr .nt::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px}
+.scr .nt.g::before{background:#1fbf6a}
+.js .scr:not(.in) .nt{opacity:0;transform:translateY(12px) scale(.9)}.scr .nt:nth-of-type(2){transition-delay:.5s}.scr .nt:nth-of-type(3){transition-delay:.9s}.scr .nt:nth-of-type(4){transition-delay:1.3s}
+.scr .tl{position:absolute;z-index:3;left:16px;right:16px;bottom:16px;height:6px;border-radius:6px;background:#ffffff35}
+.scr .tl i{display:block;height:100%;width:46%;background:var(--red);border-radius:6px;transition:width 2.4s .4s cubic-bezier(.2,.7,.2,1)}.js .scr:not(.in) .tl i{width:0}
+.scr .tl b{position:absolute;top:-4px;width:4px;height:14px;border-radius:2px;background:#ffd400}
+.ans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:64px}
+.ans div{background:var(--alt);border-radius:12px;padding:22px;position:relative;overflow:hidden}
+.ans svg{margin-bottom:12px}.ans b{display:block;font:800 italic 24px/1.1 "Barlow Condensed",sans-serif;margin-bottom:6px}.ans p{color:var(--mute);font-size:15px;margin:0}
+.an2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.anf{background:var(--asph);color:#fff;border-radius:14px;padding:28px}
+.anf h3{font-size:30px;font-style:italic}.anf ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px}
+.anf li{padding:10px 0 10px 26px;border-bottom:1px solid #ffffff1c;position:relative;color:#d6d7da}.anf li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:12px;background:var(--red);transform:skewX(-14deg)}
+.anf li b{color:#fff;display:block}
+.anp{border:2px solid var(--line);border-radius:14px;padding:28px}.anp h3{font-size:30px;font-style:italic}.anp ol{margin:0;padding-left:20px;color:var(--mute)}.anp li{padding:6px 0}.anp li b{color:var(--ink)}
+#rdv{margin-top:72px;scroll-margin-top:72px}
+.rdvg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:24px;align-items:start}
+.rbox{background:var(--alt);border-radius:14px;padding:24px}
+.rbox h3{font-size:26px;font-style:italic;display:flex;gap:10px;align-items:center}.rbox h3 i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 16px Barlow}
+.wkn{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-weight:700}
+.wkn button{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 18px Barlow;cursor:pointer}.wkn button:disabled{opacity:.3;cursor:default}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.days button{min-height:72px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:600 12px Barlow,sans-serif;display:grid;align-content:center;gap:2px;padding:4px 2px;transition:border-color .2s,background .2s}
+.days button b{font:800 italic 24px/1 "Barlow Condensed",sans-serif}.days button small{font-size:11px;color:var(--mute)}
+.days button:disabled{opacity:.35;cursor:default}.days button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.days button[aria-pressed=true] small{color:#ffe1e1}
+.days button .dt{width:6px;height:6px;border-radius:50%;background:#1fbf6a;margin:0 auto}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:16px;min-height:52px}
+.slots button{min-height:52px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 16px Barlow,sans-serif;cursor:pointer;transition:all .2s}
+.slots button:hover:not(:disabled){border-color:var(--red)}.slots button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.slots button:disabled{opacity:.4;text-decoration:line-through;cursor:default}
+.slots p{grid-column:1/-1;color:var(--mute);margin:0}
+.vlk{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.vlk a{font-weight:700;font-size:14px;padding:8px 12px;border-radius:6px;background:var(--card);border:1px solid var(--line);text-decoration:none}.vlk a:hover{border-color:var(--red)}
+.rsum{position:sticky;top:80px;background:var(--asph);color:#fff;border-radius:14px;overflow:hidden}
+.rsum .in{padding:24px}.rsum h3{font-size:28px;font-style:italic}
+.rsum .sl{font:800 italic clamp(26px,3vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:6px 0 14px;color:#fff}.rsum .sl.no{color:#8d9096}
+.rsum .ln{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff1c;font-size:15px}.rsum .ln span{color:#b9bbc0}.rsum .ln b{text-align:right}
+.rsum .btn{width:100%;margin-top:18px;min-height:56px;font-size:18px}
+#aer{color:#ff8a8a;font-weight:700;min-height:8px;margin-top:10px}
+#aok{margin-top:14px;background:#ffffff10;border-left:4px solid #ffd400;border-radius:6px;padding:14px;font-size:15px;color:#d6d7da}#aok b{color:#fff}
+.rsum .nt2{color:#9ea0a6;font-size:13px;margin:14px 0 0}
+@media(max-width:1000px){.ans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.an1,.an2,.rdvg{grid-template-columns:1fr}.rsum{position:static}}
+@media(max-width:560px){.ans{grid-template-columns:1fr}.anf ul{grid-template-columns:1fr}.days{gap:4px}.days button{min-height:62px}.days button b{font-size:20px}.scr .nt{font-size:11px;max-width:130px;padding:5px 8px}}
+</style>
+<section id="analyse" data-c style="--c:3">
+<div class="w">
+<div class="an1">
+<div>
+<div class="kick">Coaching à distance</div>
+<h2>Analyse vidéo de votre <em>onboard</em></h2>
+<p class="lead">Un coaching théorique en visio : vous m'envoyez votre vidéo embarquée, on l'analyse ensemble virage par virage, et vous repartez avec une fiche complète de vos objectifs et points d'amélioration.</p>
+<div class="anb rv"><span style="background:var(--red);border-color:var(--red);color:#fff">30 €</span><span>1 heure en visio</span><span>Depuis chez vous</span><span>Fiche de progression offerte</span></div>
+<a class="btn" href="#rdv">Réserver mon analyse</a>
+</div>
+<div class="scr rv">
+<figure class="ph" data-k="analyse"><figcaption>Onboard</figcaption></figure>
+<div class="rec"><i></i>Analyse en cours</div>
+<div class="nt" style="left:8%;top:30%">Freinage trop tôt au virage 3</div>
+<div class="nt g" style="right:6%;top:18%">Bonne corde, à garder</div>
+<div class="nt" style="right:10%;top:56%">Regard trop court en sortie</div>
+<div class="tl"><i></i><b style="left:18%"></b><b style="left:37%"></b><b style="left:61%"></b><b style="left:82%"></b></div>
+</div>
+</div>
+
+<div class="ans">
+<div class="rv"><svg width="34" height="34" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#e3100f" stroke-width="2"/></svg><b>Réservez un créneau</b><p>Choisissez l'heure qui vous convient parmi mes disponibilités.</p></div>
+<div class="rv"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>Envoyez votre onboard</b><p>Je la regarde avant le rendez-vous pour qu'on aille droit à l'essentiel.</p></div>
+<div class="rv"><svg width="34" height="34" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M16 10l6-3v10l-6-3" fill="none" stroke="#e3100f" stroke-width="2"/></svg><b>On analyse en visio</b><p>Une heure ensemble : remarques, explications et réponses à vos questions.</p></div>
+<div class="rv"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M9 12h8M9 16h6" stroke="#e3100f" stroke-width="2"/></svg><b>Recevez votre fiche</b><p>À la fin de la visio, une fiche complète pour savoir quoi travailler en piste.</p></div>
+</div>
+
+<div class="an2">
+<div class="anf rv">
+<h3>Votre fiche de progression</h3>
+<ul>
+<li><b>Objectifs</b>Ce que vous visez, à court et moyen terme</li>
+<li><b>Points forts</b>Ce que vous faites déjà bien</li>
+<li><b>Points d'amélioration</b>Virage par virage, avec le temps à aller chercher</li>
+<li><b>Trajectoires</b>Points de freinage, cordes et sorties</li>
+<li><b>Pilotage</b>Regard, gestion du gaz et du volant</li>
+<li><b>Plan de travail</b>Les exercices pour vos prochaines séances</li>
+</ul>
+</div>
+<div class="anp rv">
+<h3>Bien préparer votre vidéo</h3>
+<ol>
+<li><b>Une caméra stable</b> fixée sur le kart ou le casque.</li>
+<li><b>Plusieurs tours complets</b>, idéalement vos meilleurs.</li>
+<li><b>Vos chronos</b> et, si vous en avez, vos données d'acquisition.</li>
+<li><b>Le contexte</b> : circuit, kart, conditions de piste.</li>
+</ol>
+</div>
+</div>
+
+<div id="rdv">
+<h2>Prenez rendez-vous</h2>
+<p class="lead">Choisissez un créneau d'une heure, ajoutez votre vidéo et vos questions : je vous confirme le rendez-vous et le lien de la visio par e-mail.</p>
+<div class="rdvg">
+<div>
+<div class="rbox rv">
+<h3><i>1</i>Choisissez votre créneau</h3>
+<div class="wkn"><button type="button" id="wkp" aria-label="Semaine précédente">‹</button><span id="wkl"></span><button type="button" id="wkx" aria-label="Semaine suivante">›</button></div>
+<div class="days" id="days"></div>
+<div class="slots" id="slots" aria-live="polite"></div>
+</div>
+<div class="rbox rv" style="margin-top:16px">
+<h3><i>2</i>Votre vidéo</h3>
+<label for="a_vid">Lien vers votre onboard</label>
+<input id="a_vid" type="url" inputmode="url" placeholder="Collez ici le lien de votre vidéo">
+<p class="fh">Déposez la vidéo sur l'un de ces services, puis collez le lien de partage. Sur YouTube, choisissez « non répertoriée » pour qu'elle reste privée. Vous pourrez aussi me l'envoyer après la réservation.</p>
+<div class="vlk"><a href="https://wetransfer.com" target="_blank" rel="noopener">WeTransfer</a><a href="https://drive.google.com" target="_blank" rel="noopener">Google Drive</a><a href="https://studio.youtube.com" target="_blank" rel="noopener">YouTube</a></div>
+<div class="g2">
+<div><label for="a_cir">Circuit de la vidéo</label><input id="a_cir" placeholder="Ex. Mariembourg"></div>
+<div><label for="a_kt">Kart / catégorie</label><input id="a_kt" placeholder="Ex. location, Rotax, X30…"></div>
+<div style="grid-column:1/-1"><label for="a_chr">Votre meilleur chrono sur ce circuit</label><input id="a_chr" placeholder="Ex. 1:02.450"></div>
+</div>
+</div>
+<div class="rbox rv" style="margin-top:16px">
+<h3><i>3</i>Vos objectifs et demandes</h3>
+<label for="a_obj">Vos objectifs</label>
+<textarea id="a_obj" placeholder="Ex. gagner trois dixièmes, être plus régulier, préparer une course…"></textarea>
+<label for="a_dem">Demandes particulières</label>
+<textarea id="a_dem" placeholder="Ex. analyser surtout les dépassements, comparer deux vidéos, une analyse en néerlandais…"></textarea>
+<div class="g2">
+<div><label for="a_nm">Nom et prénom *</label><input id="a_nm" autocomplete="name"></div>
+<div><label for="a_em">E-mail *</label><input id="a_em" type="email" inputmode="email" autocomplete="email"></div>
+<div style="grid-column:1/-1"><label for="a_ph">Téléphone</label><input id="a_ph" type="tel" inputmode="tel" autocomplete="tel"></div>
+</div>
+</div>
+</div>
+<aside class="rsum rv"><div class="chk"></div><div class="in">
+<h3>Votre rendez-vous</h3>
+<div class="sl no" id="asl">Choisissez un créneau</div>
+<div class="ln"><span>Format</span><b>Analyse vidéo · 1 h en visio</b></div>
+<div class="ln"><span>Tarif</span><b>30 €</b></div>
+<div class="ln"><span>Vidéo</span><b id="avs">À envoyer</b></div>
+<div class="ln"><span>Inclus</span><b>Fiche de progression</b></div>
+<button class="btn" type="button" id="asend">Je réserve mon créneau</button>
+<a class="btn o" id="aag" href="#" target="_blank" rel="noopener" style="color:#fff;display:none">Réserver dans mon agenda</a>
+<div id="aer" role="alert"></div>
+<div id="aok" hidden></div>
+<p class="nt2">Votre demande est envoyée par e-mail. Le créneau est confirmé dès ma réponse, avec le lien de la visio.</p>
+</div></aside>
+</div>
+</div>
+</div>
+</section>
+<section id="avis" class="empty" data-c data-s data-e style="--c:6;--s:6;--e:6">
+<div class="w">
+<h2>Ce qu'ils en disent</h2>
+<p class="lead">Les retours de pilotes que j'ai accompagnés.</p>
+<div class="avs" id="avs"></div>
+</div>
+</section>
+</main>
+<style>
+footer{background:var(--asph);color:#c9cacf;padding:56px 0 30px}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer b{color:#fff;display:block;margin-bottom:10px;font-size:17px}
+footer a{color:#c9cacf;text-decoration:none;display:block;padding:4px 0}
+footer a:hover{color:#fff}
+.fbig{font:800 italic clamp(36px,5vw,56px)/1 "Barlow Condensed",sans-serif;color:#fff;margin-bottom:16px}
+.fbig span{color:var(--red)}
+.cp{border-top:1px solid #ffffff1c;margin-top:36px;padding-top:20px;font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:860px){.ft{grid-template-columns:1fr}}
+</style>
+<footer>
+<div class="chk" style="margin:-56px 0 56px"></div>
+<div class="w">
+<div class="ft">
+<div><div class="fbig">Prêt à <span>rouler</span> ?</div><p>Coaching karting partout en Belgique. Partenaires : construisons ensemble la saison Fun Cup.</p><a class="btn" href="#devis" data-go="coach" data-force style="display:inline-flex;color:#fff">Calculer mon devis</a> <a class="btn o" href="#qui" data-go="spon" data-force style="display:inline-flex;color:#fff;margin-top:8px">Devenir partenaire</a> <a class="btn o" href="#teambuilding" data-go="event" data-force style="display:inline-flex;color:#fff;margin-top:8px">Team building</a></div>
+<div><b>Contact</b><div id="fc"></div></div>
+<div><b>Navigation</b><a href="#qui">Qui suis-je&nbsp;?</a><a href="#palmares">Palmarès</a><a href="#objectif">Objectif Fun Cup</a><a href="#sponsors">Sponsors</a><a href="#coaching">Coaching</a><a href="#devis">Devis</a><a href="#teambuilding">Team building</a></div>
+</div>
+<div class="cp"><span>© 2026 Baptiste Vanderbeke</span><span>Estimations indicatives, montant confirmé avant chaque séance.</span></div>
+</div>
+</footer>
+
+<script>
+{
+/* ===== RÉGLAGES : modifie ces valeurs ===== */
+const C={
+  conso:8,          // L/100 km
+  prix:1.82,          // €/L essence 95 E10 (prix max officiel SPF Économie au 6/12/2026)
+  marge:5,           // € forfait trajet
+  mo:{1:50,2:80},     // main d'œuvre
+  sess:{1:3,2:4},     // sessions du coach à payer au karting
+  base:[50.636,4.906],
+  email:"baptistevanderbeke0@gmail.com",
+  tel:"32468075935",  // format international pour WhatsApp
+  telAff:"0468 07 59 35",
+  // Analyse vidéo : créneaux d'1 h (heure de début) par jour, 0 = dimanche … 6 = samedi
+  dispo:{1:[19,20,21],3:[19,20,21],4:[19,20,21],5:[19,20,21],6:[10,11,19,20,21],0:[16,17,19,20]},
+  // Créneaux bloqués : "AAAA-MM-JJ" bloque la journée, "AAAA-MM-JJ 19" bloque le créneau de 19 h
+  bloque:[],
+  delai:12,           // heures minimum avant un rendez-vous
+  agenda:"https://calendar.app.google/p9hvLK6CEsH6wwDk8",          // lien de réservation Google Agenda (facultatif)
+  // Avis clients (vrais avis uniquement) : {n:'Prénom N.', r:'Pilote loisir · Mariembourg', t:'Texte de l avis', s:5}
+  avis:[],
+  soc:[["Instagram","https://www.instagram.com/baptiste.vdbk/","@baptiste.vdbk",968],
+       ["Facebook","https://www.facebook.com/share/1AGrxYXLqc/","B.V. Racing",597]]
+};
+/* Médias : noms des fichiers ajoutés au site (vides = emplacement en attente) */
+const M={analyse:"img/casque.jpg",team:"img/electrique.jpg",funcup:"img/casque.jpg",portrait:"img/portrait.jpg",sponsor:"",g1:"img/victoire.jpg",g2:"img/bahrein.jpg",g3:"img/electrique.jpg",g4:"img/indoor.jpg"};
+/* Circuits : distance route aller simple (km, estimation) */
+const T=[
+ {id:"wavre",n:"Wavre Indoor Karting",v:"Wavre",km:30,la:50.706,lo:4.593},
+ {id:"jmk",n:"JM Karting",v:"Floreffe (Namur)",km:45,la:50.44,lo:4.73},
+ {id:"bsk",n:"Brussels South Karting",v:"Frasnes-lez-Gosselies",km:48,la:50.53,lo:4.45,a:"l"},
+ {id:"factory",n:"Factory Kart",v:"Beersel",km:65,la:50.753,lo:4.261,a:"l"},
+ {id:"genk",n:"Karting Genk",v:"Genk",km:78,la:50.95,lo:5.50},
+ {id:"fagnes",n:"Karting des Fagnes",v:"Mariembourg",km:95,la:50.094,lo:4.501,a:"l"},
+ {id:"hdkart",n:"HDKart (Hurricane Dolhain Karting)",v:"Dolhain (Limbourg)",km:100,la:50.615,lo:5.94,a:"l",dy:6},
+ {id:"eupen",n:"Experience Factory (Karting Eupen)",v:"Eupen",km:108,la:50.638,lo:6.004,dy:-8},
+ {id:"jpr",n:"JPR Indoor Karting",v:"Sint-Niklaas",km:110,la:51.167,lo:4.166,a:"l"},
+ {id:"spa",n:"Karting de Spa-Francorchamps",v:"Stavelot",km:112,la:50.43,lo:5.97,a:"l"},
+ {id:"east",n:"East Belgium Karting Center",v:"Burg-Reuland",km:145,la:50.27,lo:6.10,a:"l"},
+ {id:"autre",n:"Autre circuit",v:"",km:null}
+];
+const PK=[
+ {n:"Supporter",z:[],x:["site"],t:"Le premier pas pour soutenir le projet.",b:["Votre logo dans la section partenaires du site","Publication de remerciement sur les réseaux","Compte-rendu de saison"]},
+ {n:"Partenaire",z:["arriere","bas"],x:["site","reseaux"],t:"Une présence visible sur la voiture toute la saison.",b:["Logo sur l'arrière et le bas de caisse","Mentions régulières dans les publications","Votre logo sur le site avec lien"]},
+ {n:"Partenaire officiel",z:["arriere","bas","porte"],x:["site","reseaux","combi"],t:"Votre marque au cœur de l'identité du projet.",b:["Logo grand format sur les portières","Logo sur la combinaison","Contenu dédié à votre marque sur les réseaux","Invitations au paddock lors d'une course"]},
+ {n:"Partenaire principal",z:["arriere","bas","porte","capot","toit"],x:["site","reseaux","combi","casque","team"],t:"Le projet porte vos couleurs. Visibilité maximale.",b:["Capot, toit et portières à vos couleurs","Logo sur la combinaison et le casque","Journée karting coachée pour vos équipes","Contenus réguliers et mention dans chaque interview","Présence sur tous les supports du projet"]}
+];
+const EX={site:"Site internet",reseaux:"Réseaux sociaux",combi:"Combinaison",casque:"Casque",team:"Coaching pour vos équipes"};
+const ZN={toit:"Toit",capot:"Capot",arriere:"Arrière",porte:"Portière",bas:"Bas de caisse"};
+const mlt=(s,b)=>`mailto:${C.email}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b)}`;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const anim=(el,t)=>{const a=parseInt(el.textContent),b=parseInt(t);
+ if(RM2||isNaN(a)||isNaN(b)||a===b||!/^\d+ €$/.test(t)||!/^\d+ €$/.test(el.textContent)){el.textContent=t;return}
+ const t0=performance.now();el.classList.remove("pop");void el.offsetWidth;el.classList.add("pop");
+ const st=n=>{const k=Math.min(1,(n-t0)/500);el.textContent=Math.round(a+(b-a)*(1-(1-k)**3))+" €";if(k<1)requestAnimationFrame(st);else el.textContent=t};requestAnimationFrame(st)};
+const RM2=matchMedia("(prefers-reduced-motion:reduce)").matches;
+/* âge et chiffres : +1 chaque 8 janvier (né le 8 janvier 2007 ; 19 ans, 9 saisons et 3 ans de coaching en 2026) */
+const AGEK=(()=>{const n=new Date();let a=n.getFullYear()-2007;if(n<new Date(n.getFullYear(),0,8))a--;return Math.max(0,a-19)})();
+const eur=v=>v.toLocaleString("fr-BE",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
+
+/* menu */
+const nav=$("#nav"),mt=$("#mt");
+mt.addEventListener("click",()=>{const o=nav.classList.toggle("on");mt.setAttribute("aria-expanded",o)});
+$$("#nav a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("on");mt.setAttribute("aria-expanded",false)}));
+
+/* feux de départ */
+{const L=$("#lights"),r=document.documentElement;
+ if(L&&r.classList.contains("intro")){try{sessionStorage.setItem("bv-l","1")}catch(e){}
+  const NLi=(()=>{try{return localStorage.getItem("bv-lang")==="nl"}catch(e){return false}})();
+  const B=NLi?[["Private kartingcoaching, <em>van één of twee uur</em>.","L"],["Op <em>alle banen</em> van België, ik kom naar u toe.","R"],["<em>Teambuilding</em> voor bedrijven: sprint, endurance, Fun Cup.","L"],["Doel <em>Fun Cup</em>: word mijn partner.","R"]]:[["Coaching karting privé, <em>d'une ou deux heures</em>.","L"],["Sur <em>toutes les pistes</em> de Belgique, je viens à vous.","R"],["<em>Team building</em> pour les entreprises : sprint, endurance, Fun Cup.","L"],["Objectif <em>Fun Cup</em> : devenez mon partenaire.","R"]];
+  /* 4 × 1100 ms + 1000 ms + 600 ms de sortie = 6 s */
+  const w=$("#ikw"),sb=$("#iks"),bi=$("#ibi"),P=1100,FIN=1000,OUT=600;let done=false,k=0,tm;
+  const end=()=>{if(done)return;done=true;clearTimeout(tm);L.classList.add("out");r.classList.remove("intro");setTimeout(()=>L.remove(),OUT+100)};
+  const beat=()=>{if(done)return;
+   if(k<B.length){const[a,d]=B[k];w.innerHTML=`<span class="${d}" style="animation-duration:${P}ms">${a}</span>`;sb.innerHTML="";k++;tm=setTimeout(beat,P)}
+   else{w.innerHTML=`<span class="f">Baptiste <em>Vanderbeke</em></span>`;sb.innerHTML=`<span class="f2">${NLi?"Piloot · Coach · Partner":"Pilote · Coach · Partenaire"}</span>`;tm=setTimeout(end,FIN)}};
+  bi.style.transition=`transform ${B.length*P+FIN}ms linear`;requestAnimationFrame(()=>requestAnimationFrame(()=>bi.style.transform="scaleX(1)"));
+  beat();
+  L.addEventListener("click",end);addEventListener("keydown",end,{once:true})}
+ else if(L)L.remove()}
+/* médias */
+$$("[data-k]").forEach(f=>{const s=M[f.dataset.k];if(s){const i=new Image();i.src=s;i.alt=(f.querySelector("figcaption")||{}).textContent||"";i.loading="lazy";f.prepend(i);f.classList.add("has")}});
+const vd=$("#vd"),snd=$("#snd");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){vd.removeAttribute("autoplay");vd.pause()}
+snd.addEventListener("click",()=>{vd.muted=!vd.muted;$("#sw").style.display=vd.muted?"":"none";$("#sw2").style.display=vd.muted?"none":"";snd.setAttribute("aria-label",vd.muted?"Activer le son":"Couper le son");vd.play().catch(()=>{})});
+const gal=$("#gal"),gs=d=>gal.scrollBy({left:d*gal.clientWidth*.8,behavior:"smooth"});
+$("#gp").addEventListener("click",()=>gs(-1));$("#gn").addEventListener("click",()=>gs(1));
+gal.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")gs(-1);if(e.key==="ArrowRight")gs(1)});gal.tabIndex=0;
+
+/* animations au scroll */
+const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const sel="section h2,section .lead,.why>div,.pal>.pc,.vals>div,.fiche,.of,.work>div,.how>div,.soc>a,.cont>div,.stp,.sum,.fq details,.road>div,.bl>div,.viz,.who span,.offers+.note,.budget h3,.goal>div>p,.goal .btn,.ph,.ev,.whyt>div,.tbs span,.etb,.wz,.rc,.kick,.ft>div,.rv";
+let io=null,els=[];
+function initRv(){$$("main section h2").forEach(t=>{if(!t.querySelector(".hm"))t.innerHTML=`<span class="hm"><span>${t.innerHTML}</span></span>`});
+els=$$(sel);
+els.forEach(e=>{const sib=[...e.parentElement.children].filter(x=>x.matches(sel));const i=sib.indexOf(e);if(i>0)e.style.transitionDelay=Math.min(i,6)*90+"ms"});
+if(RM||!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("in"));return}
+io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{rootMargin:"0px 0px -8% 0px",threshold:.08});els.forEach(e=>io.observe(e))}
+function rearm(){if(!io)return;els.forEach(e=>{if(e.closest("main")){e.classList.remove("in");io.observe(e)}})}
+
+/* parcours coaching / sponsoring */
+const NAME={coach:"Coaching",spon:"Sponsoring",event:"Team building"},KEY={coach:"c",spon:"s",event:"e"},HS={coach:"coaching",spon:"sponsoring",event:"team-building"},FIRST={coach:"#coaching",spon:"#qui",event:"#teambuilding"},wipe=$("#wipe");
+const secV=el=>{const s=el&&el.closest("main>section");return s?{c:s.hasAttribute("data-c"),s:s.hasAttribute("data-s"),e:s.hasAttribute("data-e")}:null};
+function apply(v){document.body.dataset.v=v;try{history.replaceState(null,"","#"+HS[v])}catch(e){}rearm()}
+function jump(el){const r=document.documentElement,b=r.style.scrollBehavior;r.style.scrollBehavior="auto";if(el)el.scrollIntoView();r.style.scrollBehavior=b}
+let busy=false;
+function go(v,el,f){nav.classList.remove("on");mt.setAttribute("aria-expanded",false);
+ if(busy)return;
+ if(document.body.dataset.v===v&&!f){el&&el.scrollIntoView({behavior:RM?"auto":"smooth"});return}
+ busy=true;$("#wl").textContent=NAME[v];wipe.className=({coach:"c ",event:"e "}[v]||"")+"go";
+ setTimeout(()=>{apply(v);jump(el);hdr.classList.remove("hid");wipe.classList.add("out");
+  setTimeout(()=>{wipe.className=({coach:"c",event:"e"}[v]||"");busy=false},900)},1100)}
+document.addEventListener("click",e=>{
+ const g=e.target.closest("[data-go]");
+ if(g){e.preventDefault();const v=g.dataset.go,id=(g.getAttribute("href")||"").slice(1);go(v,id?document.getElementById(id):$(FIRST[v]),g.hasAttribute("data-force"));return}
+ const a=e.target.closest('a[href^="#"]');if(!a||a.getAttribute("href").length<2)return;
+ const t=document.getElementById(a.getAttribute("href").slice(1)),m=secV(t);if(!m)return;
+ const cur=document.body.dataset.v;
+ if(cur&&m[KEY[cur]])return;
+ const vs=Object.keys(KEY).filter(v=>m[KEY[v]]);if(!vs.length)return;
+ e.preventDefault();go(vs.length===1?vs[0]:(vs.includes(cur)?cur:vs[1]||vs[0]),t)});
+const hdr=$("header");
+const cnt=$$(".stats b");cnt.forEach(b=>{const v=+b.textContent;b.dataset.n=(v===19||v===9||v===3)?v+AGEK:v;b.textContent=b.dataset.n});
+const co=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;co.unobserve(x.target);const b=x.target,n=+b.dataset.n;if(RM)return;const t0=performance.now();const st=t=>{const k=Math.min(1,(t-t0)/1200);b.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(st)};b.textContent="0";requestAnimationFrame(st)}),{threshold:.6});
+cnt.forEach(b=>co.observe(b));
+const prog=$("#prog"),bgp=$("#bgp"),bt=$(".bt");let tick=false;
+let lastY=0;const phs=$$(".ph"),ghs=$$(".gh");
+const onS=()=>{const y=scrollY,H=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${H>0?y/H:0})`;
+ if(!busy&&!nav.classList.contains("on")){if(y>lastY+6&&y>400)hdr.classList.add("hid");else if(y<lastY-6)hdr.classList.remove("hid")}lastY=y;
+ if(!RM)phs.forEach(f=>{const r=f.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const im=f.querySelector("img");if(im)im.style.translate=`0 ${((r.top+r.height/2)-innerHeight/2)*-.06}px`});
+ if(!RM)ghs.forEach(g=>{const r=g.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;g.style.transform=`translateX(${(r.top-innerHeight)*.3}px)`});
+ if(!RM&&y<900){bgp.style.transform=`translateY(${y*.35}px) scale(1.05)`;bt.style.transform=`translateY(${y*.18}px)`;bt.style.opacity=Math.max(0,1-y/650)}tick=false};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onS)}},{passive:true});onS();
+
+/* sponsors */
+let pi=3;
+function drawPk(){
+ const p=PK[pi];
+ $("#pk").innerHTML=PK.map((k,i)=>`<button data-i="${i}" aria-pressed="${i===pi}">${k.n}</button>`).join("");
+ $$("#cv .z").forEach(z=>{z.classList.toggle("on",p.z.includes(z.dataset.z));z.setAttribute("aria-pressed",p.z.includes(z.dataset.z))});
+ $("#ex").innerHTML=Object.keys(EX).map(k=>`<span class="${p.x.includes(k)?"on":""}">${EX[k]}</span>`).join("");
+ $("#pkd").innerHTML=`<h3>${p.n}</h3><p>${p.t}</p><ul>${p.b.map(b=>`<li>${b}</li>`).join("")}</ul><p style="font-size:14px">Tarif sur demande, selon la formule et la durée du partenariat.</p><a class="btn" href="${mlt("Partenariat Fun Cup - formule "+p.n,"Bonjour Baptiste,\n\nJe suis intéressé par la formule "+p.n+" pour votre saison Fun Cup. Pouvez-vous m\u2019envoyer le dossier de sponsoring ?\n\n")}">Je suis intéressé</a>`;
+}
+$("#pk").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pi=+b.dataset.i;drawPk()}});
+$$("#cv .z").forEach(z=>z.addEventListener("click",()=>{const i=PK.findIndex(k=>k.z.includes(z.dataset.z));pi=i;drawPk();$("#pkd").insertAdjacentHTML("afterbegin",`<p style="color:#ffd400;font-weight:700;margin-bottom:8px">${ZN[z.dataset.z]} : incluse dès la formule ${PK[i].n}</p>`)}));
+drawPk();
+
+/* réseaux & contact */
+const ico={Instagram:'<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#e3100f" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#e3100f" stroke-width="2"/>',TikTok:'<path d="M14 3v11a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5" fill="none" stroke="#e3100f" stroke-width="2"/>',Facebook:'<path d="M14 21v-8h3l.5-3H14V8c0-1 .5-2 2-2h1.5V3H15c-3 0-4 2-4 4v3H8v3h3v8" fill="none" stroke="#e3100f" stroke-width="2"/>',YouTube:'<rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="#e3100f" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="#e3100f"/>'};
+$("#soc").innerHTML=C.soc.map(([n,u,hd,f])=>`<a href="${u}" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24">${ico[n]}</svg><b>${n}</b><span>${hd}</span>${f?`<strong class="fol"><i data-n="${f}">${f}</i> abonnés</strong>`:""}</a>`).join("");
+{const fo=$$("#soc .fol i");if("IntersectionObserver" in window){const fi=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;fi.unobserve(x.target);const el=x.target,n=+el.dataset.n,t0=performance.now();const st=t=>{const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-(1-k)**3)).toLocaleString("fr-BE");if(k<1)requestAnimationFrame(st)};el.textContent="0";requestAnimationFrame(st)}),{threshold:.6});fo.forEach(e=>fi.observe(e))}}
+$("#socn").remove();
+$("#dos2").href=$("#dos").href=mlt("Dossier de sponsoring Fun Cup","Bonjour Baptiste,\n\nJe souhaite recevoir votre dossier de sponsoring pour la saison Fun Cup.\n\nEntreprise :\nNom :\nTéléphone :\n");
+$$(".ad").forEach(e=>e.textContent=C.email);
+$("#fc").innerHTML=`<a href="mailto:${C.email}">${C.email}</a><a href="tel:+${C.tel}">${C.telAff}</a><a href="https://wa.me/${C.tel}" target="_blank" rel="noopener">WhatsApp</a>`+C.soc.map(([n,u,hd])=>`<a href="${u}" target="_blank" rel="noopener">${n} · ${hd}</a>`).join("")+`<span style="display:block;margin-top:8px">Belgique</span>`;
+
+/* carte */
+const BE=[[2.54,51.09],[3.37,51.37],[3.6,51.3],[3.9,51.21],[4.24,51.37],[4.4,51.36],[4.76,51.5],[5.04,51.48],[5.24,51.31],[5.5,51.29],[5.84,51.16],[5.76,51.0],[5.7,50.76],[6.02,50.75],[6.27,50.62],[6.18,50.52],[6.4,50.33],[6.13,50.13],[5.97,50.17],[5.82,49.95],[5.85,49.73],[5.8,49.55],[5.47,49.5],[5.3,49.63],[5.09,49.76],[4.86,49.8],[4.87,50.14],[4.7,50.1],[4.69,49.99],[4.43,49.94],[4.15,49.98],[4.14,50.25],[3.67,50.35],[3.29,50.53],[3.18,50.75],[2.86,50.7],[2.6,50.84]];
+const px=(la,lo)=>[((lo-2.5)*0.636*160+4).toFixed(1),((51.55-la)*160).toFixed(1)];
+const [bx,by]=px(...C.base);
+function drawMap(){
+ $("#map").innerHTML=`<path d="M${BE.map(([lo,la])=>px(la,lo).join(" ")).join("L")}Z" fill="var(--alt)"/>`+
+ T.filter(t=>t.la).map(t=>{const[x,y]=px(t.la,t.lo),l=t.a==="l";return `<g class="c${S.c===t.id?" on":""}" data-id="${t.id}" tabindex="0" role="button" aria-label="${t.n}"><circle cx="${x}" cy="${y}" r="7"/><text x="${+x+(l?-11:11)}" y="${+y+4+(t.dy||0)}" text-anchor="${l?"end":"start"}">${t.v.split(" (")[0]}</text></g>`}).join("")+
+ `<text x="6" y="332">Carte schématique</text>`;
+}
+$("#map").addEventListener("click",e=>{const g=e.target.closest(".c");if(g)pick(g.dataset.id)});
+$("#map").addEventListener("keydown",e=>{const g=e.target.closest(".c");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(g.dataset.id)}});
+
+/* devis */
+let S={d:null,c:null,n:null};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem("bv-devis")||"{}"))}catch(e){}
+const F=["km2","lieu","np","nm","em","ph","dt","ms"];
+try{const f=JSON.parse(localStorage.getItem("bv-form")||"{}");F.forEach(k=>{if(f[k])$("#"+k).value=f[k]})}catch(e){}
+function save(){try{localStorage.setItem("bv-devis",JSON.stringify(S));const f={};F.forEach(k=>f[k]=$("#"+k).value);localStorage.setItem("bv-form",JSON.stringify(f))}catch(e){}}
+$("#cl").innerHTML=T.map(t=>`<button data-id="${t.id}" aria-pressed="false"><span>${t.n}${t.v?`<small>${t.v}</small>`:""}</span></button>`).join("");
+$("#cl").addEventListener("click",e=>{const b=e.target.closest("button");if(b)pick(b.dataset.id)});
+function pick(id){S.c=id;upd();if(id==="autre")$("#lieu").focus()}
+function setOpt(box,key){$(box).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S[key]=key==="d"?+b.dataset.v:b.dataset.v;upd()})}
+setOpt("#dur","d");setOpt("#niv","n");
+$$("[data-d]").forEach(a=>a.addEventListener("click",()=>{S.d=+a.dataset.d;upd()}));
+F.forEach(k=>$("#"+k).addEventListener("input",upd));
+
+function travel(){
+ const t=T.find(x=>x.id===S.c);if(!t)return null;
+ const km=t.km??(parseFloat($("#km2").value)||null);if(!km)return {t,km:null};
+ const ar=km*2,l=ar*C.conso/100,fuel=l*C.prix,tot=Math.ceil(fuel+C.marge);
+ return {t,km,ar,l,fuel,tot};
+}
+/* recherche automatique du karting (OpenStreetMap) et distance routière */
+let lkT=0,lkN=0,lkQ="";
+const lks=(t,c)=>{const p=$("#lks");p.textContent=t;p.className="fh "+(c||"")};
+const getJ=async u=>{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),9000);try{const r=await fetch(u,{signal:ac.signal});if(!r.ok)throw 0;return await r.json()}finally{clearTimeout(to)}};
+const geo=async q=>{const a=await getJ("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&accept-language=fr&countrycodes=be,nl,lu,fr,de&q="+encodeURIComponent(q));return a&&a[0]};
+async function look(){
+ const q=$("#lieu").value.trim();if(q.length<3||q===lkQ)return;lkQ=q;const n=++lkN;
+ $("#km2").value="";upd();lks("Recherche du karting…");
+ try{
+  let r=await geo(q);if(!r&&!/kart/i.test(q))r=await geo("karting "+q);
+  if(n!==lkN)return;
+  if(!r){lks("Karting introuvable : vérifiez le nom ou ajoutez la ville. Le déplacement vous sera confirmé.","ko");upd();return}
+  const rt=await getJ(`https://router.project-osrm.org/route/v1/driving/${C.base[1]},${C.base[0]};${r.lon},${r.lat}?overview=false`);
+  if(n!==lkN)return;
+  const km=Math.round(rt.routes[0].distance/1000);
+  $("#km2").value=km;
+  lks("Trouvé : "+r.display_name.split(",").slice(0,3).join(",")+" · déplacement calculé","ok");
+ }catch(e){if(n!==lkN)return;lks("La recherche automatique n'est pas disponible pour le moment : le déplacement vous sera confirmé.","ko")}
+ upd()}
+$("#lieu").addEventListener("input",()=>{clearTimeout(lkT);lkT=setTimeout(look,1100)});
+$("#lieu").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(lkT);lkQ="";look()}});
+$("#lkb").addEventListener("click",()=>{clearTimeout(lkT);lkQ="";look()});
+let msg="";
+function upd(){
+ $$("#dur button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===S.d));
+ $$("#niv button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.n));
+ $$("#cl button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===S.c));
+ $("#km2w").style.display=S.c==="autre"?"block":"none";
+ drawMap();
+ const mo=S.d?C.mo[S.d]:null,tr=travel();
+ $("#l1").textContent=S.d?`Coaching ${S.d} heure${S.d>1?"s":""}`:"Coaching";
+ $("#v1").textContent=mo?mo+" €":"—";
+ $("#l2").textContent=tr?`Déplacement · ${tr.t.id==="autre"?($("#lieu").value||"autre circuit"):tr.t.v}`:"Déplacement";
+ anim($("#v2"),tr&&tr.km?tr.tot+" €":(tr?"à calculer":"—"));
+ const tt=mo&&tr&&tr.km?(mo+tr.tot)+" €":(mo?"≥ "+mo+" €":"—");anim($("#vt"),tt);
+ $("#vs").innerHTML=S.d?`<b>+ ${C.sess[S.d]} sessions de roulage du coach</b>, à régler directement au karting (tarif propre à chaque circuit).`:"Choisissez une durée pour voir le nombre de sessions du coach à prévoir.";
+ const grp=$("#np").selectedIndex===2;$("#npn").hidden=!grp;$("#npn2").hidden=!grp;
+ const g=k=>$("#"+k).value.trim();
+ msg=[`Bonjour Baptiste, je souhaite réserver un coaching karting.`,``,
+ `Durée : ${S.d?S.d+" h ("+mo+" € + "+C.sess[S.d]+" sessions du coach au karting)":"à définir"}`,
+ `Circuit : ${tr?(tr.t.id==="autre"?(g("lieu")||"autre circuit"):tr.t.n+", "+tr.t.v):"à définir"}`,
+ `Déplacement : ${tr&&tr.km?tr.tot+" €":"à calculer"}`,
+ `Estimation totale : ${tt} (hors sessions au karting)`,
+ `Niveau : ${S.n||"-"} · ${g("np")}${grp?" (coaching plus général, moins ciblé par personne)":""}`,
+ `Date souhaitée : ${g("dt")?new Date(g("dt")+"T12:00").toLocaleDateString("fr-BE",{weekday:"long",day:"numeric",month:"long",year:"numeric"}):"à définir"}`,
+ `Nom : ${g("nm")||"-"}`,`E-mail : ${g("em")||"-"}`,`Téléphone : ${g("ph")||"-"}`,g("ms")?`Message : ${g("ms")}`:""].filter((l,i)=>l!==""||i===1).join("\n");
+ $("#pv").textContent=msg;
+ const wa=$("#wa");wa.href=`https://wa.me/${C.tel}?text=${encodeURIComponent(msg)}`;
+ $("#cinfo").textContent="Par téléphone : "+C.telAff+" · "+C.email;
+ save();
+}
+$("#contact").addEventListener("submit",e=>{e.preventDefault();
+ const g=k=>$("#"+k).value.trim(),er=[];
+ if(!g("nm"))er.push("votre nom");
+ if(!g("em")&&!g("ph"))er.push("un e-mail ou un téléphone");
+ if(g("em")&&!$("#em").checkValidity())er.push("une adresse e-mail valide");
+ if(er.length){$("#fe").textContent="Merci d'indiquer "+er.join(" et ")+".";$("#fok").hidden=true;return}
+ $("#fe").textContent="";upd();
+ const a=document.createElement("a");a.href=mlt("Demande de coaching karting - "+g("nm"),msg);a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+ $("#fok").hidden=false;$("#fok").scrollIntoView({block:"nearest",behavior:"smooth"})});
+$("#cp2").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(msg);$("#cp2").textContent="Demande copiée"}catch(e){$("#cp2").textContent="Copie impossible : sélectionnez le texte du récapitulatif"}});
+$("#cp").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(msg);$("#ok").textContent="Demande copiée, il ne reste qu'à l'envoyer."}catch(e){$("#ok").textContent="Copie impossible ici : sélectionnez le texte ci-dessous."}});
+upd();
+
+/* team building : formulaires guidés */
+const CIRC=T.filter(t=>t.id!=="autre").map(t=>t.n+" ("+t.v+")");
+const SEL={k:"cir",l:"Circuit",q:"Un circuit de préférence ?",h:"Choisissez une piste proche de chez vous ou de vos bureaux, ou laissez-moi vous proposer la plus adaptée.",t:"sel"};
+const DEM={k:"dem",l:"Demandes",q:"Des demandes particulières ?",h:"Remise de prix, podium, horaires, repas, niveau des participants… Indiquez tout ce qui compte pour vous. Facultatif.",t:"txt",opt:1};
+const CT={k:"ct",l:"Contact",q:"Vos coordonnées",h:"Pour que je puisse vous recontacter avec une proposition. Indiquez au moins un e-mail ou un téléphone.",t:"contact"};
+const FL={
+ sprint:{n:"Sprint",s:[
+  {k:"pil",l:"Pilotes",q:"Combien de pilotes ?",h:"Comptez toutes les personnes qui prendront le volant. Une estimation suffit.",t:"num",min:2,max:200,d:10,u:"pilotes"},
+  {k:"man",l:"Manches",q:"Combien de manches ?",h:"Plus il y a de manches, plus le classement récompense la régularité. Pas sûr ? Je vous conseille.",t:"chips",o:["1 manche","2 manches","3 manches","4 manches ou plus","Conseillez-moi"]},
+  SEL,DEM,CT]},
+ endurance:{n:"Endurance",s:[
+  {k:"eq",l:"Équipes",q:"Combien d'équipes ?",h:"Chaque équipe se partage un kart et ses pilotes se relaient au volant.",t:"num",min:2,max:40,d:4,u:"équipes"},
+  {k:"dur",l:"Durée",q:"Quelle durée d'endurance ?",h:"Course courte et nerveuse ou vraie aventure de plusieurs heures : choisissez ce qui vous tente.",t:"chips",o:["1 heure","2 heures","3 heures","6 heures","Autre durée"]},
+  SEL,DEM,CT]},
+ bapteme:{n:"Baptême Fun Cup",s:[
+  {k:"pers",l:"Personnes",q:"Combien de personnes ?",h:"Le nombre de participants qui vivront le baptême en Fun Cup.",t:"num",min:1,max:100,d:6,u:"personnes"},
+  {k:"form",l:"Formule",q:"Demi-journée ou journée complète ?",h:"La journée complète laisse plus de temps à chacun et se combine bien avec un repas.",t:"chips",o:["Demi-journée","Journée complète"]},
+  {k:"cat",l:"Catering",q:"Souhaitez-vous un catering ?",h:"Un repas ou un buffet sur place pour votre groupe, en supplément.",t:"chips",o:["Oui, avec catering","Non merci"],nt:"Le catering est possible si la demande est faite suffisamment à l'avance."},
+  DEM,CT]},
+ mesure:{n:"Sur mesure",s:[
+  {k:"idee",l:"Projet",q:"Quelle est votre idée ?",h:"Décrivez le format, l'occasion, l'ambiance souhaitée… J'étudie la faisabilité et je vous réponds, que ce soit possible ou non.",t:"txt"},
+  {k:"part",l:"Participants",q:"Combien de participants environ ?",h:"Une estimation suffit pour étudier votre projet.",t:"num",min:1,max:500,d:15,u:"participants"},
+  {...SEL,l:"Lieu",q:"Un lieu ou un circuit en tête ?"},CT]}
+};
+let E={t:"sprint",i:0,a:{sprint:{},endurance:{},bapteme:{},mesure:{}},c:{}};
+try{const s=JSON.parse(localStorage.getItem("bv-ev")||"null");if(s&&s.a)E=Object.assign(E,s,{i:0})}catch(e){}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esave=()=>{try{localStorage.setItem("bv-ev",JSON.stringify(E))}catch(e){}};
+$("#etb").innerHTML=Object.entries(FL).map(([k,f])=>`<button role="tab" data-t="${k}" aria-selected="false">${f.n}</button>`).join("");
+let lastRc={};
+function recap(){
+ const f=FL[E.t],a=E.a[E.t],rows=[["Format",f.n]];
+ f.s.forEach(s=>{if(s.t==="contact")return;const v=a[s.k];if(v!==undefined&&v!=="")rows.push([s.l,s.t==="num"?v+" "+s.u:(s.t==="sel"&&v==="Autre lieu"?(a.cirA||"Autre lieu"):v)])});
+ if(E.c.soc)rows.push(["Société",E.c.soc]);if(E.c.nm)rows.push(["Nom",E.c.nm]);if(E.c.dt)rows.push(["Date",new Date(E.c.dt+"T12:00").toLocaleDateString("fr-BE",{day:"numeric",month:"long",year:"numeric"})]);
+ $("#rcl").innerHTML=rows.map(([l,v])=>`<div class="r${lastRc[l]!==undefined&&lastRc[l]!==String(v)?" flash":""}"><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join("");
+ lastRc={};rows.forEach(([l,v])=>lastRc[l]=String(v));
+ setTimeout(()=>$$("#rcl .flash").forEach(x=>x.classList.remove("flash")),700);
+ return rows;
+}
+function eRender(dir){
+ const f=FL[E.t],s=f.s[E.i],a=E.a[E.t],n=f.s.length;
+ $$("#etb button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===E.t));
+ $("#wpt").textContent=f.n;$("#wpn").textContent=`Question ${E.i+1} sur ${n}`;
+ $("#wbi").style.width=((E.i+1)/n*100)+"%";$("#wer").textContent="";
+ let body="";
+ if(s.t==="num"){if(a[s.k]===undefined)a[s.k]=s.d;body=`<div class="stepper"><button type="button" data-st="-1" aria-label="Moins">−</button><input id="wi" type="number" inputmode="numeric" min="${s.min}" max="${s.max}" value="${a[s.k]}" aria-label="${esc(s.q)}"><button type="button" data-st="1" aria-label="Plus">+</button><span style="font-weight:700">${s.u}</span></div>`}
+ if(s.t==="chips")body=`<div class="chips">${s.o.map(o=>`<button type="button" data-ch="${esc(o)}" aria-pressed="${a[s.k]===o}">${esc(o)}</button>`).join("")}</div>`+(s.nt?`<div class="cat">* ${s.nt}</div>`:"");
+ if(s.t==="sel")body=`<label for="wi">Circuit</label><select id="wi"><option value="Pas de préférence, conseillez-moi">Pas de préférence, conseillez-moi</option>${CIRC.map(c=>`<option${a[s.k]===c?" selected":""}>${esc(c)}</option>`).join("")}<option value="Autre lieu"${a[s.k]==="Autre lieu"?" selected":""}>Autre lieu</option></select><div id="wia" ${a[s.k]==="Autre lieu"?"":"hidden"}><label for="wia2">Lequel ?</label><input id="wia2" value="${esc(a.cirA||"")}" placeholder="Nom du circuit ou de la ville"></div>`;
+ if(s.t==="txt")body=`<textarea id="wi" rows="5" placeholder="${s.opt?"Ex. remise de trophées, repas après la course…":"Ex. une journée multi-activités avec sprint le matin et baptêmes l'après-midi…"}">${esc(a[s.k]||"")}</textarea>`;
+ if(s.t==="contact")body=`<div class="g2"><div><label for="c_soc">Société</label><input id="c_soc" autocomplete="organization" value="${esc(E.c.soc||"")}"></div><div><label for="c_nm">Nom et prénom *</label><input id="c_nm" autocomplete="name" value="${esc(E.c.nm||"")}"></div><div><label for="c_em">E-mail</label><input id="c_em" type="email" inputmode="email" autocomplete="email" value="${esc(E.c.em||"")}"></div><div><label for="c_ph">Téléphone</label><input id="c_ph" type="tel" inputmode="tel" autocomplete="tel" value="${esc(E.c.ph||"")}"></div><div style="grid-column:1/-1"><label for="c_dt">Date ou période souhaitée</label><input id="c_dt" type="date" value="${esc(E.c.dt||"")}"></div></div>`;
+ if(s.t==="sel"&&a[s.k]===undefined)a[s.k]="Pas de préférence, conseillez-moi";
+ const q=$("#wq");q.className="";void q.offsetWidth;q.className=dir<0?"wq-back":"wq-in";
+ q.innerHTML=`<h3>${esc(s.q)}</h3><p class="hint">${esc(s.h)}</p>${body}`;
+ $("#wbk").style.visibility=E.i===0?"hidden":"visible";
+ $("#wnx").textContent=s.t==="contact"?"J'envoie ma demande":"Suivant →";
+ recap();esave();
+}
+function eStore(){
+ const s=FL[E.t].s[E.i],a=E.a[E.t],wi=$("#wi");
+ if(s.t==="num"&&wi){let v=parseInt(wi.value);if(isNaN(v))v=s.d;a[s.k]=Math.max(s.min,Math.min(s.max,v))}
+ if((s.t==="txt")&&wi)a[s.k]=wi.value.trim();
+ if(s.t==="sel"&&wi){a[s.k]=wi.value;const x=$("#wia2");if(x)a.cirA=x.value.trim()}
+ if(s.t==="contact")["soc","nm","em","ph","dt"].forEach(k=>{const x=$("#c_"+k);if(x)E.c[k]=x.value.trim()});
+}
+function eValid(){
+ const s=FL[E.t].s[E.i],a=E.a[E.t];
+ if(s.t==="chips"&&!a[s.k])return "Choisissez une réponse pour continuer.";
+ if(s.t==="txt"&&!s.opt&&!a[s.k])return "Décrivez votre idée en quelques mots pour continuer.";
+ if(s.t==="contact"){const e=[];if(!E.c.nm)e.push("votre nom");if(!E.c.em&&!E.c.ph)e.push("un e-mail ou un téléphone");if(E.c.em&&!$("#c_em").checkValidity())e.push("une adresse e-mail valide");if(e.length)return "Merci d'indiquer "+e.join(" et ")+"."}
+ return "";
+}
+function eSend(){
+ const f=FL[E.t],rows=recap();
+ const body=["Bonjour Baptiste,","",`Je souhaite organiser un évènement team building : ${f.n}.`,"",...rows.filter(r=>r[0]!=="Format").map(([l,v])=>`${l} : ${v}`),
+  E.c.em?`E-mail : ${E.c.em}`:"",E.c.ph?`Téléphone : ${E.c.ph}`:"",E.a[E.t].dem?"":"","","Merci de me recontacter avec une proposition."].filter((l,i,arr)=>l!==""||arr[i-1]!=="").join("\n");
+ const a=document.createElement("a");a.href=mlt(`Team building - ${f.n} - ${E.c.soc||E.c.nm}`,body);document.body.appendChild(a);a.click();a.remove();
+ $("#wer").textContent="";const q=$("#wq");q.className="wq-in";setTimeout(()=>$("#wz").scrollIntoView({behavior:RM?"auto":"smooth",block:"start"}),50);
+ q.innerHTML=`<h3>Votre demande est prête</h3><p class="hint">Votre messagerie s'est ouverte avec le message déjà rédigé pour ${esc(C.email)} : il ne vous reste qu'à appuyer sur « Envoyer ». Je vous réponds au plus vite avec une proposition.</p><div id="ews"><b>Rien ne s'est ouvert ?</b><p>Copiez votre demande et envoyez-la à ${esc(C.email)}, ou appelez-moi au ${esc(C.telAff)}.</p><button class="btn o" type="button" id="ecp" style="margin-top:8px">Copier la demande</button></div>`;
+ $("#wpn").textContent="Terminé";$("#wbi").style.width="100%";$("#wnx").textContent="Nouvelle demande";$("#wnx").dataset.done="1";
+ $("#ecp").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(body);$("#ecp").textContent="Demande copiée"}catch(e){$("#ecp").textContent="Copie impossible ici"}});
+}
+$("#etb").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;eStore();E.t=b.dataset.t;E.i=0;$("#wnx").dataset.done="";eRender(1)});
+$("#wnx").addEventListener("click",()=>{
+ if($("#wnx").dataset.done){$("#wnx").dataset.done="";E.i=0;eRender(-1);return}
+ eStore();const er=eValid();if(er){$("#wer").textContent=er;$("#wz").animate?.([{transform:"translateX(0)"},{transform:"translateX(-8px)"},{transform:"translateX(8px)"},{transform:"translateX(0)"}],{duration:300});return}
+ const n=FL[E.t].s.length;if(E.i<n-1){E.i++;eRender(1)}else{esave();eSend()}});
+$("#wbk").addEventListener("click",()=>{if($("#wnx").dataset.done){$("#wnx").dataset.done="";E.i=FL[E.t].s.length-1;eRender(-1);return}eStore();if(E.i>0){E.i--;eRender(-1)}});
+$("#wq").addEventListener("click",e=>{
+ const st=e.target.closest("[data-st]");if(st){const s=FL[E.t].s[E.i],wi=$("#wi");let v=(parseInt(wi.value)||s.d)+ +st.dataset.st;v=Math.max(s.min,Math.min(s.max,v));wi.value=v;E.a[E.t][s.k]=v;recap();esave();return}
+ const ch=e.target.closest("[data-ch]");if(ch){const s=FL[E.t].s[E.i];E.a[E.t][s.k]=ch.dataset.ch;$$("#wq [data-ch]").forEach(b=>b.setAttribute("aria-pressed",b===ch));$("#wer").textContent="";recap();esave();
+  if(!s.nt)setTimeout(()=>{if(FL[E.t].s[E.i]===s){E.i++;eRender(1)}},380)}});
+$("#wq").addEventListener("input",e=>{eStore();if(e.target.id==="wi"&&FL[E.t].s[E.i].t==="sel"){$("#wia").hidden=e.target.value!=="Autre lieu"}recap();esave()});
+$("#wq").addEventListener("change",e=>{eStore();if(e.target.id==="wi"&&FL[E.t].s[E.i].t==="sel"){$("#wia").hidden=e.target.value!=="Autre lieu"}recap();esave()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ev]");if(!b)return;eStore();E.t=b.dataset.ev;E.i=0;$("#wnx").dataset.done="";eRender(1);$("#organiser").scrollIntoView({behavior:RM?"auto":"smooth"})});
+eRender(1);
+/* analyse vidéo : créneaux et demande de rendez-vous */
+{
+const pad=n=>String(n).padStart(2,"0"),ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const mon=new Date(t0);mon.setDate(t0.getDate()-((t0.getDay()+6)%7));
+const WK=6;let wk=0;
+let A={k:null,h:null};
+try{const s=JSON.parse(localStorage.getItem("bv-an")||"{}");if(s.f)Object.entries(s.f).forEach(([k,v])=>{const e=$("#"+k);if(e)e.value=v})}catch(e){}
+const AF=["a_vid","a_cir","a_kt","a_chr","a_obj","a_dem","a_nm","a_em","a_ph"];
+const asave=()=>{try{const f={};AF.forEach(k=>f[k]=$("#"+k).value);localStorage.setItem("bv-an",JSON.stringify({f}))}catch(e){}};
+const blk=(k,h)=>C.bloque.includes(k)||C.bloque.includes(k+" "+h)||C.bloque.includes(k+" "+pad(h));
+const free=(d,h)=>{const t=new Date(d.getFullYear(),d.getMonth(),d.getDate(),h);return t-now>C.delai*36e5&&!blk(ymd(d),h)};
+const hrs=d=>C.dispo[d.getDay()]||[];
+const fmtD=d=>d.toLocaleDateString("fr-BE",{weekday:"long",day:"numeric",month:"long"});
+const label=()=>{if(!A.k)return "";const[y,m,dd]=A.k.split("-").map(Number);const d=new Date(y,m-1,dd);return fmtD(d)+" · "+pad(A.h)+":00 – "+pad(A.h+1)+":00"};
+function drawWk(){
+ const s=new Date(mon);s.setDate(mon.getDate()+wk*7);const e=new Date(s);e.setDate(s.getDate()+6);
+ $("#wkl").textContent=s.toLocaleDateString("fr-BE",{day:"numeric",month:"short"})+" – "+e.toLocaleDateString("fr-BE",{day:"numeric",month:"short"});
+ $("#wkp").disabled=wk===0;$("#wkx").disabled=wk>=WK-1;
+ let h="";for(let i=0;i<7;i++){const d=new Date(s);d.setDate(s.getDate()+i);const k=ymd(d),ok=hrs(d).some(x=>free(d,x));
+  h+=`<button type="button" data-k="${k}" ${ok?"":"disabled"} aria-pressed="${A.view===k}"><small>${d.toLocaleDateString("fr-BE",{weekday:"short"})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString("fr-BE",{month:"short"})}</small>${ok?'<span class="dt"></span>':""}</button>`}
+ $("#days").innerHTML=h;drawSl()}
+function drawSl(){
+ const el=$("#slots");if(!A.view){el.innerHTML="<p>Choisissez un jour pour voir les heures disponibles.</p>";return}
+ const[y,m,dd]=A.view.split("-").map(Number),d=new Date(y,m-1,dd);
+ el.innerHTML=`<p>${fmtD(d)}</p>`+hrs(d).map(x=>`<button type="button" data-h="${x}" ${free(d,x)?"":"disabled"} aria-pressed="${A.k===A.view&&A.h===x}">${pad(x)}:00</button>`).join("")}
+function aupd(){
+ const sl=$("#asl");sl.textContent=A.k?label():(C.agenda?"À réserver dans mon agenda":"Choisissez un créneau");sl.classList.toggle("no",!A.k);
+ $("#avs").textContent=$("#a_vid").value.trim()?"Lien fourni":"À envoyer";asave()}
+function firstFree(){for(let w=0;w<WK;w++)for(let i=0;i<7;i++){const d=new Date(mon);d.setDate(mon.getDate()+w*7+i);if(hrs(d).some(x=>free(d,x))){wk=w;return ymd(d)}}return null}
+A.view=firstFree();
+$("#days").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;A.view=b.dataset.k;$$("#days button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawSl()});
+$("#slots").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;A.k=A.view;A.h=+b.dataset.h;$("#aer").textContent="";drawSl();aupd()});
+$("#wkp").addEventListener("click",()=>{if(wk>0){wk--;drawWk()}});
+$("#wkx").addEventListener("click",()=>{if(wk<WK-1){wk++;drawWk()}});
+AF.forEach(k=>$("#"+k).addEventListener("input",aupd));
+if(C.agenda){
+ const b=$("#days").closest(".rbox");b.innerHTML="<h3><i>1</i>Choisissez votre créneau</h3><p class=\"fh\" style=\"margin:0 0 16px\"></p><a class=\"btn\" target=\"_blank\" rel=\"noopener\" style=\"width:100%;min-height:56px;font-size:18px\"></a>";
+ b.querySelector("p").textContent="Mes créneaux libres s'affichent en temps réel dans mon agenda. Choisissez une heure : la réservation est immédiate et vous recevez par e-mail la confirmation avec le lien Google Meet.";
+ const ba=b.querySelector("a");ba.href=C.agenda;ba.textContent="Voir mes créneaux et réserver →";
+ const a=$("#aag");a.href=C.agenda;a.style.display="";a.className="btn";a.style.color="#fff";a.style.width="100%";a.style.marginTop="18px";a.style.minHeight="56px";a.textContent="Réserver mon créneau";
+ const s=$("#asend");s.className="btn o";s.style.color="#fff";s.textContent="Envoyer ma vidéo et mes demandes";s.before(a);
+ $(".rsum .nt2").textContent="Réservez d'abord votre créneau dans mon agenda, puis envoyez-moi votre vidéo et vos demandes : je prépare l'analyse avant le rendez-vous.";
+}
+const amsg=()=>{const g=k=>$("#"+k).value.trim();return["Bonjour Baptiste,","","Je souhaite réserver une analyse vidéo (1 h en visio, 30 €).","","Créneau : "+(label()||"réservé dans votre agenda Google"),"","Vidéo : "+(g("a_vid")||"je vous l'envoie séparément"),"Circuit : "+(g("a_cir")||"-"),"Kart / catégorie : "+(g("a_kt")||"-"),"Meilleur chrono : "+(g("a_chr")||"-"),"","Objectifs : "+(g("a_obj")||"-"),"Demandes particulières : "+(g("a_dem")||"-"),"","Nom : "+g("a_nm"),"E-mail : "+g("a_em"),"Téléphone : "+(g("a_ph")||"-")].join("\n")};
+$("#asend").addEventListener("click",()=>{
+ const g=k=>$("#"+k).value.trim(),er=[];
+ if(!A.k&&!C.agenda)er.push("choisir un créneau");
+ if(!g("a_nm"))er.push("indiquer votre nom");
+ if(!g("a_em")||!$("#a_em").checkValidity())er.push("indiquer une adresse e-mail valide");
+ if(er.length){$("#aer").textContent="Merci de "+er.join(", ")+".";$("#aok").hidden=true;if(!A.k)$("#days").scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});return}
+ $("#aer").textContent="";const body=amsg();
+ const a=document.createElement("a");a.href=mlt("Analyse vidéo - "+(label()||"vidéo et demandes")+" - "+g("a_nm"),body);document.body.appendChild(a);a.click();a.remove();
+ const ok=$("#aok");ok.hidden=false;ok.innerHTML="<b>Votre demande est prête.</b><br>Votre messagerie s'est ouverte avec le message déjà rédigé : appuyez sur « Envoyer ». Rien ne s'est ouvert ? Écrivez à <b class=\"ad2\"></b> ou au <b class=\"tl2\"></b>.";ok.querySelector(".ad2").textContent=C.email;ok.querySelector(".tl2").textContent=C.telAff});
+if(!C.agenda)drawWk();aupd();
+}
+/* communauté et avis */
+{const tot=C.soc.reduce((s,x)=>s+(x[3]||0),0),fm=v=>v.toLocaleString("fr-BE");
+ $("#comm").innerHTML=C.soc.map(([n,,,f])=>`<div><b>${fm(f||0)}</b><span>abonnés ${n}</span></div>`).join("")+`<div><b>${fm(tot)}</b><span>abonnés au total</span></div>`;
+ const av=(C.avis||[]).filter(a=>a&&a.t);
+ if(av.length){$("#avis").classList.remove("empty");const box=$("#avs");av.forEach(a=>{const d=document.createElement("div");d.className="av rv";d.innerHTML=`<div class="st"></div><p></p><b></b><small></small>`;d.querySelector(".st").textContent="★".repeat(Math.max(0,Math.min(5,a.s||5)));d.querySelector("p").textContent="« "+a.t+" »";d.querySelector("b").textContent=a.n||"";d.querySelector("small").textContent=a.r||"";box.appendChild(d)})}}
+initRv();
+if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!RM)$$(".pal>.pc,.of,.why>div,.soc>a,.ev").forEach(c=>{
+ c.addEventListener("pointermove",e=>{if(!c.classList.contains("in"))return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transition="transform .15s";c.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`});
+ c.addEventListener("pointerleave",()=>{c.style.transition="transform .6s";c.style.transform=""})});
+{const hs=location.hash.slice(1),t=hs&&document.getElementById(hs);
+ const C2=["coaching","devis","etapes","faq"],S2=["sponsoring","sponsors","objectif","reseaux"],E2=["team-building","teambuilding","organiser"];
+ if(E2.includes(hs)){document.body.dataset.v="event";rearm();t&&setTimeout(()=>jump(t),60)}else
+ if(C2.includes(hs)||hs==="coaching"){document.body.dataset.v="coach";rearm();t&&setTimeout(()=>jump(t),60)}
+ else if(S2.includes(hs)||["qui","palmares","galerie"].includes(hs)){document.body.dataset.v="spon";rearm();t&&setTimeout(()=>jump(t),60)}}
+/* langue FR / NL */
+{
+const nz=s=>s.replace(/\s+/g," ").trim();
+const NW=[`Neuf`,`Dix`,`Onze`,`Douze`,`Treize`,`Quatorze`,`Quinze`],NWn=[`Negen`,`Tien`,`Elf`,`Twaalf`,`Dertien`,`Veertien`,`Vijftien`];
+const BUMP=s=>{if(s.includes("©"))s=s.replace(/© 20\d\d/,"© "+new Date().getFullYear());if(!AGEK)return s;const k=AGEK;return s.replace(/\b19 ans\b/g,(19+k)+" ans").replace(/\b9 saisons/g,(9+k)+" saisons").replace(/Neuf saisons/g,(NW[k]||9+k)+" saisons").replace(/Depuis 3 ans/g,"Depuis "+(3+k)+" ans").replace(/Depuis 9 ans/g,"Depuis "+(9+k)+" ans").replace(/\b3 ans de coaching/g,(3+k)+" ans de coaching").replace(/\b19 jaar\b/g,(19+k)+" jaar").replace(/\b9 seizoenen/g,(9+k)+" seizoenen").replace(/Negen kartingseizoenen/g,(NWn[k]||9+k)+" kartingseizoenen").replace(/Sinds 3 jaar/g,"Sinds "+(3+k)+" jaar").replace(/Sinds 9 jaar/g,"Sinds "+(9+k)+" jaar").replace(/\b3 jaar coaching/g,(3+k)+" jaar coaching")};
+const D=new Map([
+[`L'offre`,`Het aanbod`],[`Devis`,`Offerte`],[`Analyse vidéo`,`Videoanalyse`],[`Palmarès`,`Erelijst`],[`À propos`,`Over mij`],[`Objectif`,`Doel`],[`Organiser un évènement`,`Evenement organiseren`],[`Mon devis`,`Mijn offerte`],[`Dossier sponsoring`,`Sponsordossier`],
+[`Touchez pour passer`,`Tik om over te slaan`],[`Coaching · Team building · Sponsoring · Fun Cup · Toute la Belgique ·`,`Coaching · Team building · Sponsoring · Fun Cup · Heel België ·`],
+[`Champion du monde SWS électrique 2025`,`Wereldkampioen SWS elektrisch 2025`],[`Pilote de 19 ans, 9 saisons de compétition et une ambition : une saison complète en Fun Cup. Coach karting sur toutes les pistes de Belgique.`,`Piloot van 19 jaar, 9 seizoenen competitie en één ambitie: een volledig seizoen in de Fun Cup. Kartingcoach op alle banen van België.`],
+[`Je veux progresser`,`Ik wil vooruitgaan`],[`Coaching karting`,`Kartingcoaching`],[`Cours privés · analyse vidéo`,`Privélessen · videoanalyse`],[`Je veux soutenir`,`Ik wil steunen`],[`Devenir partenaire`,`Partner worden`],[`Sponsoring · saison Fun Cup`,`Sponsoring · Fun Cup-seizoen`],[`Pour les entreprises`,`Voor bedrijven`],
+[`Vidéo de Baptiste aux Rotax Grand Finals`,`Video van Baptiste op de Rotax Grand Finals`],[`Activer le son`,`Geluid aan`],[`Couper le son`,`Geluid uit`],[`Ouvrir le menu`,`Menu openen`],[`Choisir un parcours`,`Kies een traject`],
+[`ans`,`jaar`],[`saisons de compétition`,`seizoenen competitie`],[`ans de coaching`,`jaar coaching`],[`titre mondial SWS électrique`,`wereldtitel SWS elektrisch`],
+[`Vainqueur 24h de Mariembourg`,`Winnaar 24u van Mariembourg`],[`Vainqueur 24h de Prague`,`Winnaar 24u van Praag`],[`Vainqueur 24h de Spa-Francorchamps`,`Winnaar 24u van Spa-Francorchamps`],[`Rotax Grand Finals Bahreïn`,`Rotax Grand Finals Bahrein`],[`Objectif Fun Cup`,`Doel: Fun Cup`],[`Team building karting`,`Karting teambuilding`],
+[`Qui suis-je ?`,`Wie ben ik?`],[`Je m'appelle Baptiste Vanderbeke, j'ai 19 ans et je roule en compétition depuis l'âge de 10 ans.`,`Ik ben Baptiste Vanderbeke, 19 jaar, en ik rijd competitie sinds mijn tiende.`],
+[`Neuf saisons de karting m'ont appris l'essentiel : la régularité, la lecture de la piste, la gestion des pneus et la tête froide quand la course se joue à quelques dixièmes. Cette expérience m'a mené jusqu'au titre de champion du monde SWS électrique en 2025 et à plusieurs victoires en endurance, sur des 24 heures exigeantes en Belgique et à l'étranger.`,`Negen kartingseizoenen hebben me het belangrijkste geleerd: regelmaat, de baan lezen, bandenbeheer en een koel hoofd wanneer de race op enkele tienden wordt beslist. Die ervaring bracht me tot de wereldtitel SWS elektrisch in 2025 en tot meerdere overwinningen in endurance, in veeleisende 24-urenraces in België en in het buitenland.`],
+[`Depuis 3 ans, je partage tout ça en coaching. Débutants, pilotes loisir ou compétiteurs : j'adapte chaque séance au niveau et aux objectifs de chacun. Aujourd'hui, je veux franchir une nouvelle étape et passer à l'auto avec une saison complète en Fun Cup.`,`Sinds 3 jaar deel ik dat allemaal als coach. Beginners, recreatieve rijders of competitierijders: ik pas elke sessie aan het niveau en de doelen van iedereen aan. Vandaag wil ik een nieuwe stap zetten en overstappen naar de auto met een volledig seizoen in de Fun Cup.`],
+[`Régularité`,`Regelmaat`],[`Rouler vite, tour après tour, pendant 24 heures.`,`Snel rijden, ronde na ronde, 24 uur lang.`],[`Transmission`,`Overdracht`],[`Expliquer simplement ce qui fait gagner du temps.`,`Eenvoudig uitleggen wat tijd oplevert.`],[`Ambition`,`Ambitie`],[`Une progression construite étape par étape.`,`Vooruitgang die stap voor stap wordt opgebouwd.`],
+[`Fiche pilote`,`Pilotenfiche`],[`Nom`,`Naam`],[`Âge`,`Leeftijd`],[`19 ans`,`19 jaar`],[`Pays`,`Land`],[`Belgique`,`België`],[`Compétition`,`Competitie`],[`Depuis 9 ans`,`Sinds 9 jaar`],[`Spécialités`,`Specialiteiten`],[`Depuis 3 ans, toute la Belgique`,`Sinds 3 jaar, heel België`],[`Saison complète en Fun Cup`,`Volledig seizoen in de Fun Cup`],
+[`Des titres en sprint comme en endurance : la preuve d'une vitesse pure et d'une constance sur la durée.`,`Titels in sprint én endurance: het bewijs van pure snelheid en constantheid op lange termijn.`],[`Champion du monde SWS électrique`,`Wereldkampioen SWS elektrisch`],[`Titre mondial dans la catégorie électrique de la Sodi World Series, face aux meilleurs pilotes du circuit international.`,`Wereldtitel in de elektrische categorie van de Sodi World Series, tegen de beste piloten van het internationale circuit.`],
+[`Sur le plus grand circuit outdoor de Belgique.`,`Op het grootste outdoorcircuit van België.`],[`Victoire à l'international, en République tchèque.`,`Internationale overwinning, in Tsjechië.`],[`À deux pas du plus beau circuit du monde.`,`Op een steenworp van het mooiste circuit ter wereld.`],[`International · Bahreïn`,`Internationaal · Bahrein`],[`Participation aux RMCGF, la grande finale mondiale Rotax qui réunit les meilleurs pilotes de chaque pays.`,`Deelname aan de RMCGF, de grote Rotax-wereldfinale met de beste piloten van elk land.`],[`3 ans de coaching`,`3 jaar coaching`],[`Des pilotes de tous niveaux accompagnés partout en Belgique.`,`Piloten van elk niveau begeleid in heel België.`],
+[`Champion du monde · 24 heures · Rotax Grand Finals · Champion du monde · 24 heures · Rotax Grand Finals ·`,`Wereldkampioen · 24 uur · Rotax Grand Finals · Wereldkampioen · 24 uur · Rotax Grand Finals ·`],[`Photo précédente`,`Vorige foto`],[`Photo suivante`,`Volgende foto`],
+[`Objectif : une saison complète en Fun Cup`,`Doel: een volledig seizoen in de Fun Cup`],[`La Fun Cup, c'est l'endurance en voiture, des grilles bien remplies et des courses sur les circuits mythiques comme Spa-Francorchamps. C'est la suite logique de mon parcours en endurance karting.`,`De Fun Cup is endurance met de auto, goedgevulde startgrids en races op mythische circuits zoals Spa-Francorchamps. Het is de logische volgende stap na mijn traject in endurancekarting.`],
+[`Je ne veux pas simplement y participer : je veux arriver prêt. C'est pourquoi la saison se construit dès maintenant, avec une préparation sérieuse en amont et des partenaires qui croient au projet.`,`Ik wil er niet zomaar aan deelnemen: ik wil goed voorbereid aankomen. Daarom wordt het seizoen nu al opgebouwd, met een serieuze voorbereiding en partners die in het project geloven.`],[`Soutenir le projet`,`Het project steunen`],
+[`Maintenant`,`Nu`],[`Préparation physique & mentale`,`Fysieke & mentale voorbereiding`],[`Endurance, cou, réflexes et gestion de l'effort pour des relais longs.`,`Uithouding, nek, reflexen en krachtbeheer voor lange stints.`],[`Avant-saison`,`Voorseizoen`],[`Simulateur & analyse data`,`Simulator & data-analyse`],[`Apprentissage des circuits du calendrier et des références de la voiture.`,`De circuits van de kalender en de referentiepunten van de auto leren.`],[`Tests & roulages`,`Tests & trainingen`],[`Prise en main de la Fun Cup, réglages et travail en équipe.`,`Kennismaking met de Fun Cup, afstellingen en teamwerk.`],[`Saison`,`Seizoen`],[`Toutes les manches, avec mes partenaires visibles à chaque course.`,`Alle manches, met mijn partners zichtbaar bij elke race.`],
+[`Devenez partenaire`,`Word partner`],[`Une saison en Fun Cup demande un budget que je ne peux pas réunir seul. En échange, je vous offre bien plus qu'un logo sur une voiture : une vraie présence, sur la piste, en ligne et auprès de vos équipes.`,`Een seizoen in de Fun Cup vraagt een budget dat ik niet alleen kan bijeenbrengen. In ruil bied ik u veel meer dan een logo op een auto: een echte aanwezigheid, op de baan, online en bij uw teams.`],
+[`Visibilité sur circuit`,`Zichtbaarheid op het circuit`],[`Votre marque sur la voiture, la combinaison et le casque, devant le public, les équipes et les caméras des grands rendez-vous d'endurance.`,`Uw merk op de auto, de overall en de helm, voor het publiek, de teams en de camera's van de grote endurance-evenementen.`],[`Contenu sur les réseaux`,`Content op sociale media`],[`Onboards, coulisses, résultats et remerciements : votre marque apparaît dans le contenu que je publie toute la saison.`,`Onboards, achter de schermen, resultaten en bedankingen: uw merk verschijnt in de content die ik het hele seizoen publiceer.`],
+[`Expérience pour vos équipes`,`Een beleving voor uw teams`],[`Une journée karting coachée par un champion du monde pour vos collaborateurs ou clients : un team building qui marque les esprits.`,`Een kartingdag gecoacht door een wereldkampioen voor uw medewerkers of klanten: een teambuilding die bijblijft.`],[`Image jeune et ambitieuse`,`Een jong en ambitieus imago`],[`Associez votre entreprise à un projet sportif belge, à la performance et à une progression que vous suivez de l'intérieur.`,`Verbind uw bedrijf aan een Belgisch sportproject, aan prestaties en aan een groei die u van binnenuit volgt.`],
+[`Un réseau de passionnés`,`Een netwerk van liefhebbers`],[`Mes élèves en coaching, les clubs et les paddocks de karting : une communauté locale qui découvre votre marque.`,`Mijn leerlingen, de clubs en de kartingpaddocks: een lokale gemeenschap die uw merk ontdekt.`],[`Un suivi transparent`,`Een transparante opvolging`],[`Un compte-rendu après chaque course avec les résultats, les photos et les publications où vous apparaissez.`,`Een verslag na elke race met de resultaten, de foto's en de berichten waarin u verschijnt.`],
+[`abonnés Instagram`,`volgers op Instagram`],[`abonnés Facebook`,`volgers op Facebook`],[`abonnés au total`,`volgers in totaal`],[`abonnés`,`volgers`],
+[`Visualisez votre visibilité`,`Bekijk uw zichtbaarheid`],[`Choisissez une formule : les emplacements de votre logo s'allument sur la voiture. Touchez une zone pour voir dans quelle formule elle est incluse.`,`Kies een formule: de plaatsen van uw logo lichten op op de auto. Tik op een zone om te zien in welke formule ze zit.`],[`Formules de partenariat`,`Partnerformules`],
+[`Toit`,`Dak`],[`Glissez pour faire tourner la voiture`,`Sleep om de auto te draaien`],[`Fun Cup en 3D avec les emplacements de logo`,`Fun Cup in 3D met de logoplaatsen`],[`Portière`,`Portier`],[`Capot`,`Motorkap`],[`Arrière`,`Achterkant`],[`Bas de caisse`,`Dorpel`],[`Bas de caisse : bande sous les portières.`,`Dorpel: strook onder de portieren.`],
+[`Partenaire`,`Partner`],[`Partenaire officiel`,`Officiële partner`],[`Partenaire principal`,`Hoofdpartner`],[`Le premier pas pour soutenir le projet.`,`De eerste stap om het project te steunen.`],[`Une présence visible sur la voiture toute la saison.`,`Een zichtbare aanwezigheid op de auto, het hele seizoen.`],[`Votre marque au cœur de l'identité du projet.`,`Uw merk in het hart van de identiteit van het project.`],[`Le projet porte vos couleurs. Visibilité maximale.`,`Het project draagt uw kleuren. Maximale zichtbaarheid.`],
+[`Votre logo dans la section partenaires du site`,`Uw logo in de partnersectie van de site`],[`Publication de remerciement sur les réseaux`,`Bedankingsbericht op sociale media`],[`Compte-rendu de saison`,`Seizoensverslag`],[`Logo sur l'arrière et le bas de caisse`,`Logo op de achterkant en de dorpel`],[`Mentions régulières dans les publications`,`Regelmatige vermeldingen in de berichten`],[`Votre logo sur le site avec lien`,`Uw logo op de site met link`],[`Logo grand format sur les portières`,`Groot logo op de portieren`],[`Logo sur la combinaison`,`Logo op de overall`],[`Contenu dédié à votre marque sur les réseaux`,`Content gewijd aan uw merk op sociale media`],[`Invitations au paddock lors d'une course`,`Uitnodigingen voor de paddock tijdens een race`],
+[`Capot, toit et portières à vos couleurs`,`Motorkap, dak en portieren in uw kleuren`],[`Logo sur la combinaison et le casque`,`Logo op de overall en de helm`],[`Journée karting coachée pour vos équipes`,`Gecoachte kartingdag voor uw teams`],[`Contenus réguliers et mention dans chaque interview`,`Regelmatige content en vermelding in elk interview`],[`Présence sur tous les supports du projet`,`Aanwezigheid op alle dragers van het project`],[`Tarif sur demande, selon la formule et la durée du partenariat.`,`Tarief op aanvraag, volgens de formule en de duur van het partnerschap.`],[`Je suis intéressé`,`Ik ben geïnteresseerd`],
+[`Site internet`,`Website`],[`Réseaux sociaux`,`Sociale media`],[`Combinaison`,`Overall`],[`Casque`,`Helm`],[`Coaching pour vos équipes`,`Coaching voor uw teams`],
+[`Où va votre soutien`,`Waar uw steun naartoe gaat`],[`Chaque euro investi sert directement la performance. Le détail du budget est présenté dans le dossier de sponsoring.`,`Elke geïnvesteerde euro gaat rechtstreeks naar de prestaties. Het budget staat in detail in het sponsordossier.`],[`Demander le dossier sponsoring`,`Sponsordossier aanvragen`],[`Inscriptions`,`Inschrijvingen`],[`Engagements aux manches du championnat`,`Inschrijving voor de manches van het kampioenschap`],[`Voiture & équipe`,`Auto & team`],[`Location, préparation et assistance`,`Huur, voorbereiding en assistentie`],[`Pneus & carburant`,`Banden & brandstof`],[`Consommables de chaque week-end`,`Verbruiksgoederen van elk weekend`],[`Sécurité`,`Veiligheid`],[`Casque, combinaison, équipement homologué`,`Helm, overall, gehomologeerde uitrusting`],[`Préparation`,`Voorbereiding`],[`Simulateur, roulages, préparation physique`,`Simulator, trainingen, fysieke voorbereiding`],
+[`Suivez l'aventure`,`Volg het avontuur`],[`Les réseaux sont la vitrine du projet : c'est là que mes partenaires gagnent en visibilité chaque semaine, bien au-delà des week-ends de course.`,`Sociale media zijn de etalage van het project: daar winnen mijn partners elke week aan zichtbaarheid, ver buiten de raceweekends.`],[`Tours embarqués commentés, trajectoires et conseils de pilotage.`,`Becommentarieerde onboardrondes, rijlijnen en rijtips.`],[`Coulisses`,`Achter de schermen`],[`Préparation, paddock, vie d'équipe et avant-course.`,`Voorbereiding, paddock, teamleven en de aanloop naar de race.`],[`Partenaires mis en avant`,`Partners in de kijker`],[`Publications dédiées, mentions et remerciements après chaque course.`,`Eigen berichten, vermeldingen en bedankingen na elke race.`],
+[`Coaching · Trajectoires · Freinages · Chronos · Coaching · Trajectoires · Freinages ·`,`Coaching · Rijlijnen · Remmen · Rondetijden · Coaching · Rijlijnen · Remmen ·`],[`Coaching karting privé`,`Private kartingcoaching`],[`Deux façons de progresser avec moi : en piste, sur le circuit de votre choix partout en Belgique, ou à distance, en analysant ensemble votre vidéo embarquée.`,`Twee manieren om met mij vooruit te gaan: op de baan, op het circuit van uw keuze in heel België, of op afstand, door samen uw onboardvideo te analyseren.`],
+[`Sur le circuit de votre choix`,`Op het circuit van uw keuze`],[`Coaching en piste`,`Coaching op de baan`],[`Séances d'1 ou 2 h · devis immédiat`,`Sessies van 1 of 2 u · meteen een offerte`],[`À distance, en visio`,`Op afstand, via videogesprek`],[`Analyse vidéo accompagnée`,`Begeleide videoanalyse`],[`1 h · 30 € · fiche de progression`,`1 u · 30 € · vorderingsfiche`],
+[`1 heure`,`1 uur`],[`2 heures`,`2 uur`],[`3 heures`,`3 uur`],[`6 heures`,`6 uur`],[`de coaching`,`coaching`],[`Briefing et objectifs de la séance`,`Briefing en doelen van de sessie`],[`3 sessions de roulage coachées`,`3 gecoachte rijsessies`],[`Analyse des trajectoires et des freinages`,`Analyse van rijlijnen en remmen`],[`Débriefing et axes de travail`,`Debriefing en werkpunten`],[`4 sessions de roulage coachées`,`4 gecoachte rijsessies`],[`Débriefings plus complets entre chaque session`,`Uitgebreidere debriefings tussen elke sessie`],[`Analyse approfondie : trajectoires, freinages, gestion de course`,`Diepgaande analyse: rijlijnen, remmen, racebeheer`],[`Plan de progression personnalisé`,`Persoonlijk vorderingsplan`],[`Devis pour 1 heure`,`Offerte voor 1 uur`],[`Devis pour 2 heures`,`Offerte voor 2 uur`],
+[`Les sessions de roulage du coach sont à régler directement au karting, au tarif du circuit. Le déplacement est calculé automatiquement dans le devis.`,`De rijsessies van de coach betaalt u rechtstreeks aan de kartingbaan, aan het tarief van het circuit. De verplaatsing wordt automatisch berekend in de offerte.`],[`Débutants`,`Beginners`],[`Pilotes loisir`,`Recreatieve rijders`],[`Compétiteurs`,`Competitierijders`],[`Préparation d'endurance`,`Endurancevoorbereiding`],[`Groupes & entreprises`,`Groepen & bedrijven`],
+[`Observer`,`Observeren`],[`Je vous regarde rouler et repère où le temps se perd.`,`Ik kijk hoe u rijdt en zie waar tijd verloren gaat.`],[`Montrer`,`Tonen`],[`Je roule devant vous pour vous montrer la bonne trajectoire.`,`Ik rijd voor u uit om de juiste rijlijn te tonen.`],[`Corriger`,`Corrigeren`],[`Points de freinage, regard, entrées et sorties de virage.`,`Rempunten, kijkrichting, in- en uitgang van bochten.`],[`Mesurer`,`Meten`],[`On compare vos chronos avant et après pour voir le gain.`,`We vergelijken uw rondetijden voor en na om de winst te zien.`],
+[`Votre devis en 30 secondes`,`Uw offerte in 30 seconden`],[`Choisissez la durée et le circuit : le coût du coaching et du déplacement se calculent tout seuls. Aucune surprise.`,`Kies de duur en het circuit: de kosten van de coaching en de verplaatsing worden automatisch berekend. Geen verrassingen.`],[`Durée du coaching`,`Duur van de coaching`],[`50 € · 3 sessions du coach`,`50 € · 3 sessies van de coach`],[`80 € · 4 sessions du coach`,`80 € · 4 sessies van de coach`],[`Le circuit`,`Het circuit`],[`Carte schématique de la Belgique avec les circuits de karting`,`Schematische kaart van België met de kartingbanen`],[`Carte schématique`,`Schematische kaart`],[`Autre circuit`,`Ander circuit`],[`autre circuit`,`ander circuit`],
+[`Nom du karting`,`Naam van de kartingbaan`],[`Ex. Kartbaan Lommel, karting de Mettet…`,`Bv. Kartbaan Lommel, karting van Mettet…`],[`Rechercher`,`Zoeken`],[`Indiquez le nom du karting (et la ville si possible) : l'adresse et le déplacement sont calculés automatiquement.`,`Geef de naam van de kartingbaan (en indien mogelijk de stad): het adres en de verplaatsing worden automatisch berekend.`],[`Recherche du karting…`,`Kartingbaan zoeken…`],[`Karting introuvable : vérifiez le nom ou ajoutez la ville. Le déplacement vous sera confirmé.`,`Kartingbaan niet gevonden: controleer de naam of voeg de stad toe. De verplaatsing wordt u bevestigd.`],[`La recherche automatique n'est pas disponible pour le moment : le déplacement vous sera confirmé.`,`Automatisch zoeken is momenteel niet beschikbaar: de verplaatsing wordt u bevestigd.`],
+[`Votre profil`,`Uw profiel`],[`Débutant`,`Beginner`],[`Premiers tours`,`Eerste rondjes`],[`Loisir`,`Recreatief`],[`Je roule de temps en temps`,`Ik rijd af en toe`],[`Je cherche les dixièmes`,`Ik zoek de tienden`],[`Nombre de pilotes`,`Aantal piloten`],[`1 pilote`,`1 piloot`],[`2 pilotes`,`2 piloten`],[`3 pilotes ou plus`,`3 piloten of meer`],[`* En raison du nombre de pilotes, le coaching sera plus général et moins ciblé par personne.`,`* Door het aantal piloten is de coaching algemener en minder gericht per persoon.`],
+[`Envoyer ma demande`,`Mijn aanvraag versturen`],[`Nom et prénom *`,`Naam en voornaam *`],[`Téléphone`,`Telefoon`],[`Date souhaitée`,`Gewenste datum`],[`Un objectif, une question ?`,`Een doel, een vraag?`],[`Ex. je veux descendre sous les 50 secondes à Mariembourg`,`Bv. ik wil onder de 50 seconden duiken in Mariembourg`],[`* Indiquez au moins un e-mail ou un téléphone pour que je puisse vous répondre.`,`* Geef minstens een e-mailadres of telefoonnummer zodat ik u kan antwoorden.`],[`J'envoie ma demande`,`Ik verstuur mijn aanvraag`],
+[`Votre demande est prête.`,`Uw aanvraag is klaar.`],[`Votre messagerie s'est ouverte avec le message déjà rédigé pour`,`Uw mailprogramma is geopend met het bericht al opgesteld voor`],[`: il ne vous reste qu'à appuyer sur « Envoyer ».`,`: u hoeft alleen nog op « Verzenden » te drukken.`],[`Rien ne s'est ouvert ? Copiez la demande et envoyez-la à`,`Is er niets geopend? Kopieer de aanvraag en stuur ze naar`],[`Copier la demande`,`Aanvraag kopiëren`],
+[`Votre estimation`,`Uw raming`],[`Déplacement`,`Verplaatsing`],[`Total coaching + déplacement`,`Totaal coaching + verplaatsing`],[`Choisissez une durée pour voir le nombre de sessions du coach à prévoir.`,`Kies een duur om te zien hoeveel sessies van de coach te voorzien zijn.`],[`, à régler directement au karting (tarif propre à chaque circuit).`,`, rechtstreeks te betalen aan de kartingbaan (tarief van elk circuit).`],[`* Coaching de groupe : plus général, moins ciblé par personne.`,`* Groepscoaching: algemener, minder gericht per persoon.`],[`Envoyer sur WhatsApp`,`Via WhatsApp versturen`],[`Copier ma demande`,`Mijn aanvraag kopiëren`],[`à calculer`,`te berekenen`],[`Demande copiée, il ne reste qu'à l'envoyer.`,`Aanvraag gekopieerd, u hoeft ze alleen nog te versturen.`],[`Copie impossible ici : sélectionnez le texte ci-dessous.`,`Kopiëren lukt hier niet: selecteer de tekst hieronder.`],
+[`Comment ça se passe`,`Hoe gaat het in zijn werk`],[`Vous envoyez votre demande`,`U verstuurt uw aanvraag`],[`Via le devis ci-dessus, par WhatsApp ou par e-mail.`,`Via de offerte hierboven, via WhatsApp of per e-mail.`],[`Je confirme la date`,`Ik bevestig de datum`],[`Je vérifie les disponibilités du circuit et je vous confirme le montant.`,`Ik controleer de beschikbaarheid van het circuit en bevestig u het bedrag.`],[`On roule`,`We rijden`],[`Rendez-vous au karting : briefing, sessions coachées et débriefing.`,`Afspraak op de kartingbaan: briefing, gecoachte sessies en debriefing.`],
+[`Questions fréquentes`,`Veelgestelde vragen`],[`Pourquoi dois-je payer les sessions du coach ?`,`Waarom moet ik de sessies van de coach betalen?`],[`Pour vous coacher efficacement, je roule avec vous : je vous montre les trajectoires et je vous observe en piste. Pour un coaching d'1 heure, prévoyez 3 sessions de roulage pour moi. Le prix dépend du karting, c'est pour cela qu'il n'est pas inclus dans le devis : vous le réglez directement au circuit.`,`Om u goed te coachen, rijd ik met u mee: ik toon u de rijlijnen en observeer u op de baan. Voor een coaching van 1 uur voorziet u 3 rijsessies voor mij. De prijs hangt af van de kartingbaan, daarom zit hij niet in de offerte: u betaalt hem rechtstreeks aan het circuit.`],
+[`Comment sont calculés les frais de déplacement ?`,`Hoe worden de verplaatsingskosten berekend?`],[`Le montant dépend de la distance jusqu'au circuit et s'affiche directement dans le devis, dès que vous choisissez la piste.`,`Het bedrag hangt af van de afstand tot het circuit en verschijnt meteen in de offerte zodra u de baan kiest.`],[`Mon circuit n'est pas dans la liste, c'est possible ?`,`Mijn circuit staat niet in de lijst, kan dat?`],[`Oui. Choisissez « Autre circuit » dans le devis et indiquez simplement le nom du karting : son adresse est recherchée et le déplacement est calculé automatiquement. Je vous confirme ensuite le montant exact.`,`Ja. Kies « Ander circuit » in de offerte en geef gewoon de naam van de kartingbaan: het adres wordt opgezocht en de verplaatsing automatisch berekend. Daarna bevestig ik u het exacte bedrag.`],
+[`Faut-il avoir de l'expérience ?`,`Moet ik ervaring hebben?`],[`Non. Le coaching s'adapte à tous les niveaux, du premier tour de piste jusqu'à la préparation d'une course.`,`Nee. De coaching past zich aan elk niveau aan, van het eerste rondje tot de voorbereiding van een race.`],[`Comment devenir sponsor ?`,`Hoe word ik sponsor?`],[`Écrivez-moi à baptistevanderbeke0@gmail.com, appelez-moi au 0468 07 59 35 ou contactez-moi sur Instagram (@baptiste.vdbk) : je vous envoie le dossier de sponsoring complet avec les formules et le calendrier de la saison.`,`Mail me op baptistevanderbeke0@gmail.com, bel me op 0468 07 59 35 of contacteer me via Instagram (@baptiste.vdbk): ik stuur u het volledige sponsordossier met de formules en de seizoenskalender.`],
+[`Offrez à vos équipes une journée qu'elles n'oublieront pas. J'organise des évènements karting et Fun Cup clé en main pour les sociétés, les groupes et les associations : de la piste au podium, je m'occupe de tout avec le circuit.`,`Bezorg uw teams een dag die ze niet vergeten. Ik organiseer kant-en-klare karting- en Fun Cup-evenementen voor bedrijven, groepen en verenigingen: van de baan tot het podium regel ik alles samen met het circuit.`],[`Cohésion d'équipe`,`Teamgeest`],[`Encadré par un champion du monde`,`Begeleid door een wereldkampioen`],[`Partout en Belgique`,`In heel België`],[`Organiser mon évènement`,`Mijn evenement organiseren`],
+[`Qualifications, courses courtes et podium : un format intense et accessible à tous, parfait pour lancer la compétition entre collègues.`,`Kwalificaties, korte races en een podium: een intens formaat dat voor iedereen toegankelijk is, perfect om de competitie tussen collega's aan te wakkeren.`],[`Tous niveaux`,`Alle niveaus`],[`Organiser un sprint →`,`Een sprint organiseren →`],[`Vos équipes se relaient au volant, gèrent les arrêts et construisent une stratégie ensemble. La cohésion à l'état pur.`,`Uw teams wisselen elkaar af aan het stuur, beheren de pitstops en bouwen samen een strategie. Pure teamgeest.`],[`Esprit d'équipe`,`Teamgeest`],[`Stratégie`,`Strategie`],[`Organiser une endurance →`,`Een endurance organiseren →`],
+[`Baptême en Fun Cup`,`Doop in een Fun Cup`],[`Les sensations d'une vraie voiture de course d'endurance, encadrées par un pilote. Une expérience rare à offrir à vos équipes ou à vos clients.`,`De sensatie van een echte endurance-raceauto, begeleid door een piloot. Een zeldzame ervaring om uw teams of klanten te bezorgen.`],[`Demi-journée ou journée`,`Halve of hele dag`],[`Catering possible`,`Catering mogelijk`],[`Organiser un baptême →`,`Een doop organiseren →`],[`Sur mesure`,`Op maat`],[`Une idée, un format, un lieu particulier ? Décrivez votre projet : j'étudie sa faisabilité et je vous réponds.`,`Een idee, een formaat, een bijzondere locatie? Beschrijf uw project: ik bestudeer de haalbaarheid en antwoord u.`],[`Sur demande`,`Op aanvraag`],[`Faire une demande →`,`Een aanvraag doen →`],
+[`Fédérer vos équipes`,`Uw teams verenigen`],[`Le sport auto se gagne ensemble : communication, confiance et entraide en piste.`,`Autosport win je samen: communicatie, vertrouwen en hulp op de baan.`],[`Un encadrement expert`,`Deskundige begeleiding`],[`Briefing, conseils de pilotage et suivi par un pilote champion du monde.`,`Briefing, rijtips en opvolging door een wereldkampioen.`],[`Clé en main`,`Kant-en-klaar`],[`Réservation du circuit, organisation des courses, classement et podium.`,`Reservatie van het circuit, organisatie van de races, klassement en podium.`],[`Pour tous`,`Voor iedereen`],[`Débutants ou passionnés, chacun trouve sa place et s'amuse.`,`Beginners of liefhebbers: iedereen vindt zijn plek en amuseert zich.`],
+[`Organisez votre évènement`,`Organiseer uw evenement`],[`Choisissez un format et répondez à quelques questions, une à la fois. Chaque évènement est unique : je vous recontacte avec une proposition adaptée et un prix sur mesure.`,`Kies een formaat en beantwoord een paar vragen, één per keer. Elk evenement is uniek: ik contacteer u met een aangepast voorstel en een prijs op maat.`],[`Baptême Fun Cup`,`Doop Fun Cup`],[`Type d'évènement`,`Soort evenement`],[`← Retour`,`← Terug`],[`Suivant →`,`Volgende →`],[`Votre demande`,`Uw aanvraag`],[`Pas de prix fixe : chaque évènement est chiffré sur mesure selon le circuit, le nombre de participants et la durée.`,`Geen vaste prijs: elk evenement wordt op maat berekend volgens het circuit, het aantal deelnemers en de duur.`],[`Terminé`,`Klaar`],[`Nouvelle demande`,`Nieuwe aanvraag`],
+[`Combien de pilotes ?`,`Hoeveel piloten?`],[`Comptez toutes les personnes qui prendront le volant. Une estimation suffit.`,`Tel alle personen die achter het stuur zullen zitten. Een schatting volstaat.`],[`Combien de manches ?`,`Hoeveel manches?`],[`Plus il y a de manches, plus le classement récompense la régularité. Pas sûr ? Je vous conseille.`,`Hoe meer manches, hoe meer het klassement regelmaat beloont. Niet zeker? Ik adviseer u.`],[`4 manches ou plus`,`4 manches of meer`],[`Conseillez-moi`,`Adviseer me`],
+[`Un circuit de préférence ?`,`Een voorkeurscircuit?`],[`Choisissez une piste proche de chez vous ou de vos bureaux, ou laissez-moi vous proposer la plus adaptée.`,`Kies een baan dicht bij u of uw kantoor, of laat mij de meest geschikte voorstellen.`],[`Des demandes particulières ?`,`Speciale wensen?`],[`Remise de prix, podium, horaires, repas, niveau des participants… Indiquez tout ce qui compte pour vous. Facultatif.`,`Prijsuitreiking, podium, uren, maaltijd, niveau van de deelnemers… Vermeld alles wat voor u telt. Optioneel.`],[`Vos coordonnées`,`Uw gegevens`],[`Pour que je puisse vous recontacter avec une proposition. Indiquez au moins un e-mail ou un téléphone.`,`Zodat ik u kan contacteren met een voorstel. Geef minstens een e-mailadres of telefoonnummer.`],
+[`Combien d'équipes ?`,`Hoeveel teams?`],[`Chaque équipe se partage un kart et ses pilotes se relaient au volant.`,`Elk team deelt een kart en de piloten wisselen elkaar af aan het stuur.`],[`Quelle durée d'endurance ?`,`Welke duur voor de endurance?`],[`Course courte et nerveuse ou vraie aventure de plusieurs heures : choisissez ce qui vous tente.`,`Een korte, pittige race of een echt avontuur van meerdere uren: kies wat u aanspreekt.`],[`Autre durée`,`Andere duur`],
+[`Combien de personnes ?`,`Hoeveel personen?`],[`Le nombre de participants qui vivront le baptême en Fun Cup.`,`Het aantal deelnemers dat de doop in een Fun Cup zal beleven.`],[`Demi-journée ou journée complète ?`,`Halve of volledige dag?`],[`La journée complète laisse plus de temps à chacun et se combine bien avec un repas.`,`Een volledige dag laat iedereen meer tijd en gaat goed samen met een maaltijd.`],[`Demi-journée`,`Halve dag`],[`Journée complète`,`Volledige dag`],[`Souhaitez-vous un catering ?`,`Wenst u catering?`],[`Un repas ou un buffet sur place pour votre groupe, en supplément.`,`Een maaltijd of buffet ter plaatse voor uw groep, als extra.`],[`Oui, avec catering`,`Ja, met catering`],[`Non merci`,`Nee, bedankt`],[`* Le catering est possible si la demande est faite suffisamment à l'avance.`,`* Catering is mogelijk als de aanvraag tijdig gebeurt.`],
+[`Quelle est votre idée ?`,`Wat is uw idee?`],[`Décrivez le format, l'occasion, l'ambiance souhaitée… J'étudie la faisabilité et je vous réponds, que ce soit possible ou non.`,`Beschrijf het formaat, de gelegenheid, de gewenste sfeer… Ik bestudeer de haalbaarheid en antwoord u, of het nu mogelijk is of niet.`],[`Combien de participants environ ?`,`Hoeveel deelnemers ongeveer?`],[`Une estimation suffit pour étudier votre projet.`,`Een schatting volstaat om uw project te bestuderen.`],[`Un lieu ou un circuit en tête ?`,`Een locatie of circuit in gedachten?`],
+[`Format`,`Formaat`],[`Pilotes`,`Piloten`],[`Demandes`,`Wensen`],[`Équipes`,`Teams`],[`Durée`,`Duur`],[`Personnes`,`Personen`],[`Projet`,`Project`],[`Participants`,`Deelnemers`],[`Lieu`,`Locatie`],[`Société`,`Bedrijf`],[`Date`,`Datum`],[`Pas de préférence, conseillez-moi`,`Geen voorkeur, adviseer me`],[`Autre lieu`,`Andere locatie`],[`Lequel ?`,`Welke?`],[`Nom du circuit ou de la ville`,`Naam van het circuit of de stad`],[`Date ou période souhaitée`,`Gewenste datum of periode`],
+[`Ex. remise de trophées, repas après la course…`,`Bv. trofeeënuitreiking, maaltijd na de race…`],[`Ex. une journée multi-activités avec sprint le matin et baptêmes l'après-midi…`,`Bv. een dag met meerdere activiteiten: 's ochtends een sprint en 's middags dopen…`],[`Moins`,`Minder`],[`Plus`,`Meer`],[`Choisissez une réponse pour continuer.`,`Kies een antwoord om verder te gaan.`],[`Décrivez votre idée en quelques mots pour continuer.`,`Beschrijf uw idee in een paar woorden om verder te gaan.`],
+[`Votre demande est prête`,`Uw aanvraag is klaar`],[`Votre messagerie s'est ouverte avec le message déjà rédigé pour baptistevanderbeke0@gmail.com : il ne vous reste qu'à appuyer sur « Envoyer ». Je vous réponds au plus vite avec une proposition.`,`Uw mailprogramma is geopend met het bericht al opgesteld voor baptistevanderbeke0@gmail.com: u hoeft alleen nog op « Verzenden » te drukken. Ik antwoord u zo snel mogelijk met een voorstel.`],[`Rien ne s'est ouvert ?`,`Is er niets geopend?`],[`Copiez votre demande et envoyez-la à baptistevanderbeke0@gmail.com, ou appelez-moi au 0468 07 59 35.`,`Kopieer uw aanvraag en stuur ze naar baptistevanderbeke0@gmail.com, of bel me op 0468 07 59 35.`],[`Demande copiée`,`Aanvraag gekopieerd`],[`Copie impossible ici`,`Kopiëren lukt hier niet`],
+[`Coaching à distance`,`Coaching op afstand`],[`Analyse vidéo de votre`,`Videoanalyse van uw`],[`Un coaching théorique en visio : vous m'envoyez votre vidéo embarquée, on l'analyse ensemble virage par virage, et vous repartez avec une fiche complète de vos objectifs et points d'amélioration.`,`Een theoretische coaching via videogesprek: u stuurt mij uw onboardvideo, we analyseren ze samen bocht per bocht, en u krijgt een volledige fiche met uw doelen en verbeterpunten.`],[`1 heure en visio`,`1 uur via videogesprek`],[`Depuis chez vous`,`Vanuit uw huis`],[`Fiche de progression offerte`,`Vorderingsfiche inbegrepen`],[`Réserver mon analyse`,`Mijn analyse reserveren`],
+[`Analyse en cours`,`Analyse bezig`],[`Freinage trop tôt au virage 3`,`Te vroeg geremd in bocht 3`],[`Bonne corde, à garder`,`Goede apex, zo houden`],[`Regard trop court en sortie`,`Te korte kijkrichting bij het uitkomen`],[`Réservez un créneau`,`Reserveer een tijdslot`],[`Choisissez l'heure qui vous convient parmi mes disponibilités.`,`Kies het uur dat u past uit mijn beschikbaarheden.`],[`Envoyez votre onboard`,`Stuur uw onboard`],[`Je la regarde avant le rendez-vous pour qu'on aille droit à l'essentiel.`,`Ik bekijk ze voor de afspraak zodat we meteen naar de kern gaan.`],[`On analyse en visio`,`We analyseren via videogesprek`],[`Une heure ensemble : remarques, explications et réponses à vos questions.`,`Een uur samen: opmerkingen, uitleg en antwoorden op uw vragen.`],[`Recevez votre fiche`,`Ontvang uw fiche`],[`À la fin de la visio, une fiche complète pour savoir quoi travailler en piste.`,`Na het videogesprek een volledige fiche om te weten waaraan u op de baan moet werken.`],
+[`Votre fiche de progression`,`Uw vorderingsfiche`],[`Objectifs`,`Doelen`],[`Ce que vous visez, à court et moyen terme`,`Wat u nastreeft, op korte en middellange termijn`],[`Points forts`,`Sterke punten`],[`Ce que vous faites déjà bien`,`Wat u al goed doet`],[`Points d'amélioration`,`Verbeterpunten`],[`Virage par virage, avec le temps à aller chercher`,`Bocht per bocht, met de tijd die er te winnen valt`],[`Trajectoires`,`Rijlijnen`],[`Points de freinage, cordes et sorties`,`Rempunten, apexen en uitgangen`],[`Pilotage`,`Rijtechniek`],[`Regard, gestion du gaz et du volant`,`Kijkrichting, gas- en stuurbeheer`],[`Plan de travail`,`Werkplan`],[`Les exercices pour vos prochaines séances`,`De oefeningen voor uw volgende sessies`],
+[`Bien préparer votre vidéo`,`Uw video goed voorbereiden`],[`Une caméra stable`,`Een stabiele camera`],[`fixée sur le kart ou le casque.`,`bevestigd op de kart of de helm.`],[`Plusieurs tours complets`,`Meerdere volledige rondes`],[`, idéalement vos meilleurs.`,`, bij voorkeur uw beste.`],[`Vos chronos`,`Uw rondetijden`],[`et, si vous en avez, vos données d'acquisition.`,`en, als u die hebt, uw data-acquisitie.`],[`Le contexte`,`De context`],[`: circuit, kart, conditions de piste.`,`: circuit, kart, baanomstandigheden.`],
+[`Prenez rendez-vous`,`Maak een afspraak`],[`Choisissez un créneau d'une heure, ajoutez votre vidéo et vos questions : je vous confirme le rendez-vous et le lien de la visio par e-mail.`,`Kies een tijdslot van een uur, voeg uw video en vragen toe: ik bevestig de afspraak en de link van het videogesprek per e-mail.`],[`Choisissez votre créneau`,`Kies uw tijdslot`],[`Mes créneaux libres s'affichent en temps réel dans mon agenda. Choisissez une heure : la réservation est immédiate et vous recevez par e-mail la confirmation avec le lien Google Meet.`,`Mijn vrije tijdsloten verschijnen in realtime in mijn agenda. Kies een uur: de reservering is meteen geregeld en u krijgt per e-mail de bevestiging met de Google Meet-link.`],[`Voir mes créneaux et réserver →`,`Mijn tijdsloten bekijken en reserveren →`],
+[`Votre vidéo`,`Uw video`],[`Lien vers votre onboard`,`Link naar uw onboard`],[`Collez ici le lien de votre vidéo`,`Plak hier de link van uw video`],[`Déposez la vidéo sur l'un de ces services, puis collez le lien de partage. Sur YouTube, choisissez « non répertoriée » pour qu'elle reste privée. Vous pourrez aussi me l'envoyer après la réservation.`,`Zet de video op een van deze diensten en plak dan de deellink. Kies op YouTube « niet vermeld » zodat ze privé blijft. U kunt ze me ook na de reservering sturen.`],[`Circuit de la vidéo`,`Circuit van de video`],[`Ex. Mariembourg`,`Bv. Mariembourg`],[`Kart / catégorie`,`Kart / categorie`],[`Ex. location, Rotax, X30…`,`Bv. huurkart, Rotax, X30…`],[`Votre meilleur chrono sur ce circuit`,`Uw beste rondetijd op dit circuit`],[`Ex. 1:02.450`,`Bv. 1:02.450`],
+[`Vos objectifs et demandes`,`Uw doelen en wensen`],[`Vos objectifs`,`Uw doelen`],[`Ex. gagner trois dixièmes, être plus régulier, préparer une course…`,`Bv. drie tienden winnen, regelmatiger rijden, een race voorbereiden…`],[`Demandes particulières`,`Speciale wensen`],[`Ex. analyser surtout les dépassements, comparer deux vidéos, une analyse en néerlandais…`,`Bv. vooral de inhaalmanoeuvres analyseren, twee video's vergelijken, een analyse in het Nederlands…`],
+[`Votre rendez-vous`,`Uw afspraak`],[`À réserver dans mon agenda`,`Te reserveren in mijn agenda`],[`Choisissez un créneau`,`Kies een tijdslot`],[`Analyse vidéo · 1 h en visio`,`Videoanalyse · 1 u via videogesprek`],[`Tarif`,`Tarief`],[`Vidéo`,`Video`],[`À envoyer`,`Nog te sturen`],[`Lien fourni`,`Link bezorgd`],[`Inclus`,`Inbegrepen`],[`Fiche de progression`,`Vorderingsfiche`],[`Réserver mon créneau`,`Mijn tijdslot reserveren`],[`Réserver dans mon agenda`,`Reserveren in mijn agenda`],[`Envoyer ma vidéo et mes demandes`,`Mijn video en wensen versturen`],[`Je réserve mon créneau`,`Ik reserveer mijn tijdslot`],
+[`Réservez d'abord votre créneau dans mon agenda, puis envoyez-moi votre vidéo et vos demandes : je prépare l'analyse avant le rendez-vous.`,`Reserveer eerst uw tijdslot in mijn agenda en stuur me daarna uw video en wensen: ik bereid de analyse voor de afspraak voor.`],[`Votre demande est envoyée par e-mail. Le créneau est confirmé dès ma réponse, avec le lien de la visio.`,`Uw aanvraag wordt per e-mail verstuurd. Het tijdslot is bevestigd zodra ik antwoord, met de link van het videogesprek.`],[`Votre messagerie s'est ouverte avec le message déjà rédigé : appuyez sur « Envoyer ». Rien ne s'est ouvert ? Écrivez à`,`Uw mailprogramma is geopend met het bericht al opgesteld: druk op « Verzenden ». Is er niets geopend? Mail naar`],[`ou au`,`of bel`],[`Semaine précédente`,`Vorige week`],[`Semaine suivante`,`Volgende week`],
+[`Ce qu'ils en disent`,`Wat ze erover zeggen`],[`Les retours de pilotes que j'ai accompagnés.`,`Feedback van piloten die ik begeleid heb.`],
+[`Prêt à`,`Klaar om te`],[`rouler`,`rijden`],[`Coaching karting partout en Belgique. Partenaires : construisons ensemble la saison Fun Cup.`,`Kartingcoaching in heel België. Partners: laten we samen het Fun Cup-seizoen opbouwen.`],[`Calculer mon devis`,`Mijn offerte berekenen`],[`Navigation`,`Navigatie`],[`Estimations indicatives, montant confirmé avant chaque séance.`,`Indicatieve ramingen, bedrag bevestigd vóór elke sessie.`]
+].map(([a,b])=>[nz(a),b]));
+const MP=new Map([[`pilotes`,`piloten`],[`équipes`,`teams`],[`personnes`,`personen`],[`participants`,`deelnemers`]]);
+const EP=new Map([[`votre nom`,`uw naam`],[`un e-mail ou un téléphone`,`een e-mailadres of telefoonnummer`],[`une adresse e-mail valide`,`een geldig e-mailadres`]]);
+const EA=new Map([[`choisir un créneau`,`een tijdslot te kiezen`],[`indiquer votre nom`,`uw naam in te vullen`],[`indiquer une adresse e-mail valide`,`een geldig e-mailadres in te vullen`]]);
+const PT=[
+[/^Question (\d+) sur (\d+)$/,m=>`Vraag ${m[1]} van ${m[2]}`],
+[/^Coaching (\d) heures?$/,m=>`Coaching ${m[1]} uur`],
+[/^Déplacement · (.+)$/,m=>`Verplaatsing · `+(D.get(m[1])||m[1])],
+[/^\+ (\d+) sessions de roulage du coach$/,m=>`+ ${m[1]} rijsessies van de coach`],
+[/^Par téléphone : (.+)$/,m=>`Telefonisch: ${m[1]}`],
+[/^Trouvé : (.+) · déplacement calculé$/,m=>`Gevonden: ${m[1]} · verplaatsing berekend`],
+[/^(\d+) (pilotes|équipes|personnes|participants)$/,m=>m[1]+` `+MP.get(m[2])],
+[/^Merci d'indiquer (.+)\.$/,m=>`Gelieve `+m[1].split(` et `).map(x=>EP.get(x)||x).join(` en `)+` in te vullen.`],
+[/^Merci de (.+)\.$/,m=>`Gelieve `+m[1].split(`, `).map(x=>EA.get(x)||x).join(`, `)+`.`],
+[/^(.+) : incluse dès la formule (.+)$/,m=>(D.get(m[1])||m[1])+`: inbegrepen vanaf de formule `+(D.get(m[2])||m[2])]
+];
+const tr=k=>{if(D.has(k))return D.get(k);for(const[r,f]of PT){const m=k.match(r);if(m)return f(m)}return null};
+const O=new WeakMap(),W=new WeakMap(),AO=new WeakMap(),AT=["placeholder","aria-label","title"];
+let LG="fr";try{if(localStorage.getItem("bv-lang")==="nl")LG="nl"}catch(e){}
+const skip=n=>{const p=n.parentNode;return !p||/^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName)};
+function tn(n){if(skip(n))return;let o=O.get(n);if(o===undefined||n.nodeValue!==W.get(n)){o=n.nodeValue;O.set(n,o)}
+ let v=o;if(LG==="nl"){const k=nz(o);if(k){const t=tr(k);if(t!=null)v=o.match(/^\s*/)[0]+t+o.match(/\s*$/)[0]}}
+ v=BUMP(v);W.set(n,v);if(n.nodeValue!==v)n.nodeValue=v}
+function ta(el){if(!el.hasAttribute)return;let a=AO.get(el);if(!a){a={};AO.set(el,a)}
+ for(const k of AT){if(!el.hasAttribute(k))continue;const cur=el.getAttribute(k);if(a[k]===undefined||cur!==a["w"+k])a[k]=cur;
+  let v=a[k];if(LG==="nl"){const t=tr(nz(v));if(t!=null)v=t}a["w"+k]=v;if(cur!==v)el.setAttribute(k,v)}}
+function walk(r){if(r.nodeType===3){tn(r);return}if(r.nodeType!==1||/^(SCRIPT|STYLE)$/.test(r.nodeName))return;ta(r);
+ const tw=document.createTreeWalker(r,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{acceptNode:x=>x.nodeType===1&&/^(SCRIPT|STYLE)$/.test(x.nodeName)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+ let x;while(x=tw.nextNode()){if(x.nodeType===3)tn(x);else ta(x)}}
+new MutationObserver(ms=>{for(const m of ms){if(m.type==="characterData"){if(m.target.nodeValue!==W.get(m.target))tn(m.target)}else if(m.type==="attributes"){const a=AO.get(m.target);if(!a||m.target.getAttribute(m.attributeName)!==a["w"+m.attributeName])ta(m.target)}else m.addedNodes.forEach(walk)}}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:AT});
+const TT=[`Baptiste Vanderbeke · Pilote & coach karting`,`Baptiste Vanderbeke · Piloot & kartingcoach`];
+function setLG(l){LG=l;try{localStorage.setItem("bv-lang",l)}catch(e){}document.documentElement.lang=l;document.title=TT[l==="nl"?1:0];$$(".lgs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lg===l));walk(document.body)}
+$$(".lgs button").forEach(b=>b.addEventListener("click",()=>setLG(b.dataset.lg)));
+setLG(LG);
+}
+window.__rv=1;
+}
+</script>
+<style id="polish">
+::selection{background:var(--red);color:#fff}
+html{scrollbar-color:var(--red) var(--asph)}
+input,select,textarea,button{accent-color:var(--red)}
+h1,h2,h3,.pc b,.cc b,.opts button b{text-wrap:balance}
+p,li{text-wrap:pretty}
+h2::after{height:6px;width:84px;background:repeating-linear-gradient(90deg,var(--red) 0 14px,color-mix(in srgb,currentColor 22%,transparent) 14px 28px);transform:skewX(-20deg);transform-origin:0 100%}
+.rsum .sl{position:static;inset:auto;overflow:visible;pointer-events:auto}
+.pc b{font-size:clamp(24px,2.4vw,36px);overflow-wrap:break-word}
+.pc.big b{font-size:clamp(32px,3.8vw,52px)}
+.pc{transition:transform .25s,box-shadow .25s}.pc:hover{box-shadow:0 18px 40px #0007}
+.cc span{display:block;font-size:13.5px;line-height:1.4;margin-top:2px}
+input,select,textarea{transition:border-color .2s,box-shadow .2s}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;border-color:var(--red);box-shadow:0 0 0 4px #e3100f2e}
+.opts button{position:relative;transition:border-color .2s,background .2s,transform .15s}
+.opts button:hover{border-color:color-mix(in srgb,var(--red) 55%,var(--line))}
+.opts button:active{transform:scale(.98)}
+.opts button[aria-pressed=true]{background:color-mix(in srgb,var(--red) 7%,var(--card))}
+.opts button[aria-pressed=true]::after{content:"";position:absolute;top:10px;right:10px;width:18px;height:18px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+@media(max-width:1260px){.lgs{display:none}body:has(#nav.on) .lgs{display:flex}}
+@media(max-width:600px){.opts button{padding:12px 14px;min-height:58px;font-size:14px}.opts button b{font-size:23px}}
+</style>
+<style id="car3d">
+.cv.d3{aspect-ratio:auto;overflow:visible;background:none;display:flex;flex-wrap:wrap;gap:8px;border-radius:0}
+.c3w{position:relative;flex:1 0 100%;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#131417}
+.c3w canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.c3w canvas:active{cursor:grabbing}
+.cv.d3 .lin{display:none}
+.cv.d3 .z{position:static!important;width:auto!important;height:auto!important;min-height:40px;padding:0 14px;border-radius:40px;border:1.5px dashed #ffffff55;background:transparent;font:700 14px Barlow,sans-serif}
+.cv.d3 .z.on{background:var(--red);border:1.5px solid var(--red)}
+.l3s{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.l3{position:absolute;left:0;top:0;translate:-50% -50%;visibility:hidden;background:#fff;color:#16171a;font:700 12px Barlow,sans-serif;padding:3px 9px;border-radius:20px;box-shadow:0 4px 14px #0007;white-space:nowrap}
+.h3d{position:absolute;left:0;right:0;margin:auto;width:max-content;max-width:calc(100% - 24px);bottom:12px;display:flex;gap:8px;align-items:center;background:#0b0c0ecc;color:#fff;font:600 13px Barlow,sans-serif;padding:7px 14px;border-radius:30px;pointer-events:none;transition:opacity .5s;white-space:nowrap}
+.h3d.off{opacity:0;visibility:hidden}
+@media(max-width:600px){.c3w{aspect-ratio:4/3}.l3{font-size:11px;padding:2px 7px}.h3d{font-size:12px}}
+</style>
+<script src="funcup3d.js"></script>
+</body>
+</html>
