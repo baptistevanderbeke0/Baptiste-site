@@ -566,7 +566,7 @@ nav .btn{color:#fff;min-height:42px;margin-left:6px}
 <p class="note" style="color:#8d9096;margin:6px 0 0">Bas de caisse : bande sous les portières.</p>
 <div class="extra" id="ex"></div>
 </div>
-<div id="pkd" aria-live="polite"></div>
+<div id="pkd" aria-live="polite"><div id="pkz"></div><h4 id="pkn">Partenaire principal</h4><div id="pkb"></div></div>
 </div>
 
 <div class="budget">
@@ -1303,10 +1303,10 @@ function drawPk(){
  $("#pk").innerHTML=PK.map((k,i)=>`<button data-i="${i}" aria-pressed="${i===pi}">${k.n}</button>`).join("");
  $$("#cv .z").forEach(z=>{z.classList.toggle("on",p.z.includes(z.dataset.z));z.setAttribute("aria-pressed",p.z.includes(z.dataset.z))});
  $("#ex").innerHTML=Object.keys(EX).map(k=>`<span class="${p.x.includes(k)?"on":""}">${EX[k]}</span>`).join("");
- $("#pkd").innerHTML=`<h4>${p.n}</h4><p>${p.t}</p><ul>${p.b.map(b=>`<li>${b}</li>`).join("")}</ul><p style="font-size:14px">Tarif sur demande, selon la formule et la durée du partenariat.</p><a class="btn" href="${mlt("Partenariat Fun Cup - formule "+p.n,"Bonjour Baptiste,\n\nJe suis intéressé par la formule "+p.n+" pour votre saison Fun Cup. Pouvez-vous m\u2019envoyer le dossier de sponsoring ?\n\n")}">Je suis intéressé</a>`;
+ $("#pkz").innerHTML="";$("#pkn").textContent=p.n;$("#pkb").innerHTML=`<p>${p.t}</p><ul>${p.b.map(b=>`<li>${b}</li>`).join("")}</ul><p style="font-size:14px">Tarif sur demande, selon la formule et la durée du partenariat.</p><a class="btn" href="${mlt("Partenariat Fun Cup - formule "+p.n,"Bonjour Baptiste,\n\nJe suis intéressé par la formule "+p.n+" pour votre saison Fun Cup. Pouvez-vous m\u2019envoyer le dossier de sponsoring ?\n\n")}">Je suis intéressé</a>`;
 }
 $("#pk").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pi=+b.dataset.i;drawPk()}});
-$$("#cv .z").forEach(z=>z.addEventListener("click",()=>{const i=PK.findIndex(k=>k.z.includes(z.dataset.z));pi=i;drawPk();$("#pkd").insertAdjacentHTML("afterbegin",`<p style="color:#ffd400;font-weight:700;margin-bottom:8px">${ZN[z.dataset.z]} : incluse dès la formule ${PK[i].n}</p>`)}));
+$$("#cv .z").forEach(z=>z.addEventListener("click",()=>{const i=PK.findIndex(k=>k.z.includes(z.dataset.z));pi=i;drawPk();$("#pkz").insertAdjacentHTML("afterbegin",`<p style="color:#ffd400;font-weight:700;margin-bottom:8px">${ZN[z.dataset.z]} : incluse dès la formule ${PK[i].n}</p>`)}));
 drawPk();
 
 /* réseaux & contact */
